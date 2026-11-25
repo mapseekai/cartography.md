@@ -1,11 +1,8 @@
 # TypeScript API
 
-**Package version:** 0.4.0\
-**Format version:** 0.4.0\
-**Package:** `@mapseekai/cartography.md`  
-**中文版:** [api.zh-CN.md](api.zh-CN.md)
+**Package:** `@mapseekai/cartography.md` (`0.4.1`) · **Format:** `0.4.0` · **中文版:** [api.zh-CN.md](api.zh-CN.md)
 
-The public API parses, validates, resolves, and compares one `CARTOGRAPHY.md` document. Ordinary document invalidity is returned as structured findings.
+Parses, validates, resolves references, and compares `CARTOGRAPHY.md` documents. Ordinary document invalidity is returned as structured findings rather than thrown exceptions.
 
 ## Import
 
@@ -31,26 +28,26 @@ import {
 
 ## Public values and functions
 
-0.4.0 keeps the existing core structure and open extension preservation. `MapElement` size is the pre-rotation body bounding-box long side (circle diameter); casingWidth is per-side extra thickness, outlineWidth and haloWidth extend outward. Part opacity and color alpha precede component opacity after internal composition. Token values are stable base expressions; prose defines scale substitutions and explicit state combinations, without inheritance. The parser returns a `schema` finding at `version` for unsupported documents; it never upgrades 0.3.0 implicitly. See [migration](migrations/0.3-to-0.4.md).
-
 | Export | Signature | Purpose |
-|---|---|---|
-| `DEFAULT_RULES` | `LintRule[]` | Built-in document rules used by `lint` when no same-ID custom override is supplied. |
-| `VERSION` | `"0.4.0"` | npm package and CLI release version. |
-| `FORMAT_VERSION` | `"0.4.0"` | Supported CARTOGRAPHY.md front-matter and schema version. |
-| `parseCartography` | `(source: string) => ParsedCartography<CartographyConfig>` | Parse front matter and Markdown sections and return parser findings. |
-| `cartographySchema` | Zod schema | Validate the 0.4.0 front-matter value. |
+| --- | --- | --- |
+| `VERSION` | `"0.4.1"` | npm package and CLI release version. |
+| `FORMAT_VERSION` | `"0.4.0"` | Supported `CARTOGRAPHY.md` front-matter and schema version. |
+| `DEFAULT_RULES` | `LintRule[]` | Built-in document rules used by `lint` unless overridden by a custom rule with the same ID. |
+| `parseCartography` | `(source: string) => ParsedCartography<CartographyConfig>` | Parse front matter and Markdown sections; return parser findings. |
+| `cartographySchema` | Zod schema | Validate a `0.4.0` front-matter object. |
 | `lint` | `(source: string, options?: LintOptions) => LintReport` | Run parser checks and document rules against a source string. |
-| `lintCartography` | alias of `lint` | Alias of `lint`. |
-| `lintFile` | `(file: string, options?: LintFileOptions) => Promise<LintReport>` | Read and lint a file, recording its path in the report. |
-| `resolveReferences` | `(frontmatter: unknown) => unknown` | Return a deep value with exact references resolved where possible. |
-| `diffCartography` | `(beforeSource: string, afterSource: string, options?) => CartographyDiffReport` | Compare parsed leaf values, prose sections, and finding counts. |
+| `lintCartography` | `(source: string, options?: LintOptions) => LintReport` | Alias of `lint`. |
+| `lintFile` | `(file: string, options?: LintFileOptions) => Promise<LintReport>` | Read UTF-8 text (or stdin when `file` is `'-'`) and lint it, recording `document.path`. |
+| `resolveReferences` | `(frontmatter: unknown) => unknown` | Return a deep copy with exact token references resolved where possible. |
+| `diffCartography` | `(beforeSource: string, afterSource: string, options?) => CartographyDiffReport` | Compare parsed front-matter leaf paths, normalized sections, and finding counts. |
 | `getSpecification` | `() => string` | Return the bundled normative specification. |
 | `getRuleCatalog` | `() => RuleDescriptor[]` | Return a copy of the built-in rule catalog. |
 
+Format `0.4.0` preserves unknown root keys and extensions. Unsupported document versions produce a `schema` finding at `version`—`0.3.0` documents are never upgraded implicitly. See [visual semantics](visual-semantics.md) and [0.3 → 0.4 migration](migrations/0.3-to-0.4.md).
+
 ## `parseCartography(source)`
 
-`parseCartography` rejects prohibited YAML representation features, parses the required front matter with `cartographySchema`, extracts top-level `##` sections, normalizes recognized headings, and reports duplicate canonical sections.
+Rejects prohibited YAML representation features, validates front matter with `cartographySchema`, extracts top-level `##` sections, normalizes recognized headings, and reports duplicate canonical sections.
 
 ```ts
 const parsed = parseCartography(`---
@@ -69,11 +66,11 @@ console.log(parsed.config?.name); // Quiet Atlas
 console.log(parsed.sections[0]?.canonicalHeading); // Overview
 ```
 
-Parser and schema errors appear in `parsed.findings`; ordinary invalid input does not throw.
+Parser and schema errors are returned in `parsed.findings`.
 
 ## `cartographySchema`
 
-`cartographySchema` is the Zod structural model for the 0.4.0 front matter. It is aligned with the published informational schema at `schema/cartography-front-matter.schema.json` (`$id`: `urn:cartography-md:schema:front-matter:0.4.0`).
+Zod structural model for `0.4.0` front matter, aligned with `schema/cartography-front-matter.schema.json` (`$id`: `urn:cartography-md:schema:front-matter:0.4.0`).
 
 ```ts
 const result = cartographySchema.safeParse({
@@ -83,11 +80,11 @@ const result = cartographySchema.safeParse({
 });
 ```
 
-The object is pass-through: unknown root keys are preserved. The linter separately reports custom root keys through `unknown-root-key` and likely case-only misspellings through `root-key-case-conflict`.
+The schema is pass-through: unknown root keys are preserved. The linter reports custom root keys via `unknown-root-key` and likely case-only misspellings via `root-key-case-conflict`.
 
 ## `lint(source, options?)`
 
-`lint` runs parser findings and the merged rule set, sorts findings, summarizes severities, resolves exact references in a valid configuration, and computes `valid`.
+Runs parser checks and the merged rule set, sorts findings, summarizes severities, resolves exact references when the configuration is valid, and computes `valid`.
 
 ```ts
 const report = lint(source, {
@@ -108,7 +105,8 @@ interface LintOptions {
 }
 ```
 
-`strict` defaults to `false`; when true, warnings block validity. `maxDocumentBytes` defaults to `512_000`. The size check is advisory and occurs after complete input has been read; callers must enforce input limits before accepting untrusted streams.
+- `strict`: defaults to `false`; when `true`, warnings make `valid` false.
+- `maxDocumentBytes`: defaults to `512_000`. This check is advisory and runs after the full input is read; enforce byte or stream limits before passing untrusted input.
 
 ### `LintReport`
 
@@ -125,11 +123,11 @@ interface LintReport {
 }
 ```
 
-`valid` is true when there are no errors and, in strict mode, no warnings. Informational findings do not block validity.
+`valid` is `true` when there are zero errors (and zero warnings in strict mode). `info` findings do not affect validity.
 
 ## `resolveReferences(frontmatter)`
 
-`resolveReferences` recursively resolves exact root-based references and returns a new deep value without mutating its input.
+Recursively resolves exact root-based references and returns a deep copy without mutating the input.
 
 ```ts
 const resolved = resolveReferences({
@@ -139,11 +137,11 @@ const resolved = resolveReferences({
 });
 ```
 
-Reference paths require a root segment followed by one or more exact property or numeric index steps. Metadata roots (`version`, `name`, `description`, and `omitted`) are not referenceable. Missing paths, illegal indexes, intermediate references, malformed paths, and cycles remain unresolved here; `lint` reports them as findings.
+Paths require a root segment followed by one or more property or numeric index steps. Metadata roots (`version`, `name`, `description`, `omitted`) are not referenceable. Missing paths, invalid indexes, intermediate references, malformed paths, and cycles stay unresolved here and are reported by `lint`.
 
 ## Rule catalog
 
-`getRuleCatalog()` reports these built-in IDs and severities:
+`getRuleCatalog()` returns these built-in rule IDs and default severities:
 
 - **Errors:** `frontmatter-required`, `frontmatter-unclosed`, `yaml-syntax`, `yaml-bom-prohibited`, `yaml-alias-prohibited`, `yaml-custom-tag-prohibited`, `yaml-merge-key-prohibited`, `yaml-tab-indentation-prohibited`, `yaml-directive-prohibited`, `yaml-document-end-prohibited`, `yaml-non-finite-number-prohibited`, `yaml-non-string-key`, `yaml-reference-unquoted`, `yaml-hex-color-unquoted`, `reference-as-mapping-key`, `schema`, `duplicate-section`, `omitted-sections`, `token-reference`, `color-token`, `known-token-type`, `dash-pattern`, `element-reserved-property`, `resource-limit`, `rule-execution`.
 - **Warnings:** `document-size`, `empty-section`, `section-order`, `root-key-case-conflict`, `data-binding-suspicion`.
@@ -184,8 +182,4 @@ interface CartographyConfig {
 }
 ```
 
-The aliases are inferred from Zod; this overview does not replace runtime schema validation.
-
-## Other API behavior
-
-`lintFile` reads UTF-8 text and sets `document.path`; passing `-` reads standard input. `diffCartography` separates added, removed, and modified parsed leaf paths from added, removed, and modified normalized prose sections. `getSpecification` returns the bundled specification, and `DEFAULT_RULES` contains the executable default rule order.
+These aliases are inferred from Zod and do not replace runtime schema validation.

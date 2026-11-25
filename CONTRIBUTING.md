@@ -74,6 +74,13 @@ Keep changes focused. Include the motivation, affected document behavior, test e
 
 The `Publish` GitHub Actions workflow publishes `@mapseekai/cartography.md` through npm Trusted Publishing. Do not create an `NPM_TOKEN` repository secret.
 
+### Version contracts
+
+Package releases and document-format revisions are separate contracts:
+
+- `VERSION` is the npm package and CLI version; it must match root `package.json`, `packages/cli/package.json`, `packages/cli/src/version.ts`, and the `v`-prefixed Git tag.
+- `FORMAT_VERSION` is the accepted `CARTOGRAPHY.md` front-matter version; it controls the runtime schema, published JSON Schema (`$id`), and format specification. Implementation-only package patches do not invalidate existing `FORMAT_VERSION` documents.
+
 Before the first automated release, configure the package on npmjs.com with a GitHub Actions Trusted Publisher:
 
 - organization or user: `mapseekai`

@@ -14,7 +14,7 @@ fixture 使用公开的 [OpenFreeMap bright](https://tiles.openfreemap.org/style
 `DATA_PROFILE.json` 是固定时间戳的样式发现输出：
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --style .agents/skills/data-profile/fixtures/openfreemap-bright/style.json \
   --observed-at 2026-08-29T00:00:00Z \
   --output .agents/skills/data-profile/fixtures/openfreemap-bright/DATA_PROFILE.json

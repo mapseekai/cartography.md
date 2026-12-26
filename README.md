@@ -187,7 +187,7 @@ Run initialization and data-profile scripts through the repository workspace. Ea
 
 ## Development and verification
 
-The repository uses a pnpm workspace with `packageManager` pinned to `pnpm@10.34.5`.
+For development, use Node.js 22.x starting at 22.14, 24.x, or 26 and newer. The workspace pins `pnpm@12.31.0` in `packageManager`. The published CLI still runs on Node.js 20.
 
 ```bash
 git clone https://github.com/mapseekai/cartography.md.git

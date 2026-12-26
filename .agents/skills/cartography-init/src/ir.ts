@@ -117,6 +117,8 @@ export interface BindingItem {
   family?: string;
   kind: 'filter' | 'source-layer' | 'field-ref' | 'field-override';
   expression: string; // 原始表达式/字段名
+  /** 当前来源中匹配的 elements 下标；空数组表示规则没有可转换的符号。 */
+  elementIndices?: number[];
   /** 指回 consolidate 后 elements 中的元素名(emit 前填充) */
   symbolRef?: string;
   /** 补写阶段由 Agent 填写;生成时缺省 */

@@ -1,8 +1,29 @@
-import {describe, expect, it} from 'vitest';
+import {assert, describe, expect, it} from 'vitest';
 
-import {collectReferencedFields, discoverStyle} from '../src/style.js';
+import {collectReferencedFields, discoverStyle} from '#src/style';
 
 describe('discoverStyle', () => {
+  it('distinguishes feature lookups from legacy built-ins and object keys', () => {
+    const fragment = discoverStyle({
+      layers: [{
+        source: 'cities',
+        'source-layer': 'place',
+        filter: ['all', ['==', '$type', 'Point'], ['!has', '$id'], ['has', '$type']],
+        paint: {
+          'circle-color': ['get', 'color', ['literal', {color: 'blue'}]],
+          'circle-radius': ['get', 'radius'],
+        },
+      }],
+    }, 'style.json');
+    expect(Object.keys(fragment.sources.cities.layers.place.fields)).toEqual(['radius']);
+    expect(collectReferencedFields(['all',
+      ['has', 'label', ['get', 'translations']],
+      ['get', 'fill', ['get', 'paint', ['get', 'config']]],
+      ['get', 'name', ['properties']],
+      ['get', '$id'],
+    ])).toEqual(['translations', 'config', 'name', '$id']);
+  });
+
   it('discovers vector source, layer zooms, and referenced fields without inferring values', () => {
     const fragment = discoverStyle(
       {
@@ -49,10 +70,8 @@ describe('discoverStyle', () => {
     expect(fragment.sources.roads.layers.transportation.fields.class.types).toEqual(['unknown']);
     expect(fragment.sources.roads.layers.transportation.fields.ref.types).toEqual(['unknown']);
     expect(fragment.sources.roads.layers.transportation.fields.status.categories).toEqual([]);
-    expect(fragment.sources.roads.layers.transportation.evidence[0]?.kind).toBe('style-inferred');
-    expect(fragment.sources.roads.layers.transportation.fields.status.evidence[0]?.kind).toBe(
-      'style-inferred',
-    );
+    expect(fragment.sources.roads.layers.transportation.evidence[0]).toMatchObject({kind: 'style-inferred'});
+    expect(fragment.sources.roads.layers.transportation.fields.status.evidence[0]).toMatchObject({kind: 'style-inferred'});
   });
 
   it('retains evidence from every style layer contributing extrema or field support', () => {
@@ -124,7 +143,9 @@ describe('discoverStyle', () => {
         'dynamic-field-reference',
       ]),
     );
-    expect(fragment.unresolved.every((item) => item.evidence[0]?.kind === 'style-inferred')).toBe(true);
+    for (const item of fragment.unresolved) {
+      expect(item.evidence[0]).toMatchObject({kind: 'style-inferred'});
+    }
   });
 
   it('retains prototype-like source, source-layer, and field IDs as own enumerable facts', () => {
@@ -168,10 +189,12 @@ describe('discoverStyle', () => {
     expect(Object.keys(Object.prototype)).toEqual(objectPrototypeKeys);
     for (const identifier of identifiers) {
       expect(Object.prototype.propertyIsEnumerable.call(fragment.sources, identifier)).toBe(true);
-      const source = fragment.sources[identifier]!;
+      const source = fragment.sources[identifier];
+      assert.isDefined(source);
       expect(Object.getPrototypeOf(source.layers)).toBeNull();
       expect(Object.prototype.propertyIsEnumerable.call(source.layers, identifier)).toBe(true);
-      const layer = source.layers[identifier]!;
+      const layer = source.layers[identifier];
+      assert.isDefined(layer);
       expect(Object.getPrototypeOf(layer.fields)).toBeNull();
       for (const field of identifiers) {
         expect(Object.prototype.propertyIsEnumerable.call(layer.fields, field)).toBe(true);

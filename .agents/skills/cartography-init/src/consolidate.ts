@@ -37,15 +37,20 @@ export interface Consolidated {
     typography: Record<string, TypographyToken>;
   };
   elements: ConsolidatedElement[];
-  nameMap: Map<string, string>;
+  nameMap: Map<string, string | undefined>;
   notes: string[];
 }
 
 type TokenGroup = keyof Consolidated['tokens'];
 
-const colorProperties = ['color', 'fillColor', 'strokeColor', 'outlineColor', 'casingColor', 'haloColor'];
-const widthProperties = ['strokeWidth', 'outlineWidth', 'casingWidth', 'haloWidth'];
-const opacityProperties = ['opacity', 'fillOpacity', 'strokeOpacity'];
+const propertyGroups = new Map<string, TokenGroup>([
+  ['color', 'colors'], ['fillColor', 'colors'], ['strokeColor', 'colors'],
+  ['outlineColor', 'colors'], ['casingColor', 'colors'], ['haloColor', 'colors'],
+  ['strokeWidth', 'widths'], ['outlineWidth', 'widths'], ['casingWidth', 'widths'], ['haloWidth', 'widths'],
+  ['size', 'sizes'], ['spacing', 'spacing'],
+  ['opacity', 'opacities'], ['fillOpacity', 'opacities'], ['strokeOpacity', 'opacities'],
+  ['dash', 'dashes'],
+]);
 
 export function slugify(raw: string): string {
   return raw.toLowerCase().replace(/[^A-Za-z0-9_-]+/g, '-').replace(/-+/g, '-').replace(/^-|-$/g, '');
@@ -55,13 +60,15 @@ export function slugify(raw: string): string {
 function stableKey(value: unknown): string {
   if (Array.isArray(value)) return '[' + value.map(stableKey).join(',') + ']';
   if (value && typeof value === 'object') return '{' + Object.entries(value)
-    .sort(([a], [b]) => a.localeCompare(b))
+    .toSorted(([a], [b]) => a.localeCompare(b))
     .map(([k, v]) => JSON.stringify(k) + ':' + stableKey(v)).join(',') + '}';
   return JSON.stringify(value) ?? 'null';
 }
 
 function typeToken(value: ExtractedType): TypographyToken {
-  const { nameHint: _nameHint, usedBy: _usedBy, ...token } = value;
+  const token: TypographyToken = Object.assign({}, value);
+  delete token.nameHint;
+  delete token.usedBy;
   return token;
 }
 
@@ -71,9 +78,9 @@ export function consolidate(ir: ExtractedStyle): Consolidated {
   const registry = new Map<string, string>();
   const values = new Map<string, string>();
   const facts = {
-    colors: ir.colors.map(f => ({ ...f })),
+    colors: ir.colors,
     widths: ir.widths, sizes: ir.sizes, spacing: ir.spacing,
-    dashes: ir.dashes.map(f => ({ ...f, value: f.pattern })),
+    dashes: ir.dashes.map(f => ({ value: f.pattern, nameHint: f.nameHint, usedBy: f.usedBy })),
     opacities: ir.opacities,
     typography: ir.typography.map(f => ({ value: typeToken(f), nameHint: f.nameHint, usedBy: f.usedBy })),
   };
@@ -87,7 +94,10 @@ export function consolidate(ir: ExtractedStyle): Consolidated {
     const target = tokens[group] as Record<string, unknown>;
     let name = scope;
     let suffix = 2;
-    while (Object.hasOwn(target, name)) name = scope + '-' + suffix++;
+    while (Object.hasOwn(target, name)) {
+      name = scope + '-' + suffix;
+      suffix += 1;
+    }
     const candidate = values.get(group + ':' + valueKey);
     if (candidate) notes.push('Shared-value candidate: ' + group + '.' + candidate + ' and ' + group + '.' + name + '; confirm design semantics before merging.');
     else values.set(group + ':' + valueKey, name);
@@ -101,41 +111,41 @@ export function consolidate(ir: ExtractedStyle): Consolidated {
     // A name hint is extraction provenance, not evidence that unrelated elements share a design scale.
     return register(group, value, elementName + '-' + property);
   };
-  const nameMap = new Map<string, string>();
+  const nameMap = new Map<string, string | undefined>();
   const elementNames = new Set<string>();
   const elements: ConsolidatedElement[] = ir.elements.map((element, index) => {
     const base = slugify(element.name) || 'element-' + (index + 1);
     let name = base;
     let suffix = 2;
-    while (elementNames.has(name)) name = base + '-' + suffix++;
+    while (elementNames.has(name)) {
+      name = base + '-' + suffix;
+      suffix += 1;
+    }
     elementNames.add(name);
-    nameMap.set(element.name, name);
+    // Only unambiguous source names can serve as a fallback for unindexed bindings.
+    let uniqueName: string | undefined;
+    if (!nameMap.has(element.name)) uniqueName = name;
+    nameMap.set(element.name, uniqueName);
     const style: ConsolidatedStyle = {};
     for (const [property, value] of Object.entries(element.style)) {
-      if (value === undefined) continue;
+      if (typeof value === 'undefined') continue;
       const prop = property as keyof CoreStyleProps;
       if (property === 'offset') {
         const d = value as Dimension;
         style.offset = d.value + d.unit;
         continue;
       }
-      const group: TokenGroup | undefined = colorProperties.includes(property) ? 'colors'
-        : widthProperties.includes(property) ? 'widths'
-        : property === 'size' ? 'sizes'
-        : property === 'spacing' ? 'spacing'
-        : opacityProperties.includes(property) ? 'opacities'
-        : property === 'dash' ? 'dashes' : undefined;
+      const group = propertyGroups.get(property);
       if (group) style[prop] = tokenFor(group, value, element, property, name);
       else if (typeof value === 'string') style[prop] = value;
     }
     if (element.rawTypography) style.typography = tokenFor('typography', typeToken(element.rawTypography), element, 'typography', name);
-    return {
-      name, geometry: element.geometry, style, scaleHints: element.scaleHints,
-      ...(element.family === undefined ? {} : { family: element.family }),
-      ...(element.roleHint === undefined ? {} : { role: element.roleHint }),
-      ...(element.stateHint === undefined ? {} : { state: element.stateHint }),
-      ...(element.layerRole === undefined ? {} : { layerRole: element.layerRole }),
-    };
+    const result: ConsolidatedElement = { name, geometry: element.geometry, style, scaleHints: element.scaleHints };
+    if (typeof element.family === 'string') result.family = element.family;
+    if (element.roleHint) result.role = element.roleHint;
+    if (typeof element.stateHint === 'string') result.state = element.stateHint;
+    if (element.layerRole) result.layerRole = element.layerRole;
+    return result;
   });
   for (const group of Object.keys(facts) as TokenGroup[]) {
     for (const [index, fact] of facts[group].entries()) {

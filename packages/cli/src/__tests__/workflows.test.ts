@@ -20,6 +20,10 @@ function jobRuns(job: {steps?: Array<{run?: string}>}): string[] {
   return (job.steps ?? []).flatMap((step) => (typeof step.run === 'string' ? [step.run] : []));
 }
 
+function isCheckout({uses = ''}: {uses?: string}): boolean {
+  return uses.startsWith('actions/checkout@');
+}
+
 function namedRun(job: {steps?: Array<{name?: string; run?: string}>}, name: string): string {
   const run = job.steps?.find((step) => step.name === name)?.run;
   if (!run) throw new Error(`Workflow step ${name} has no run block.`);
@@ -154,7 +158,7 @@ describe('GitHub workflows', () => {
     expect(ci.on.push.branches).toEqual(['main']);
     expect(ci.on).toHaveProperty('pull_request');
     expect(ci.on.workflow_call.inputs.ref).toMatchObject({required: false, type: 'string'});
-    expect(ci.jobs.test.strategy.matrix['node-version']).toEqual([20, 22]);
+    expect(ci.jobs.test.strategy.matrix['node-version']).toEqual([22, 24, 26]);
   });
 
   it('runs release metadata tests only when the checked-out ref contains them', async () => {
@@ -194,12 +198,10 @@ describe('GitHub workflows', () => {
     const jobs = Object.values(publish.jobs) as Array<{
       steps?: Array<{uses?: string; with?: Record<string, unknown>}>;
     }>;
-    const checkouts = jobs
-      .flatMap((job) => job.steps ?? [])
-      .filter((step) => step.uses === 'actions/checkout@v4');
+    const checkouts = jobs.flatMap((job) => job.steps ?? []).filter(isCheckout);
     expect(checkouts.length).toBeGreaterThan(0);
     expect(checkouts.every((step) => step.with?.['persist-credentials'] === false)).toBe(true);
-    expect(publish.jobs.publish.steps.some((step: {uses?: string}) => step.uses === 'actions/checkout@v4')).toBe(false);
+    expect(publish.jobs.publish.steps.some(isCheckout)).toBe(false);
 
     const source = await workflowSource('publish.yml');
     for (const prohibited of ['NPM_TOKEN', 'NODE_AUTH_TOKEN', 'registry-url', '_authToken', 'environment:']) {
@@ -210,7 +212,7 @@ describe('GitHub workflows', () => {
   it('sources policy from the default branch and binds every critical boundary to the release SHA', async () => {
     const publish = await workflow('publish.yml');
     const resolve = publish.jobs.resolve;
-    const checkout = resolve.steps.find((step: {uses?: string}) => step.uses === 'actions/checkout@v4');
+    const checkout = resolve.steps.find((step: {uses?: string}) => step.uses === 'actions/checkout@v7.0.1');
     expect(checkout.with).toMatchObject({
       ref: '${{ github.event.repository.default_branch }}',
       'fetch-depth': 0,
@@ -246,16 +248,16 @@ describe('GitHub workflows', () => {
 
     for (const jobName of ['resolve', 'package', 'publish']) {
       const setupNode = publish.jobs[jobName].steps.find(
-        (step: {uses?: string}) => step.uses === 'actions/setup-node@v4',
+        (step: {uses?: string}) => step.uses === 'actions/setup-node@v7.2.0',
       );
-      expect(setupNode.with['node-version']).toBe('24.15.0');
+      expect(setupNode.with['node-version']).toBe('26.15.1');
     }
 
     const source = await workflowSource('publish.yml');
-    expect((source.match(/npm install --global npm@12\.0\.2/g) ?? []).length).toBe(2);
+    expect((source.match(/npm install --global npm@12\.2\.3/g) ?? []).length).toBe(2);
     expect((source.match(/npm pack \.\/packages\/cli/g) ?? []).length).toBe(1);
-    expect(source).toContain('actions/upload-artifact@v4');
-    expect(source).toContain('actions/download-artifact@v4');
+    expect(source).toContain('actions/upload-artifact@v7.0.2');
+    expect(source).toContain('actions/download-artifact@v8.0.2');
     expect(source).toContain('package.tgz');
     expect(source).toContain('package.integrity');
     expect(source).toContain('npm publish "$tarball" --dry-run');
@@ -328,7 +330,7 @@ describe('GitHub workflows', () => {
     const packageSteps = publish.jobs.package.steps as Array<{name?: string; uses?: string; run?: string}>;
     const packIndex = packageSteps.findIndex((step) => step.name === 'Pack publishable tarball once');
     const contractIndex = packageSteps.findIndex((step) => step.name === 'Validate packed tarball contract');
-    const uploadIndex = packageSteps.findIndex((step) => step.uses === 'actions/upload-artifact@v4');
+    const uploadIndex = packageSteps.findIndex((step) => step.uses === 'actions/upload-artifact@v7.0.2');
     expect(packIndex).toBeGreaterThan(-1);
     expect(contractIndex).toBeGreaterThan(packIndex);
     expect(uploadIndex).toBeGreaterThan(contractIndex);

@@ -185,7 +185,7 @@ for (const finding of report.findings) {
 
 ## 仓库开发与验证
 
-仓库使用 pnpm 工作区，`packageManager` 固定为 `pnpm@10.34.5`。
+开发环境使用 Node.js 22.x（最低 22.14）、24.x 或 26 及以上版本。工作区在 `packageManager` 中固定使用 `pnpm@12.31.0`。已发布的 CLI 仍支持 Node.js 20。
 
 ```bash
 git clone https://github.com/mapseekai/cartography.md.git

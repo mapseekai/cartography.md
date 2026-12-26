@@ -1,4 +1,4 @@
-import type {RuleDescriptor} from '../model/types.js';
+import type {RuleDescriptor} from '#core/model/types';
 
 function descriptor(
   id: string,
@@ -21,7 +21,7 @@ export const RULE_CATALOG: RuleDescriptor[] = [
   descriptor('yaml-document-end-prohibited', 'error', 'Rejects a YAML document end marker inside the front matter.'),
   descriptor('yaml-non-finite-number-prohibited', 'error', 'Rejects non-finite YAML numbers at every front-matter depth.'),
   descriptor('yaml-non-string-key', 'error', 'Rejects mapping keys that are empty or resolve to a non-string scalar.'),
-  descriptor('yaml-reference-unquoted', 'error', 'Rejects unquoted token references that YAML parses as flow mappings.'),
+  descriptor('yaml-reference-unquoted', 'error', 'Requires single or double quotes around YAML token references.'),
   descriptor('yaml-hex-color-unquoted', 'error', 'Rejects unquoted hexadecimal colors that YAML parses as comments.'),
   descriptor('reference-as-mapping-key', 'error', 'Rejects token reference syntax used as a mapping key.'),
   descriptor('schema', 'error', 'Validates the 0.4.0 front matter against the runtime schema.'),

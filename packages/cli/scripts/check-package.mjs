@@ -37,8 +37,8 @@ try {
 } finally {
   await rm(npmCache, {force: true, recursive: true});
 }
-const packResults = JSON.parse(packOutput);
-const publishableFiles = Array.isArray(packResults) && Array.isArray(packResults[0]?.files)
+const packResults = Object.values(JSON.parse(packOutput));
+const publishableFiles = packResults.length === 1 && Array.isArray(packResults[0]?.files)
   ? packResults[0].files.map((entry) => String(entry.path))
   : [];
 if (publishableFiles.length === 0) {

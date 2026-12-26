@@ -3,6 +3,9 @@
   "version": "0.0.0",
   "private": true,
   "type": "module",
+  "imports": {
+    "#src/*": "./src/*.ts"
+  },
   "scripts": {
     "test": "vitest run",
     "typecheck": "tsc --noEmit -p tsconfig.json",
@@ -10,13 +13,13 @@
   },
   "dependencies": {
     "@mapbox/vector-tile": "^3.0.0",
-    "pbf": "^5.1.2"
+    "pbf": "^5.2.1"
   },
   "devDependencies": {
     "@mapbox/mvt-fixtures": "^4.0.0",
-    "@types/node": "^22.15.0",
-    "tsx": "^4.19.0",
-    "typescript": "^5.8.3",
-    "vitest": "^4.1.10"
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }

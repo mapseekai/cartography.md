@@ -4,6 +4,7 @@ import type {
   BindingTriage,
   DatasourceItem,
   ExtractedStyle,
+  ScaleHint,
   SkippedItem,
   UnresolvedItem,
 } from './ir.js';
@@ -37,6 +38,14 @@ interface InitReport {
   statistics: { elements: number; colors: number; skipped: number };
 }
 
+function uniqueScaleHints(ir: ExtractedStyle): ScaleHint[] {
+  const hints = new Map<string, ScaleHint>();
+  for (const hint of [...ir.scaleHints, ...ir.elements.flatMap(element => element.scaleHints)]) {
+    hints.set(JSON.stringify([hint.fact, hint.stage]), hint);
+  }
+  return [...hints.values()];
+}
+
 function buildReport(ir: ExtractedStyle, c: Consolidated, sourceFile?: string): InitReport {
   return {
     source: {
@@ -46,13 +55,25 @@ function buildReport(ir: ExtractedStyle, c: Consolidated, sourceFile?: string): 
     },
     skipped: ir.skipped,
     datasources: ir.datasources,
-    bindings: ir.bindings.map(binding => {
-      const symbolRef = c.nameMap.get(binding.layer);
-      return symbolRef === undefined ? { ...binding } : { ...binding, symbolRef };
+    bindings: ir.bindings.flatMap(item => {
+      const { elementIndices } = item;
+      const binding = Object.assign({}, item);
+      delete binding.elementIndices;
+      if (!elementIndices) {
+        const symbolRef = c.nameMap.get(binding.layer);
+        if (typeof symbolRef === 'string') binding.symbolRef = symbolRef;
+        return [binding];
+      }
+      // Consolidation preserves extraction order. Each symbol gets its own triage entry.
+      if (!elementIndices.length) return [binding];
+      return elementIndices.map(index => {
+        const element = c.elements[index];
+        return element ? Object.assign({}, binding, { symbolRef: element.name }) : binding;
+      });
     }),
     unresolved: ir.unresolved,
     notes: c.notes,
-    scaleHints: [...ir.scaleHints, ...ir.elements.flatMap(element => element.scaleHints)],
+    scaleHints: uniqueScaleHints(ir),
     statistics: { elements: c.elements.length, colors: Object.keys(c.tokens.colors).length, skipped: ir.skipped.length },
   };
 }
@@ -78,7 +99,7 @@ export function renderReportMarkdown(ir: ExtractedStyle, c: Consolidated, source
   );
   const unresolved = report.unresolved.map(item => `${item.topic}: ${item.detail}`);
   const checklist = [
-    ...report.bindings.filter(item => !item.triage?.decision)
+    ...report.bindings.filter(item => !item.triage || !item.triage.decision)
       .map(item => `补写 binding 分诊：${item.layer}+${item.expression}`),
     ...report.unresolved.map(item => `补写未决项：${item.topic}`),
     ...report.skipped.map(item => `确认跳过项：${item.layer} (${item.reason})`),

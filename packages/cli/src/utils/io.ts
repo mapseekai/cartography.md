@@ -1,8 +1,10 @@
+import {isUtf8} from 'node:buffer';
 import {readFile} from 'node:fs/promises';
-import type {Finding, LintReport} from '../model/types.js';
+import {buffer} from 'node:stream/consumers';
+import type {Finding, LintReport} from '#core/model/types';
 
 export class FileReadError extends Error {
-  constructor(
+  public constructor(
     public readonly file: string,
     public readonly friendlyMessage: string,
   ) {
@@ -11,22 +13,19 @@ export class FileReadError extends Error {
   }
 }
 
-export async function readInput(file: string): Promise<string> {
-  if (file === '-') {
-    const chunks: Buffer[] = [];
-    for await (const chunk of process.stdin) chunks.push(Buffer.from(chunk));
-    return Buffer.concat(chunks).toString('utf8');
-  }
-  try {
-    return await readFile(file, 'utf8');
-  } catch (error) {
+export function readInput(file: string): Promise<string> {
+  const input = file === '-' ? buffer(process.stdin) : readFile(file);
+  return input.then((bytes) => {
+    if (!isUtf8(bytes)) throw new Error('Input must be valid UTF-8.');
+    return bytes.toString('utf8');
+  }).catch((error: unknown) => {
     const message = error instanceof Error ? error.message : String(error);
     throw new FileReadError(file, `Unable to read ${file}: ${message}`);
-  }
+  });
 }
 
 function formatFinding(finding: Finding): string {
-  const location = [finding.path, finding.line ? `line ${finding.line}` : undefined].filter(Boolean).join(' · ');
+  const location = [finding.path, finding.line ? `line ${finding.line}` : ''].filter(Boolean).join(' · ');
   const prefix = `${finding.severity.toUpperCase()} ${finding.ruleId}`;
   const suggestion = finding.suggestion ? `\n    Suggestion: ${finding.suggestion}` : '';
   return `${prefix}${location ? ` (${location})` : ''}\n    ${finding.message}${suggestion}`;

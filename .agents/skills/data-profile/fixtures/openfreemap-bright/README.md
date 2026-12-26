@@ -16,7 +16,7 @@ does not require live network access.
 `DATA_PROFILE.json` is the fixed-timestamp output of style discovery:
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --style .agents/skills/data-profile/fixtures/openfreemap-bright/style.json \
   --observed-at 2026-08-29T00:00:00Z \
   --output .agents/skills/data-profile/fixtures/openfreemap-bright/DATA_PROFILE.json

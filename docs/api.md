@@ -45,6 +45,10 @@ import {
 
 Format `0.4.0` preserves unknown root keys and extensions. Unsupported document versions produce a `schema` finding at `version`—`0.3.0` documents are never upgraded implicitly. See [visual semantics](visual-semantics.md) and [0.3 → 0.4 migration](migrations/0.3-to-0.4.md).
 
+`lintFile` rejects unreadable files and invalid UTF-8 byte sequences, including those read from stdin. A valid UTF-8 BOM reaches the parser and produces a `yaml-bom-prohibited` finding.
+
+`diffCartography` treats empty arrays and empty objects as distinct leaves. If a custom heading occurs more than once, it compares all bodies in document order. Editing, removing or reordering occurrences while keeping the heading reports it once in `sections.modified`.
+
 ## `parseCartography(source)`
 
 Rejects prohibited YAML representation features, validates front matter with `cartographySchema`, extracts top-level `##` sections, normalizes recognized headings, and reports duplicate canonical sections.

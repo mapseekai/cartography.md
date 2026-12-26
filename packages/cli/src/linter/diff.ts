@@ -1,23 +1,26 @@
-import type {CartographyDiffReport, DiffBucket, LintOptions} from '../model/types.js';
-import {parseCartography} from '../parser/parse.js';
-import {flattenLeaves, stableStringify} from '../utils/object.js';
+import type {CartographyDiffReport, DiffBucket, LintOptions, MarkdownSection} from '#core/model/types';
+import {parseCartography} from '#core/parser/parse';
+import {flattenLeaves, stableStringify} from '#core/utils/object';
 import {lint} from './index.js';
 
 function compareRecords(before: Record<string, unknown>, after: Record<string, unknown>): DiffBucket {
   const beforeKeys = new Set(Object.keys(before));
   const afterKeys = new Set(Object.keys(after));
   return {
-    added: [...afterKeys].filter((key) => !beforeKeys.has(key)).sort(),
-    removed: [...beforeKeys].filter((key) => !afterKeys.has(key)).sort(),
+    added: [...afterKeys].filter((key) => !beforeKeys.has(key)).toSorted(),
+    removed: [...beforeKeys].filter((key) => !afterKeys.has(key)).toSorted(),
     modified: [...beforeKeys]
       .filter((key) => afterKeys.has(key) && stableStringify(before[key]) !== stableStringify(after[key]))
-      .sort(),
+      .toSorted(),
   };
 }
 
-function sectionRecord(source: string): Record<string, unknown> {
-  const parsed = parseCartography(source);
-  return Object.fromEntries(parsed.sections.map((section) => [section.canonicalHeading, section.body]));
+function sectionRecord(sections: MarkdownSection[]): Record<string, string[]> {
+  const bodies: Record<string, string[]> = Object.create(null);
+  for (const {canonicalHeading, body} of sections) {
+    (bodies[canonicalHeading] ??= []).push(body);
+  }
+  return bodies;
 }
 
 export function diffCartography(
@@ -38,7 +41,7 @@ export function diffCartography(
   };
   return {
     values: compareRecords(beforeValues, afterValues),
-    sections: compareRecords(sectionRecord(beforeSource), sectionRecord(afterSource)),
+    sections: compareRecords(sectionRecord(beforeParsed.sections), sectionRecord(afterParsed.sections)),
     findings: {
       before: beforeReport.summary,
       after: afterReport.summary,

@@ -1,9 +1,10 @@
 import {lookup} from 'node:dns/promises';
 import {createReadStream} from 'node:fs';
 import {request as requestHttp, type IncomingMessage} from 'node:http';
-import {request as requestHttps} from 'node:https';
+import {request as requestHttps, type RequestOptions} from 'node:https';
 import {isIP, type LookupFunction} from 'node:net';
 import {resolve} from 'node:path';
+import type {Readable} from 'node:stream';
 import {fileURLToPath} from 'node:url';
 
 import {decodeMvt, TileDecodeError, type TileObservation} from './mvt.js';
@@ -58,11 +59,11 @@ export const DEFAULT_SAMPLER_OPTIONS = {
 } as const;
 
 class SamplingError extends Error {
-  readonly code: string;
-  readonly retryable: boolean;
-  readonly budgetExhausted: boolean;
+  public readonly code: string;
+  public readonly retryable: boolean;
+  public readonly budgetExhausted: boolean;
 
-  constructor(code: string, retryable = false, budgetExhausted = false) {
+  public constructor(code: string, retryable = false, budgetExhausted = false) {
     super(code);
     this.name = 'SamplingError';
     this.code = code;
@@ -76,11 +77,9 @@ interface CandidateState {
   attempts: number;
 }
 
-interface AttemptResult {
-  state: CandidateState;
-  bytes?: Uint8Array;
-  error?: unknown;
-}
+type AttemptResult =
+  | {state: CandidateState; bytes: Uint8Array}
+  | {state: CandidateState; error: unknown};
 
 interface PinnedAddress {
   address: string;
@@ -95,7 +94,9 @@ function finiteInteger(value: number, fallback: number, minimum: number): number
 
 function normalizedOptions(options: SamplerOptions): SamplerOptions {
   return {
-    ...options,
+    template: options.template,
+    bounds: options.bounds,
+    zooms: options.zooms,
     concurrency: finiteInteger(options.concurrency, DEFAULT_SAMPLER_OPTIONS.concurrency, 1),
     maxRequests: finiteInteger(options.maxRequests, DEFAULT_SAMPLER_OPTIONS.maxRequests, 0),
     maxNonEmpty: finiteInteger(options.maxNonEmpty, DEFAULT_SAMPLER_OPTIONS.maxNonEmpty, 0),
@@ -164,7 +165,7 @@ export function tileCandidates(
   const candidates = new Map<string, TileCoordinate>();
   const sortedZooms = [...new Set(zooms)]
     .filter((zoom) => Number.isInteger(zoom) && zoom >= 0 && zoom <= 30)
-    .sort((left, right) => left - right);
+    .toSorted((left, right) => left - right);
 
   for (const zoom of sortedZooms) {
     for (const [longitude, latitude] of points) {
@@ -173,9 +174,23 @@ export function tileCandidates(
     }
   }
 
-  return [...candidates.values()].sort(
+  return [...candidates.values()].toSorted(
     (left, right) => left.z - right.z || left.x - right.x || left.y - right.y,
   );
+}
+
+/** Visit one candidate at each zoom before taking a second from any zoom. */
+function interleaveZooms(sorted: TileCoordinate[]): TileCoordinate[] {
+  const rounds: TileCoordinate[][] = [];
+  let previousZoom: number | undefined;
+  let index = 0;
+  for (const coordinate of sorted) {
+    if (coordinate.z !== previousZoom) index = 0;
+    previousZoom = coordinate.z;
+    (rounds[index] ??= []).push(coordinate);
+    index += 1;
+  }
+  return rounds.flat();
 }
 
 function interpolate(template: string, coordinate: TileCoordinate): string {
@@ -208,68 +223,107 @@ function unresolvedItem(
   };
 }
 
-function ipv4Parts(address: string): number[] | undefined {
+type Octets = [number, number, number, number];
+
+function ipv4Parts(address: string): Octets | undefined {
   const parts = address.split('.');
-  if (parts.length !== 4) return undefined;
+  if (parts.length !== 4) return;
   const numbers = parts.map(Number);
-  return numbers.every((part) => Number.isInteger(part) && part >= 0 && part <= 255)
-    ? numbers
-    : undefined;
+  if (numbers.every((part) => Number.isInteger(part) && part >= 0 && part <= 255)) {
+    return numbers as Octets;
+  }
 }
 
-function blockedIpv4(address: string): boolean {
-  const parts = ipv4Parts(address);
-  if (!parts) return false;
-  const [first, second] = parts;
+function blockedIpv4([first, second]: Octets): boolean {
   return (
     first === 0 ||
     first === 10 ||
     first === 127 ||
-    (first === 100 && second! >= 64 && second! <= 127) ||
+    (first === 100 && second >= 64 && second <= 127) ||
     (first === 169 && second === 254) ||
-    (first === 172 && second! >= 16 && second! <= 31) ||
+    (first === 172 && second >= 16 && second <= 31) ||
     (first === 192 && second === 168)
   );
 }
 
 function ipv6Value(address: string): bigint | undefined {
-  let normalized = address.toLowerCase().split('%', 1)[0]!;
-  const dotted = normalized.match(/(\d+\.\d+\.\d+\.\d+)$/)?.[1];
+  let normalized = address;
+  const [dotted] = normalized.match(/\d+\.\d+\.\d+\.\d+$/) ?? [];
   if (dotted) {
     const parts = ipv4Parts(dotted);
-    if (!parts) return undefined;
-    const first = ((parts[0]! << 8) | parts[1]!).toString(16);
-    const second = ((parts[2]! << 8) | parts[3]!).toString(16);
+    if (!parts) return;
+    const first = (parts[0] * 256 + parts[1]).toString(16);
+    const second = (parts[2] * 256 + parts[3]).toString(16);
     normalized = `${normalized.slice(0, -dotted.length)}${first}:${second}`;
   }
 
   const halves = normalized.split('::');
-  if (halves.length > 2) return undefined;
-  const left = halves[0] === '' ? [] : halves[0]!.split(':');
-  const right = halves.length === 1 || halves[1] === '' ? [] : halves[1]!.split(':');
+  if (halves.length > 2) return;
+  const [prefix = '', suffix = ''] = halves;
+  const left = prefix ? prefix.split(':') : [];
+  const right = suffix ? suffix.split(':') : [];
   const omitted = halves.length === 2 ? 8 - left.length - right.length : 0;
   const words = [...left, ...Array.from({length: omitted}, () => '0'), ...right];
   if (omitted < 0 || words.length !== 8 || words.some((word) => !/^[0-9a-f]{1,4}$/.test(word))) {
-    return undefined;
+    return;
   }
-  return words.reduce((value, word) => (value << 16n) | BigInt(`0x${word}`), 0n);
+  return words.reduce((value, word) => value * 0x1_0000n + BigInt(`0x${word}`), 0n);
 }
 
 function blockedIp(address: string): boolean {
-  const normalized = address.toLowerCase().replace(/^\[|\]$/g, '').split('%', 1)[0]!;
-  if (blockedIpv4(normalized)) return true;
+  const normalized = address.toLowerCase().replace(/^\[|\]$/g, '').replace(/%.*/s, '');
+  const parts = ipv4Parts(normalized);
+  if (parts) return blockedIpv4(parts);
   const value = ipv6Value(normalized);
-  if (value === undefined) return false;
-  if ((value >> 32n) === 0xffffn) {
-    const mapped = Number(value & 0xffff_ffffn);
-    return blockedIpv4(
-      `${mapped >>> 24}.${(mapped >>> 16) & 255}.${(mapped >>> 8) & 255}.${mapped & 255}`,
-    );
+  if (typeof value !== 'bigint') return false;
+
+  // IPv4-mapped IPv6 addresses (::ffff:0:0/96) follow the same IPv4 policy.
+  const ipv4Space = 2n ** 32n;
+  if (value / ipv4Space === 0xffffn) {
+    const mapped = Number(value % ipv4Space);
+    return blockedIpv4([
+      Math.floor(mapped / 256 ** 3),
+      Math.floor(mapped / 256 ** 2) % 256,
+      Math.floor(mapped / 256) % 256,
+      mapped % 256,
+    ]);
   }
-  return value === 0n || value === 1n || value >> 121n === 126n || value >> 118n === 1018n;
+  // Unspecified, loopback, unique local (fc00::/7), and link-local (fe80::/10).
+  return (
+    value === 0n ||
+    value === 1n ||
+    value / 2n ** 121n === 126n ||
+    value / 2n ** 118n === 1018n
+  );
 }
 
-async function resolveRemoteTarget(
+function abortable<T>(operation: Promise<T>, signal: AbortSignal): Promise<T> {
+  if (signal.aborted) return Promise.reject(signal.reason);
+  return new Promise<T>((resolvePromise, rejectPromise) => {
+    const abort = (): void => rejectPromise(signal.reason);
+    signal.addEventListener('abort', abort, {once: true});
+    operation.then(resolvePromise, rejectPromise).finally(() => {
+      signal.removeEventListener('abort', abort);
+    }).catch(rejectPromise);
+  });
+}
+
+function pinAddress(
+  addresses: Array<{address: string; family: number}>,
+  allowPrivateNetwork: boolean,
+): PinnedAddress {
+  if (addresses.length === 0) throw new SamplingError('tile-host-unresolved', true);
+  if (!allowPrivateNetwork && addresses.some(({address}) => blockedIp(address))) {
+    throw new SamplingError('tile-private-network-blocked');
+  }
+  const pinned = addresses
+    .filter((address): address is PinnedAddress => address.family === 4 || address.family === 6)
+    .toSorted((left, right) => left.family - right.family || left.address.localeCompare(right.address))[0];
+  if (!pinned) throw new SamplingError('tile-host-unresolved', true);
+  return pinned;
+}
+
+function resolveRemoteTarget(
   url: URL,
   allowPrivateNetwork: boolean,
   signal: AbortSignal,
@@ -286,24 +340,19 @@ async function resolveRemoteTarget(
     if (!allowPrivateNetwork && blockedIp(hostname)) {
       throw new SamplingError('tile-private-network-blocked');
     }
-    return {address: hostname, family: literalFamily as 4 | 6};
+    return Promise.resolve({address: hostname, family: literalFamily as 4 | 6});
   }
 
-  let addresses: Array<{address: string; family: number}>;
-  try {
-    addresses = await abortable(lookup(hostname, {all: true, verbatim: true}), signal);
-  } catch {
+  function unresolvedHost(): never {
     throw new SamplingError(signal.aborted ? 'tile-fetch-timeout' : 'tile-host-unresolved', true);
   }
-  if (addresses.length === 0) throw new SamplingError('tile-host-unresolved', true);
-  if (!allowPrivateNetwork && addresses.some(({address}) => blockedIp(address))) {
-    throw new SamplingError('tile-private-network-blocked');
+
+  try {
+    return abortable(lookup(hostname, {all: true, verbatim: true}), signal)
+      .then((addresses) => pinAddress(addresses, allowPrivateNetwork), unresolvedHost);
+  } catch {
+    return unresolvedHost();
   }
-  const pinned = [...addresses]
-    .filter((address): address is PinnedAddress => address.family === 4 || address.family === 6)
-    .sort((left, right) => left.family - right.family || left.address.localeCompare(right.address))[0];
-  if (!pinned) throw new SamplingError('tile-host-unresolved', true);
-  return pinned;
 }
 
 function discardResponse(response: IncomingMessage): void {
@@ -312,7 +361,7 @@ function discardResponse(response: IncomingMessage): void {
 
 function contentLength(response: IncomingMessage): number | undefined {
   const raw = response.headers['content-length'];
-  if (raw === undefined) return undefined;
+  if (typeof raw === 'undefined') return;
   if (Array.isArray(raw)) throw new SamplingError('tile-content-length-invalid');
   const length = Number(raw);
   if (!Number.isSafeInteger(length) || length < 0) {
@@ -321,7 +370,38 @@ function contentLength(response: IncomingMessage): number | undefined {
   return length;
 }
 
-async function readResponse(
+function readTileStream(
+  stream: Readable,
+  maxResponseBytes: number,
+  claimBytes: (length: number) => boolean,
+): Promise<Uint8Array> {
+  const chunks: Uint8Array[] = [];
+  let responseBytes = 0;
+  const iterator = stream[Symbol.asyncIterator]();
+
+  function readNext(): Promise<Uint8Array> {
+    return iterator.next().then(({done, value: chunk}) => {
+      if (done) return Buffer.concat(chunks, responseBytes);
+      const value = typeof chunk === 'string' ? Buffer.from(chunk) : (chunk as Uint8Array);
+      responseBytes += value.byteLength;
+      if (responseBytes > maxResponseBytes) {
+        throw new SamplingError('tile-response-too-large');
+      }
+      if (!claimBytes(value.byteLength)) {
+        throw new SamplingError('tile-total-bytes-exceeded', false, true);
+      }
+      chunks.push(value);
+      return readNext();
+    });
+  }
+
+  return readNext().catch((error: unknown): never => {
+    stream.destroy();
+    throw error;
+  });
+}
+
+function readResponse(
   response: IncomingMessage,
   maxResponseBytes: number,
   claimBytes: (length: number) => boolean,
@@ -333,37 +413,12 @@ async function readResponse(
     discardResponse(response);
     throw error;
   }
-  if (declaredLength !== undefined && declaredLength > maxResponseBytes) {
+  if (typeof declaredLength === 'number' && declaredLength > maxResponseBytes) {
     discardResponse(response);
     throw new SamplingError('tile-response-too-large');
   }
 
-  const chunks: Uint8Array[] = [];
-  let responseBytes = 0;
-  try {
-    for await (const chunk of response) {
-      const value = typeof chunk === 'string' ? Buffer.from(chunk) : (chunk as Uint8Array);
-      responseBytes += value.byteLength;
-      if (responseBytes > maxResponseBytes) {
-        throw new SamplingError('tile-response-too-large');
-      }
-      if (!claimBytes(value.byteLength)) {
-        throw new SamplingError('tile-total-bytes-exceeded', false, true);
-      }
-      chunks.push(value);
-    }
-  } catch (error) {
-    discardResponse(response);
-    throw error;
-  }
-
-  const bytes = new Uint8Array(responseBytes);
-  let offset = 0;
-  for (const chunk of chunks) {
-    bytes.set(chunk, offset);
-    offset += chunk.byteLength;
-  }
-  return bytes;
+  return readTileStream(response, maxResponseBytes, claimBytes);
 }
 
 function pinnedLookup(address: PinnedAddress): LookupFunction {
@@ -393,24 +448,21 @@ function requestPinned(
   return new Promise((resolveResponse, rejectRequest) => {
     const request = url.protocol === 'https:' ? requestHttps : requestHttp;
     const hostname = url.hostname.replace(/^\[|\]$/g, '');
-    const outgoing = request(
-      url,
-      {
-        method: 'GET',
-        signal,
-        agent: false,
-        family: address.family,
-        lookup: pinnedLookup(address),
-        ...(url.protocol === 'https:' && isIP(hostname) === 0 ? {servername: hostname} : {}),
-      },
-      resolveResponse,
-    );
+    const requestOptions: RequestOptions = {
+      method: 'GET',
+      signal,
+      agent: false,
+      family: address.family,
+      lookup: pinnedLookup(address),
+    };
+    if (url.protocol === 'https:' && isIP(hostname) === 0) requestOptions.servername = hostname;
+    const outgoing = request(url, requestOptions, resolveResponse);
     outgoing.once('error', rejectRequest);
     outgoing.end();
   });
 }
 
-async function fetchRemote(
+function fetchRemote(
   initialUrl: URL,
   options: SamplerOptions,
   signal: AbortSignal,
@@ -418,43 +470,46 @@ async function fetchRemote(
   takeRequest: TakeRequest,
   coordinate: TileCoordinate,
 ): Promise<Uint8Array> {
-  let url = initialUrl;
-  for (let redirectCount = 0; ; redirectCount += 1) {
-    const address = await resolveRemoteTarget(url, options.allowPrivateNetwork, signal);
-    if (!takeRequest(coordinate)) {
-      throw new SamplingError('sampling-budget-exhausted', false, true);
-    }
-    let response: IncomingMessage;
-    try {
-      response = await requestPinned(url, address, signal);
-    } catch {
-      throw new SamplingError(signal.aborted ? 'tile-fetch-timeout' : 'tile-fetch-failed', true);
-    }
-
-    const status = response.statusCode ?? 0;
-    if (status >= 300 && status < 400) {
-      const locationHeader = response.headers.location;
-      const location = Array.isArray(locationHeader) ? undefined : locationHeader;
-      discardResponse(response);
-      if (!location) throw new SamplingError('tile-redirect-location-missing');
-      if (redirectCount >= MAX_REDIRECTS) throw new SamplingError('tile-redirect-limit');
-      try {
-        url = new URL(location, url);
-      } catch {
-        throw new SamplingError('tile-redirect-invalid');
-      }
-      continue;
-    }
-    if (status < 200 || status >= 300) {
-      discardResponse(response);
-      const retryable = status === 408 || status === 429 || status >= 500;
-      throw new SamplingError('tile-http-error', retryable);
-    }
-    return readResponse(response, options.maxResponseBytes, claimBytes);
+  function follow(url: URL, redirectCount: number): Promise<Uint8Array> {
+    return resolveRemoteTarget(url, options.allowPrivateNetwork, signal)
+      .then((address) => {
+        if (!takeRequest(coordinate)) {
+          throw new SamplingError('sampling-budget-exhausted', false, true);
+        }
+        return requestPinned(url, address, signal).catch((): never => {
+          throw new SamplingError(signal.aborted ? 'tile-fetch-timeout' : 'tile-fetch-failed', true);
+        });
+      })
+      .then((response) => {
+        const status = response.statusCode ?? 0;
+        if (status >= 300 && status < 400) {
+          const locationHeader = response.headers.location;
+          discardResponse(response);
+          if (Array.isArray(locationHeader) || !locationHeader) {
+            throw new SamplingError('tile-redirect-location-missing');
+          }
+          if (redirectCount >= MAX_REDIRECTS) throw new SamplingError('tile-redirect-limit');
+          let target: URL;
+          try {
+            target = new URL(locationHeader, url);
+          } catch {
+            throw new SamplingError('tile-redirect-invalid');
+          }
+          return follow(target, redirectCount + 1);
+        }
+        if (status < 200 || status >= 300) {
+          discardResponse(response);
+          const retryable = status === 408 || status === 429 || status >= 500;
+          throw new SamplingError('tile-http-error', retryable);
+        }
+        return readResponse(response, options.maxResponseBytes, claimBytes);
+      });
   }
+
+  return follow(initialUrl, 0);
 }
 
-async function readLocal(
+function readLocal(
   template: string,
   coordinate: TileCoordinate,
   signal: AbortSignal,
@@ -465,32 +520,17 @@ async function readLocal(
   const path = interpolated.startsWith('file://')
     ? fileURLToPath(new URL(interpolated))
     : resolve(interpolated);
-  const chunks: Uint8Array[] = [];
-  let responseBytes = 0;
-  try {
-    for await (const chunk of createReadStream(path, {signal})) {
-      const bytes = chunk as Uint8Array;
-      responseBytes += bytes.byteLength;
-      if (responseBytes > maxResponseBytes) {
-        throw new SamplingError('tile-response-too-large');
-      }
-      if (!claimBytes(bytes.byteLength)) {
-        throw new SamplingError('tile-total-bytes-exceeded', false, true);
-      }
-      chunks.push(bytes);
-    }
-  } catch (error) {
+  function readFailure(error: unknown): never {
     if (error instanceof SamplingError) throw error;
     throw new SamplingError(signal.aborted ? 'tile-fetch-timeout' : 'tile-file-read-failed');
   }
 
-  const result = new Uint8Array(responseBytes);
-  let offset = 0;
-  for (const chunk of chunks) {
-    result.set(chunk, offset);
-    offset += chunk.byteLength;
+  try {
+    return readTileStream(createReadStream(path, {signal}), maxResponseBytes, claimBytes)
+      .catch(readFailure);
+  } catch (error) {
+    return readFailure(error);
   }
-  return result;
 }
 
 function defaultFetcher(
@@ -526,27 +566,19 @@ function defaultFetcher(
   throw new SamplingError('tile-template-not-inspectable');
 }
 
-function abortable<T>(operation: Promise<T>, signal: AbortSignal): Promise<T> {
-  if (signal.aborted) return Promise.reject(signal.reason);
-  return new Promise<T>((resolvePromise, rejectPromise) => {
-    const abort = () => rejectPromise(signal.reason);
-    signal.addEventListener('abort', abort, {once: true});
-    operation.then(resolvePromise, rejectPromise).finally(() => {
-      signal.removeEventListener('abort', abort);
-    });
-  });
-}
-
 function structureParts(observation: TileObservation): string[] {
   const parts: string[] = [];
-  for (const layerName of Object.keys(observation.layers).sort()) {
-    const layer = observation.layers[layerName]!;
+  for (const layerName of Object.keys(observation.layers).toSorted()) {
+    const layer = observation.layers[layerName];
+    if (!layer) continue;
     parts.push(`layer:${layerName}`);
     for (const geometry of layer.geometries) parts.push(`geometry:${layerName}:${geometry}`);
     if (layer.stableIdObserved) parts.push(`stable-id:${layerName}`);
-    for (const fieldName of Object.keys(layer.fields).sort()) {
+    for (const fieldName of Object.keys(layer.fields).toSorted()) {
       parts.push(`field:${layerName}:${fieldName}`);
-      for (const type of layer.fields[fieldName]!.types) {
+      const field = layer.fields[fieldName];
+      if (!field) continue;
+      for (const type of field.types) {
         parts.push(`type:${layerName}:${fieldName}:${type}`);
       }
     }
@@ -573,8 +605,7 @@ function errorDetails(error: unknown): {
   return {code: 'tile-fetch-failed', retryable: true, budgetExhausted: false};
 }
 
-/** Samples MVT candidates within explicit request, byte, retry, and stability bounds. */
-export async function sampleTiles(
+function runSampling(
   inputOptions: SamplerOptions,
   injectedFetcher?: TileFetcher,
 ): Promise<SamplingResult> {
@@ -582,7 +613,8 @@ export async function sampleTiles(
   const retainedTemplate = sanitizeReference(options.template).value;
   const observations: SamplingResult['observations'] = [];
   const unresolved: UnresolvedItem[] = [];
-  const candidates = tileCandidates(options.bounds, options.zooms);
+  const candidates = interleaveZooms(tileCandidates(options.bounds, options.zooms));
+  const uncoveredZooms = new Set(candidates.map(({z}) => z));
   const summary: SamplingSummary = {
     requested: 0,
     decoded: 0,
@@ -638,65 +670,76 @@ export async function sampleTiles(
         'The tile template cannot be fetched under the sampling safety policy.',
       ),
     );
-    return {observations, summary, unresolved};
-  }
-
-  if (options.maxNonEmpty === 0) {
-    summary.stopReason = 'non-empty-limit';
-    return {observations, summary, unresolved};
+    return Promise.resolve({observations, summary, unresolved});
   }
 
   let candidateIndex = 0;
   let retryQueue: CandidateState[] = [];
-  let stopped = false;
+  let stopped = options.maxNonEmpty === 0;
+  if (stopped) summary.stopReason = 'non-empty-limit';
   let requestBudgetPreventedWork = false;
-  const batchLimit = injectedFetcher ? options.concurrency : 1;
 
-  while (!stopped && !budgetExhausted && summary.requested < options.maxRequests) {
-    const batch: CandidateState[] = [];
-    while (batch.length < batchLimit && summary.requested < options.maxRequests) {
-      const state = retryQueue.shift() ??
-        (candidateIndex < candidates.length
-          ? {coordinate: candidates[candidateIndex++]!, attempts: 0}
-          : undefined);
-      if (!state) break;
-      state.attempts += 1;
-      batch.push(state);
-    }
-    if (batch.length === 0) break;
+  function recordObservation(coordinate: TileCoordinate, bytes: Uint8Array): void {
+    try {
+      const observation = decodeMvt(
+        bytes,
+        evidence(retainedTemplate, coordinate),
+        options.maxResponseBytes,
+      );
+      summary.decoded += 1;
+      observations.push({coordinate, observation});
+      if (!isNonEmpty(observation)) {
+        summary.empty += 1;
+        stableCount = 0;
+        return;
+      }
 
-    const results = await Promise.all(
-      batch.map(async (state): Promise<AttemptResult> => {
-        const signal = AbortSignal.timeout(options.timeoutMs);
-        try {
-          if (injectedFetcher && !takeRequest(state.coordinate)) {
-            throw new SamplingError('sampling-budget-exhausted', false, true);
-          }
-          const bytes = await abortable(fetcher(state.coordinate, signal), signal);
-          return {state, bytes};
-        } catch (error) {
-          return {
-            state,
-            error:
-              signal.aborted && !(error instanceof SamplingError)
-                ? new SamplingError('tile-fetch-timeout', true)
-                : error,
-          };
-        }
-      }),
-    );
-
-    const nextRetries: CandidateState[] = [];
-    for (const result of results) {
-      if (stopped) continue;
-      if (result.error === undefined && injectedFetcher) {
-        if (result.bytes!.byteLength > options.maxResponseBytes) {
-          result.error = new SamplingError('tile-response-too-large');
-        } else if (!claimBytes(result.bytes!.byteLength)) {
-          result.error = new SamplingError('tile-total-bytes-exceeded', false, true);
+      nonEmpty += 1;
+      uncoveredZooms.delete(coordinate.z);
+      let addedStructure = false;
+      for (const part of structureParts(observation)) {
+        if (!knownStructure.has(part)) {
+          knownStructure.add(part);
+          addedStructure = true;
         }
       }
-      if (result.error !== undefined) {
+      stableCount = addedStructure ? 0 : stableCount + 1;
+      if (nonEmpty >= options.maxNonEmpty) {
+        summary.stopReason = 'non-empty-limit';
+        stopped = true;
+      } else if (uncoveredZooms.size === 0 && stableCount >= options.stableStop) {
+        summary.stopReason = 'structure-stable';
+        stopped = true;
+      }
+    } catch (error) {
+      summary.failed += 1;
+      const decodeCode = error instanceof TileDecodeError ? error.code : 'tile-decode-failed';
+      unresolved.push(
+        unresolvedItem(
+          retainedTemplate,
+          decodeCode,
+          decodeCode === 'tile-decoded-too-large'
+            ? 'Decoded tile output exceeded the configured per-response byte budget.'
+            : decodeCode === 'tile-unsafe-64-bit-value'
+              ? 'A tile integer value exceeded the JavaScript safe integer range and the tile was not observed.'
+              : 'Fetched bytes could not be decoded as an MVT tile.',
+          coordinate,
+        ),
+      );
+    }
+  }
+
+  function processBatch(results: AttemptResult[]): void {
+    const nextRetries: CandidateState[] = [];
+    for (let result of results) {
+      if ('bytes' in result && injectedFetcher) {
+        if (result.bytes.byteLength > options.maxResponseBytes) {
+          result = {state: result.state, error: new SamplingError('tile-response-too-large')};
+        } else if (!claimBytes(result.bytes.byteLength)) {
+          result = {state: result.state, error: new SamplingError('tile-total-bytes-exceeded', false, true)};
+        }
+      }
+      if ('error' in result) {
         const details = errorDetails(result.error);
         if (details.budgetExhausted) budgetExhausted = true;
         const retryAllowed =
@@ -722,73 +765,115 @@ export async function sampleTiles(
         continue;
       }
 
-      try {
-        const observation = decodeMvt(
-          result.bytes!,
-          evidence(retainedTemplate, result.state.coordinate),
-          options.maxResponseBytes,
-        );
-        summary.decoded += 1;
-        observations.push({coordinate: result.state.coordinate, observation});
-        if (!isNonEmpty(observation)) {
-          summary.empty += 1;
-          stableCount = 0;
-          continue;
-        }
+      recordObservation(result.state.coordinate, result.bytes);
+    }
+    retryQueue = nextRetries.concat(retryQueue);
+  }
 
-        nonEmpty += 1;
-        let addedStructure = false;
-        for (const part of structureParts(observation)) {
-          if (!knownStructure.has(part)) {
-            knownStructure.add(part);
-            addedStructure = true;
-          }
-        }
-        stableCount = addedStructure ? 0 : stableCount + 1;
-        if (nonEmpty >= options.maxNonEmpty) {
-          summary.stopReason = 'non-empty-limit';
-          stopped = true;
-        } else if (stableCount >= options.stableStop) {
-          summary.stopReason = 'structure-stable';
-          stopped = true;
-        }
-      } catch (error) {
-        summary.failed += 1;
-        const decodeCode = error instanceof TileDecodeError ? error.code : 'tile-decode-failed';
+  function nextBatch(): CandidateState[] {
+    if (stopped || budgetExhausted || summary.requested >= options.maxRequests) return [];
+    // The first non-empty tile always adds structure. Bound dispatch so every
+    // in-flight result can be processed, even if all subsequent tiles are stable.
+    const untilStable = options.stableStop - stableCount + (nonEmpty === 0 ? 1 : 0);
+    const batchLimit = Math.min(
+      injectedFetcher ? options.concurrency : 1,
+      options.maxRequests - summary.requested,
+      options.maxNonEmpty - nonEmpty,
+      Math.max(untilStable, uncoveredZooms.size),
+    );
+    const batch: CandidateState[] = [];
+    while (batch.length < batchLimit) {
+      let state = retryQueue.shift();
+      if (!state) {
+        const coordinate = candidates[candidateIndex];
+        if (!coordinate) break;
+        candidateIndex += 1;
+        state = {coordinate, attempts: 0};
+      }
+      state.attempts += 1;
+      batch.push(state);
+    }
+    return batch;
+  }
+
+  function attempt(state: CandidateState): Promise<AttemptResult> {
+    const signal = AbortSignal.timeout(options.timeoutMs);
+    function failed(error: unknown): AttemptResult {
+      return {
+        state,
+        error:
+          signal.aborted && !(error instanceof SamplingError)
+            ? new SamplingError('tile-fetch-timeout', true)
+            : error,
+      };
+    }
+
+    try {
+      if (injectedFetcher && !takeRequest(state.coordinate)) {
+        throw new SamplingError('sampling-budget-exhausted', false, true);
+      }
+      return abortable(fetcher(state.coordinate, signal), signal)
+        .then((bytes) => ({state, bytes}))
+        .catch(failed);
+    } catch (error) {
+      return Promise.resolve(failed(error));
+    }
+  }
+
+  function runBatches(): Promise<void> {
+    const batch = nextBatch();
+    if (batch.length === 0) return Promise.resolve();
+    return Promise.all(batch.map(attempt)).then((results) => {
+      processBatch(results);
+      return runBatches();
+    });
+  }
+
+  return runBatches().then(() => {
+
+    if (!stopped) {
+      const requestBudgetExhausted =
+        summary.requested >= options.maxRequests &&
+        (requestBudgetPreventedWork || candidateIndex < candidates.length || retryQueue.length > 0);
+      if (budgetExhausted || requestBudgetExhausted) {
+        summary.stopReason = 'budget-exhausted';
         unresolved.push(
           unresolvedItem(
             retainedTemplate,
-            decodeCode,
-            decodeCode === 'tile-decoded-too-large'
-              ? 'Decoded tile output exceeded the configured per-response byte budget.'
-              : decodeCode === 'tile-unsafe-64-bit-value'
-                ? 'A tile integer value exceeded the JavaScript safe integer range and the tile was not observed.'
-                : 'Fetched bytes could not be decoded as an MVT tile.',
-            result.state.coordinate,
+            'sampling-budget-exhausted',
+            'Sampling stopped at the configured request or total-byte budget.',
           ),
         );
+      } else {
+        summary.stopReason = 'candidates-exhausted';
       }
     }
-    retryQueue = [...nextRetries, ...retryQueue];
-  }
 
-  if (!stopped) {
-    const requestBudgetExhausted =
-      summary.requested >= options.maxRequests &&
-      (requestBudgetPreventedWork || candidateIndex < candidates.length || retryQueue.length > 0);
-    if (budgetExhausted || requestBudgetExhausted) {
-      summary.stopReason = 'budget-exhausted';
-      unresolved.push(
-        unresolvedItem(
-          retainedTemplate,
-          'sampling-budget-exhausted',
-          'Sampling stopped at the configured request or total-byte budget.',
-        ),
-      );
-    } else {
-      summary.stopReason = 'candidates-exhausted';
+    // Entirely failed runs already carry the per-tile failure evidence.
+    if (summary.decoded > 0 || summary.stopReason !== 'candidates-exhausted') {
+      for (const zoom of uncoveredZooms) {
+        const location = `#/tiles/${zoom}`;
+        unresolved.push({
+          code: 'zoom-unobserved',
+          location,
+          message: `No sampled features were observed at zoom ${zoom}.`,
+          evidence: [{kind: 'tile-sampled', input: retainedTemplate, location}],
+        });
+      }
     }
-  }
 
-  return {observations, summary, unresolved};
+    return {observations, summary, unresolved};
+  });
+}
+
+/** Samples MVT candidates within explicit request, byte, retry, and stability bounds. */
+export function sampleTiles(
+  inputOptions: SamplerOptions,
+  injectedFetcher?: TileFetcher,
+): Promise<SamplingResult> {
+  try {
+    return runSampling(inputOptions, injectedFetcher);
+  } catch (error) {
+    return Promise.reject(error);
+  }
 }

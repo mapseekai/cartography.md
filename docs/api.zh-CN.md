@@ -45,6 +45,10 @@ import {
 
 `0.4.0` 保留未知根键与扩展属性。不支持的文档版本会在 `version` 路径返回 `schema` 诊断，不会隐式升级 `0.3.0` 文档。语义细节见[视觉语义](visual-semantics.md)与 [0.3 → 0.4 迁移说明](migrations/0.3-to-0.4.zh-CN.md)。
 
+文件读取失败，或文件、标准输入含有非法 UTF-8 字节时，`lintFile` 返回的 Promise 会被拒绝。合法编码的 UTF-8 BOM 会保留到解析阶段，触发 `yaml-bom-prohibited` 诊断。
+
+`diffCartography` 将空数组和空对象视为不同的叶子值。同名自定义章节按出现顺序比较所有正文。只要仍保留这个标题，修改、删除或调换其中的章节都会在 `sections.modified` 中报告一次该标题。
+
 ## `parseCartography(source)`
 
 拒绝禁止的 YAML 表示层特性，用 `cartographySchema` 校验 front matter，提取顶层 `##` 章节，规范化已识别标题，并报告重复的规范章节。

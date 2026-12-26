@@ -1,12 +1,35 @@
 import {describe, expect, it} from 'vitest';
-import {lint} from '../linter/index.js';
-import {parseCartography} from '../parser/parse.js';
-import {canonicalSectionName} from '../parser/sections.js';
+import {lint} from '#core/linter/index';
+import {parseCartography} from '#core/parser/parse';
+import {canonicalSectionName} from '#core/parser/sections';
 
-const doc = (yaml = '', body = '## Overview\n\nText.') =>
+const doc = (yaml = '', body = '## Overview\n\nText.'): string =>
   `---\nversion: "0.4.0"\nname: Test\n${yaml}---\n${body}`;
 
 describe('YAML representation checks', () => {
+  it.each(['|-', '>-'])('requires quotes around references in %s block scalars', (style) => {
+    const input = doc('colors:\n  ink: red\n  copy: ' + style + '\n    {colors.ink}\n');
+    expect(parseCartography(input).findings).toContainEqual(
+      expect.objectContaining({ruleId: 'yaml-reference-unquoted', line: 6}),
+    );
+  });
+
+  it('distinguishes a flow mapping with an empty value from an unquoted reference', () => {
+    const input = doc('custom: {flag}\n');
+    expect(lint(input).valid).toBe(true);
+    expect(parseCartography(input).rawFrontmatter).toMatchObject({custom: {flag: null}});
+    expect(lint(doc('custom: {colors.ink}\n')).findings).toContainEqual(
+      expect.objectContaining({ruleId: 'yaml-reference-unquoted'}),
+    );
+  });
+
+  it('rejects a document end marker with a comment, but permits it in block text', () => {
+    expect(parseCartography(doc('... # end\n')).findings).toContainEqual(
+      expect.objectContaining({ruleId: 'yaml-document-end-prohibited', line: 4}),
+    );
+    expect(lint(doc('description: |\n  ... # example\n')).valid).toBe(true);
+  });
+
   it.each([
     'description: "Use *primary and !important with &anchor and <<: text"\n',
     "description: 'Use *primary and !important with &anchor and <<: text'\n",
@@ -45,7 +68,7 @@ describe('list section boundaries', () => {
   ])('ignores list headings after blank lines: %s', (list) => {
     const parsed = parseCartography(doc('', `## Overview\n\n${list}\n\n## Colors\n\nActual.`));
     expect(parsed.sections.map((section) => section.heading)).toEqual(['Overview', 'Colors']);
-    expect(parsed.sections[0]?.body).toContain(list);
+    expect(parsed.sections[0]).toMatchObject({body: expect.stringContaining(list)});
     expect(parsed.findings).not.toContainEqual(expect.objectContaining({ruleId: 'duplicate-section'}));
   });
 

@@ -1,13 +1,14 @@
 import {EventEmitter} from 'node:events';
-import {mkdtemp, rm, writeFile} from 'node:fs/promises';
+import {mkdtempSync, rmSync, writeFileSync} from 'node:fs';
+import type {RequestListener, Server} from 'node:http';
 import {tmpdir} from 'node:os';
 import {join} from 'node:path';
 import {Readable} from 'node:stream';
-import type {AddressInfo} from 'node:net';
+import {setTimeout as delay} from 'node:timers/promises';
 import {gzipSync} from 'node:zlib';
 
 import {create} from '@mapbox/mvt-fixtures';
-import {afterEach, beforeEach, describe, expect, it, vi} from 'vitest';
+import {afterEach, assert, beforeEach, describe, expect, it, onTestFinished, vi} from 'vitest';
 
 const transportMocks = vi.hoisted(() => ({
   lookup: vi.fn(),
@@ -23,12 +24,13 @@ import {
   sampleTiles,
   tileCandidates,
   type SamplerOptions,
+  type SamplingResult,
   type TileFetcher,
-} from '../src/sampling.js';
-import {stableJson} from '../src/stable-json.js';
+} from '#src/sampling';
+import {stableJson} from '#src/stable-json';
 
 function options(overrides: Partial<SamplerOptions> = {}): SamplerOptions {
-  return {
+  const defaults: SamplerOptions = {
     template: 'https://tiles.example/{z}/{x}/{y}.pbf',
     bounds: [-180, -85, 180, 85],
     zooms: [4, 5],
@@ -41,8 +43,8 @@ function options(overrides: Partial<SamplerOptions> = {}): SamplerOptions {
     maxResponseBytes: 5 * 1024 * 1024,
     maxTotalBytes: 50 * 1024 * 1024,
     allowPrivateNetwork: false,
-    ...overrides,
   };
+  return Object.assign(defaults, overrides);
 }
 
 function pointTile(layerName = 'places'): Uint8Array {
@@ -75,25 +77,35 @@ function unsafeIntegerTile(): Uint8Array {
   }).buffer;
 }
 
+class FakeStream extends Readable {
+  public statusCode = 0;
+  public headers: Record<string, string> = {};
+}
+
+class FakeRequest extends EventEmitter {
+  public declare end: () => void;
+  public declare destroy: (error?: Error) => void;
+}
+
 interface FakeResponse {
-  stream: Readable & {statusCode: number; headers: Record<string, string>};
+  stream: FakeStream;
   destroySpy: ReturnType<typeof vi.fn>;
 }
 
 function fakeResponse(
   statusCode: number,
   headers: Record<string, string> = {},
-  body = new Uint8Array(),
+  body: Uint8Array = new Uint8Array(),
 ): FakeResponse {
   let sent = false;
-  const stream = new Readable({
-    read() {
+  const stream = new FakeStream({
+    read(): void {
       if (sent) return;
       sent = true;
       if (body.byteLength > 0) this.push(body);
       this.push(null);
     },
-  }) as FakeResponse['stream'];
+  });
   stream.statusCode = statusCode;
   stream.headers = headers;
   const originalDestroy = stream.destroy.bind(stream);
@@ -122,18 +134,18 @@ function installHttpResponses(responses: FakeResponse[], lookupAll = false): {
       const response = queue.shift();
       if (!response) throw new Error('Unexpected outbound request.');
       requestedHosts.push(input.hostname);
-      servernames.push(
-        typeof requestOptions.servername === 'string' ? requestOptions.servername : undefined,
-      );
+      const {servername} = requestOptions;
+      if (typeof servername === 'string' || typeof servername === 'undefined') {
+        servernames.push(servername);
+      } else {
+        throw new TypeError('Expected a string servername when specified.');
+      }
       agents.push(requestOptions.agent);
-      const requestEmitter = new EventEmitter() as EventEmitter & {
-        end(): void;
-        destroy(error?: Error): void;
-      };
-      requestEmitter.destroy = (error?: Error) => {
+      const requestEmitter = new FakeRequest();
+      requestEmitter.destroy = (error?: Error): void => {
         if (error) requestEmitter.emit('error', error);
       };
-      requestEmitter.end = () => {
+      requestEmitter.end = (): void => {
         const pinnedLookup = requestOptions.lookup as
           | ((
               hostname: string,
@@ -155,11 +167,11 @@ function installHttpResponses(responses: FakeResponse[], lookupAll = false): {
             return;
           }
           if (lookupAll) {
-            if (!Array.isArray(address) || address.length !== 1) {
+            if (!Array.isArray(address) || address.length !== 1 || !address[0]) {
               requestEmitter.emit('error', new TypeError('ERR_INVALID_IP_ADDRESS'));
               return;
             }
-            pinnedAddresses.push(address[0]!.address);
+            pinnedAddresses.push(address[0].address);
           } else {
             if (typeof address !== 'string') {
               requestEmitter.emit('error', new TypeError('ERR_INVALID_IP_ADDRESS'));
@@ -185,15 +197,47 @@ beforeEach(() => {
   transportMocks.lookup.mockResolvedValue([{address: '93.184.216.34', family: 4}]);
   vi.stubGlobal(
     'fetch',
-    vi.fn(async () => {
-      throw new Error('Global fetch must not perform the verified connection.');
-    }),
+    vi.fn().mockRejectedValue(new Error('Global fetch must not perform the verified connection.')),
   );
 });
 
 afterEach(() => {
   vi.unstubAllGlobals();
 });
+
+function withHttpServer(
+  listener: RequestListener,
+  run: (port: number, server: Server) => Promise<void>,
+  dnsLookup?: () => Promise<Array<{address: string; family: number}>>,
+): Promise<void> {
+  return vi.importActual<typeof import('node:http')>('node:http').then(({createServer}) => {
+    const server = createServer(listener);
+    onTestFinished(() => {
+      return new Promise<void>((resolveClose) => {
+        server.close(() => {
+          vi.doUnmock('node:dns/promises');
+          vi.resetModules();
+          resolveClose();
+        });
+        server.closeAllConnections();
+      });
+    });
+
+    return new Promise<void>((resolveListen, rejectListen) => {
+      server.once('error', rejectListen);
+      server.listen(0, '127.0.0.1', resolveListen);
+    }).then(() => {
+      const address = server.address();
+      if (!address || typeof address === 'string') throw new Error('Expected an HTTP port.');
+      vi.resetModules();
+      if (dnsLookup) vi.doMock('node:dns/promises', () => ({lookup: dnsLookup}));
+      else vi.doUnmock('node:dns/promises');
+      vi.doUnmock('node:http');
+      vi.doUnmock('node:https');
+      return run(address.port, server);
+    });
+  });
+}
 
 describe('tileCandidates', () => {
   it('sorts zooms and coordinates while removing duplicate center, corner, and quarter tiles', () => {
@@ -222,161 +266,227 @@ describe('tileCandidates', () => {
 });
 
 describe('sampleTiles', () => {
-  it('never exceeds the configured fetch concurrency', async () => {
+  it.each([1, 4])('samples both zooms before stability at concurrency %i', (concurrency) => {
+    return sampleTiles(
+      options({zooms: [12, 4, 12], concurrency, maxRequests: 24}),
+      ({z}) => Promise.resolve(pointTile(z === 4 ? 'land' : 'poi')),
+    ).then((result) => {
+      expect(result.summary.coordinates.slice(0, 2).map(({z}) => z)).toEqual([4, 12]);
+      expect(result.summary).toMatchObject({requested: 10, decoded: 10, stopReason: 'structure-stable'});
+      expect(result.observations.flatMap(({observation}) => Object.keys(observation.layers)))
+        .toContain('poi');
+      return expect(result.unresolved).toEqual([]);
+    });
+  });
+
+  it('reports zooms skipped under a tight request budget', () => {
+    return sampleTiles(
+      options({zooms: [4, 8, 12], maxRequests: 2}),
+      () => Promise.resolve(pointTile()),
+    ).then((result) => {
+      expect(result.summary.coordinates.map(({z}) => z)).toEqual([4, 8]);
+      return expect(result.unresolved).toContainEqual(expect.objectContaining({
+        code: 'zoom-unobserved', location: '#/tiles/12',
+      }));
+    });
+  });
+
+  it('keeps sampling when a zoom fails and identifies its coverage gap', () => {
+    return sampleTiles(
+      options({zooms: [4, 12], retries: 0, stableStop: 1}),
+      ({z}) => {
+        if (z === 12) return Promise.reject(new Error('unavailable'));
+        return Promise.resolve(pointTile());
+      },
+    ).then((result) => {
+      expect(result.summary).toMatchObject({
+        requested: 18, decoded: 9, failed: 9, stopReason: 'candidates-exhausted',
+      });
+      return expect(result.unresolved).toContainEqual(expect.objectContaining({
+        code: 'zoom-unobserved', location: '#/tiles/12',
+      }));
+    });
+  });
+
+  it('respects the non-empty limit even before zoom coverage is complete', () => {
+    return sampleTiles(options({maxNonEmpty: 1}), () => Promise.resolve(pointTile())).then((result) => {
+      expect(result.summary).toMatchObject({requested: 1, decoded: 1, stopReason: 'non-empty-limit'});
+      return expect(result.unresolved).toContainEqual(expect.objectContaining({
+        code: 'zoom-unobserved', location: '#/tiles/5',
+      }));
+    });
+  });
+
+  it('waits for feature evidence after an empty tile at another zoom', () => {
+    let high = 0;
+    return sampleTiles(
+      options({zooms: [4, 12], concurrency: 1, stableStop: 1}),
+      ({z}) => {
+        if (z === 12) high += 1;
+        return Promise.resolve(z === 12 && high === 1 ? new Uint8Array() : pointTile());
+      },
+    ).then((result) => {
+      expect(high).toBe(2);
+      expect(result.summary).toMatchObject({requested: 4, decoded: 4, empty: 1});
+      return expect(result.unresolved).toEqual([]);
+    });
+  });
+
+  it('never exceeds the configured fetch concurrency', () => {
     let active = 0;
     let peak = 0;
-    const fetcher: TileFetcher = async () => {
+    const fetcher: TileFetcher = () => {
       active += 1;
       peak = Math.max(peak, active);
-      await new Promise((resolve) => setTimeout(resolve, 2));
-      active -= 1;
-      return new Uint8Array();
+      return delay(2, new Uint8Array()).finally(() => {
+        active -= 1;
+      });
     };
 
-    const result = await sampleTiles(options({maxRequests: 12, retries: 0}), fetcher);
-
-    expect(peak).toBe(4);
-    expect(result.summary.requested).toBe(12);
-    expect(result.summary.stopReason).toBe('budget-exhausted');
+    return sampleTiles(options({maxRequests: 12, retries: 0}), fetcher).then((result) => {
+      expect(peak).toBe(4);
+      expect(result.summary.requested).toBe(12);
+      return expect(result.summary.stopReason).toBe('budget-exhausted');
+    });
   });
 
-  it('performs only the initial attempt plus two configured retries', async () => {
+  it('performs only the initial attempt plus two configured retries', () => {
     let attempts = 0;
-    const fetcher: TileFetcher = async () => {
+    const fetcher: TileFetcher = () => {
       attempts += 1;
-      throw new Error('temporary failure');
+      return Promise.reject(new Error('temporary failure'));
     };
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({bounds: [0, 0, 0, 0], zooms: [0], maxRequests: 20}),
       fetcher,
-    );
-
-    expect(attempts).toBe(3);
-    expect(result.summary).toMatchObject({requested: 3, failed: 1});
-    expect(result.unresolved.map((item) => item.code)).toEqual(['tile-fetch-failed']);
-    expect(result.summary.stopReason).toBe('candidates-exhausted');
+    ).then((result) => {
+      expect(attempts).toBe(3);
+      expect(result.summary).toMatchObject({requested: 3, failed: 1});
+      expect(result.unresolved.map((item) => item.code)).toEqual(['tile-fetch-failed']);
+      return expect(result.summary.stopReason).toBe('candidates-exhausted');
+    });
   });
 
-  it('counts retry attempts against maxRequests and never retries forever', async () => {
+  it('counts retry attempts against maxRequests and never retries forever', () => {
     let attempts = 0;
-    const fetcher: TileFetcher = async () => {
+    const fetcher: TileFetcher = () => {
       attempts += 1;
-      throw new Error('still unavailable');
+      return Promise.reject(new Error('still unavailable'));
     };
 
-    const result = await sampleTiles(options({maxRequests: 5, retries: 20}), fetcher);
-
-    expect(attempts).toBe(5);
-    expect(result.summary.requested).toBe(5);
-    expect(result.summary.stopReason).toBe('budget-exhausted');
+    return sampleTiles(options({maxRequests: 5, retries: 20}), fetcher).then((result) => {
+      expect(attempts).toBe(5);
+      expect(result.summary.requested).toBe(5);
+      return expect(result.summary.stopReason).toBe('budget-exhausted');
+    });
   });
 
-  it('reports candidates exhausted when the final successful candidate exactly meets the budget', async () => {
-    const result = await sampleTiles(
+  it('reports candidates exhausted when the final successful candidate exactly meets the budget', () => {
+    return sampleTiles(
       options({
         bounds: [0, 0, 0, 0],
         zooms: [0],
         maxRequests: 1,
         retries: 2,
       }),
-      async () => pointTile(),
-    );
-
-    expect(result.summary.requested).toBe(1);
-    expect(result.summary.stopReason).toBe('candidates-exhausted');
-    expect(result.unresolved.map((item) => item.code)).not.toContain(
-      'sampling-budget-exhausted',
-    );
-  });
-
-  it('stops after eight consecutive non-empty observations add no structure', async () => {
-    const tile = pointTile();
-    const fetcher: TileFetcher = async () => tile;
-
-    const result = await sampleTiles(options({concurrency: 1, retries: 0}), fetcher);
-
-    expect(result.observations).toHaveLength(9);
-    expect(result.summary).toMatchObject({requested: 9, decoded: 9, empty: 0, failed: 0});
-    expect(result.summary.stopReason).toBe('structure-stable');
-  });
-
-  it('samples explicit local file templates without network access', async () => {
-    const directory = await mkdtemp(join(tmpdir(), 'cartography-sampling-'));
-    try {
-      await writeFile(join(directory, '0-0-0.pbf'), pointTile('local'));
-
-      const result = await sampleTiles(
-        options({
-          template: join(directory, '{z}-{x}-{y}.pbf'),
-          bounds: [0, 0, 0, 0],
-          zooms: [0],
-          retries: 0,
-        }),
+      () => Promise.resolve(pointTile()),
+    ).then((result) => {
+      expect(result.summary.requested).toBe(1);
+      expect(result.summary.stopReason).toBe('candidates-exhausted');
+      return expect(result.unresolved.map((item) => item.code)).not.toContain(
+        'sampling-budget-exhausted',
       );
-
-      expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
-      expect(result.observations[0]?.observation.layers.local.featureCount).toBe(1);
-    } finally {
-      await rm(directory, {recursive: true});
-    }
+    });
   });
 
-  it('returns unsupported protocols as unresolved without retaining URL credentials', async () => {
-    const result = await sampleTiles(
+  it('stops after eight consecutive non-empty observations add no structure', () => {
+    const tile = pointTile();
+    const fetcher: TileFetcher = () => Promise.resolve(tile);
+
+    return sampleTiles(options({concurrency: 1, retries: 0}), fetcher).then((result) => {
+      expect(result.observations).toHaveLength(9);
+      expect(result.summary).toMatchObject({requested: 9, decoded: 9, empty: 0, failed: 0});
+      return expect(result.summary.stopReason).toBe('structure-stable');
+    });
+  });
+
+  it('samples explicit local file templates without network access', () => {
+    const directory = mkdtempSync(join(tmpdir(), 'cartography-sampling-'));
+    onTestFinished(() => rmSync(directory, {recursive: true}));
+    writeFileSync(join(directory, '0-0-0.pbf'), pointTile('local'));
+
+    return sampleTiles(
+      options({
+        template: join(directory, '{z}-{x}-{y}.pbf'),
+        bounds: [0, 0, 0, 0],
+        zooms: [0],
+        retries: 0,
+      }),
+    ).then((result) => {
+      expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
+      return expect(result.observations[0]).toMatchObject({
+        observation: {layers: {local: {featureCount: 1}}},
+      });
+    });
+  });
+
+  it('returns unsupported protocols as unresolved without retaining URL credentials', () => {
+    return sampleTiles(
       options({
         template:
           'ftp://user:password@tiles.example/{z}/{x}/{y}.pbf?token=top-secret#private',
       }),
-    );
-    const serialized = JSON.stringify(result);
+    ).then((result) => {
+      const serialized = JSON.stringify(result);
 
-    expect(result.summary.requested).toBe(0);
-    expect(result.unresolved.map((item) => item.code)).toEqual([
-      'tile-template-not-inspectable',
-    ]);
-    expect(serialized).not.toContain('user');
-    expect(serialized).not.toContain('password');
-    expect(serialized).not.toContain('token');
-    expect(serialized).not.toContain('top-secret');
-    expect(serialized).not.toContain('private');
+      expect(result.summary.requested).toBe(0);
+      expect(result.unresolved.map((item) => item.code)).toEqual([
+        'tile-template-not-inspectable',
+      ]);
+      expect(serialized).not.toContain('user');
+      expect(serialized).not.toContain('password');
+      expect(serialized).not.toContain('token');
+      expect(serialized).not.toContain('top-secret');
+      return expect(serialized).not.toContain('private');
+    });
   });
 
-  it('blocks loopback HTTP targets by default before issuing a fetch', async () => {
-    const result = await sampleTiles(
+  it('blocks loopback HTTP targets by default before issuing a fetch', () => {
+    return sampleTiles(
       options({
         template: 'http://127.0.0.1/{z}/{x}/{y}.pbf',
         bounds: [0, 0, 0, 0],
         zooms: [0],
         retries: 0,
       }),
-    );
-
-    expect(result.summary).toMatchObject({requested: 0, decoded: 0, failed: 1});
-    expect(result.unresolved.map((item) => item.code)).toEqual([
-      'tile-private-network-blocked',
-    ]);
+    ).then((result) => {
+      expect(result.summary).toMatchObject({requested: 0, decoded: 0, failed: 1});
+      return expect(result.unresolved.map((item) => item.code)).toEqual([
+        'tile-private-network-blocked',
+      ]);
+    });
   });
 
   it.each(['[::1]', '[fc00::1]', '[fe80::1]'])(
     'blocks loopback, private, and link-local IPv6 target %s',
-    async (host) => {
-      const result = await sampleTiles(
+    (host) => {
+      return sampleTiles(
         options({
           template: `http://${host}/{z}/{x}/{y}.pbf`,
           bounds: [0, 0, 0, 0],
           zooms: [0],
           retries: 0,
         }),
-      );
-
-      expect(result.unresolved.map((item) => item.code)).toEqual([
-        'tile-private-network-blocked',
-      ]);
+      ).then((result) => {
+        return expect(result.unresolved.map((item) => item.code)).toEqual([
+          'tile-private-network-blocked',
+        ]);
+      });
     },
   );
 
-  it('connects through the exact address returned by policy-checked DNS', async () => {
+  it('connects through the exact address returned by policy-checked DNS', () => {
     const response = fakeResponse(
       200,
       {'content-length': String(pointTile().byteLength)},
@@ -384,42 +494,42 @@ describe('sampleTiles', () => {
     );
     const transport = installHttpResponses([response]);
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         bounds: [0, 0, 0, 0],
         zooms: [0],
         retries: 0,
       }),
-    );
-
-    expect(transportMocks.lookup).toHaveBeenCalledTimes(1);
-    expect(transport.pinnedAddresses).toEqual(['93.184.216.34']);
-    expect(transport.requestedHosts).toEqual(['tiles.example']);
-    expect(transport.servernames).toEqual(['tiles.example']);
-    expect(transport.agents).toEqual([false]);
-    expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
+    ).then((result) => {
+      expect(transportMocks.lookup).toHaveBeenCalledTimes(1);
+      expect(transport.pinnedAddresses).toEqual(['93.184.216.34']);
+      expect(transport.requestedHosts).toEqual(['tiles.example']);
+      expect(transport.servernames).toEqual(['tiles.example']);
+      expect(transport.agents).toEqual([false]);
+      return expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
+    });
   });
 
-  it('returns a pinned address array when Node requests lookup all mode', async () => {
+  it('returns a pinned address array when Node requests lookup all mode', () => {
     const tile = pointTile();
     const transport = installHttpResponses(
       [fakeResponse(200, {'content-length': String(tile.byteLength)}, tile)],
       true,
     );
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({bounds: [0, 0, 0, 0], zooms: [0], retries: 0}),
-    );
-
-    expect(transport.pinnedAddresses).toEqual(['93.184.216.34']);
-    expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
+    ).then((result) => {
+      expect(transport.pinnedAddresses).toEqual(['93.184.216.34']);
+      return expect(result.summary).toMatchObject({requested: 1, decoded: 1, failed: 0});
+    });
   });
 
-  it('uses a fresh pinned connection for every same-host request in a real redirect chain', async () => {
-    const {createServer} = await vi.importActual<typeof import('node:http')>('node:http');
+  it('uses a fresh pinned connection for every same-host request in a real redirect chain', () => {
     const tile = pointTile('real');
+    const dnsLookup = vi.fn().mockResolvedValue([{address: '127.0.0.1', family: 4}]);
     let connections = 0;
-    const server = createServer((request, response) => {
+    return withHttpServer((request, response) => {
       if (request.url === '/start') {
         response.writeHead(302, {location: '/tile'});
         response.end();
@@ -427,25 +537,11 @@ describe('sampleTiles', () => {
       }
       response.writeHead(200, {'content-length': String(tile.byteLength)});
       response.end(tile);
-    });
-    server.on('connection', () => {
-      connections += 1;
-    });
-    await new Promise<void>((resolveListen, rejectListen) => {
-      server.once('error', rejectListen);
-      server.listen(0, '127.0.0.1', resolveListen);
-    });
-
-    const dnsLookup = vi.fn(async () => [{address: '127.0.0.1', family: 4}]);
-    try {
-      vi.resetModules();
-      vi.doMock('node:dns/promises', () => ({lookup: dnsLookup}));
-      vi.doUnmock('node:http');
-      vi.doUnmock('node:https');
-      const realSampling = await import('../src/sampling.js');
-      const port = (server.address() as AddressInfo).port;
-
-      const result = await realSampling.sampleTiles(
+    }, (port, server) => {
+      server.on('connection', () => {
+        connections += 1;
+      });
+      return import('#src/sampling').then((realSampling) => realSampling.sampleTiles(
         options({
           template: `http://pinned.invalid:${port}/start`,
           bounds: [0, 0, 0, 0],
@@ -454,53 +550,29 @@ describe('sampleTiles', () => {
           retries: 0,
           allowPrivateNetwork: true,
         }),
-      );
-
-      expect(result.summary).toMatchObject({requested: 2, decoded: 1, failed: 0});
-      expect(dnsLookup).toHaveBeenCalledTimes(2);
-      expect(connections).toBe(2);
-    } finally {
-      server.closeAllConnections();
-      await new Promise<void>((resolveClose) => server.close(() => resolveClose()));
-      vi.resetModules();
-    }
+      )).then((result) => {
+        expect(result.summary).toMatchObject({requested: 2, decoded: 1, failed: 0});
+        expect(dnsLookup).toHaveBeenCalledTimes(2);
+        return expect(connections).toBe(2);
+      });
+    }, dnsLookup);
   });
 
-  it('arbitrates real HTTP total bytes by candidate order regardless of response delays', async () => {
-    const {createServer} = await vi.importActual<typeof import('node:http')>('node:http');
+  it('arbitrates real HTTP total bytes by candidate order regardless of response delays', () => {
     const firstTile = pointTile('alpha');
     const secondTile = pointTile('bravo');
     expect(firstTile.byteLength).toBe(secondTile.byteLength);
-    const delays = [
-      {first: 30, second: 0},
-      {first: 0, second: 30},
-    ];
-    let runIndex = 0;
-    const server = createServer((request, response) => {
-      const currentRun = runIndex;
-      const first = request.url?.endsWith('/1/0/0.pbf') === true;
+    let firstIsSlow = true;
+    return withHttpServer((request, response) => {
+      const first = (request.url ?? '').endsWith('/1/0/0.pbf');
       const body = first ? firstTile : secondTile;
-      const delay = first ? delays[currentRun]!.first : delays[currentRun]!.second;
       setTimeout(() => {
         response.writeHead(200, {'content-length': String(body.byteLength)});
         response.end(body);
-      }, delay);
-    });
-    await new Promise<void>((resolveListen, rejectListen) => {
-      server.once('error', rejectListen);
-      server.listen(0, '127.0.0.1', resolveListen);
-    });
-
-    try {
-      vi.resetModules();
-      vi.doUnmock('node:dns/promises');
-      vi.doUnmock('node:http');
-      vi.doUnmock('node:https');
-      const realSampling = await import('../src/sampling.js');
-      const port = (server.address() as AddressInfo).port;
-      const results = [];
-      for (runIndex = 0; runIndex < delays.length; runIndex += 1) {
-        results.push(await realSampling.sampleTiles(options({
+      }, first === firstIsSlow ? 30 : 0);
+    }, (port) => {
+      const run = (): Promise<SamplingResult> => import('#src/sampling').then((realSampling) =>
+        realSampling.sampleTiles(options({
           template: `http://127.0.0.1:${port}/{z}/{x}/{y}.pbf`,
           bounds: [-180, -85, 180, 85],
           zooms: [1],
@@ -510,52 +582,50 @@ describe('sampleTiles', () => {
           maxResponseBytes: firstTile.byteLength,
           maxTotalBytes: firstTile.byteLength,
           allowPrivateNetwork: true,
-        })));
-      }
-
-      expect(stableJson(results[0])).toBe(stableJson(results[1]));
-      expect(results[0]!.observations.map(({coordinate}) => coordinate)).toEqual([
-        {z: 1, x: 0, y: 0},
-      ]);
-      expect(Object.keys(results[0]!.observations[0]!.observation.layers)).toEqual(['alpha']);
-      expect(results[0]!.summary.bytes).toBe(firstTile.byteLength + secondTile.byteLength);
-      expect(results[0]!.unresolved.map((item) => item.code)).toContain(
-        'tile-total-bytes-exceeded',
+        })),
       );
-    } finally {
-      server.closeAllConnections();
-      await new Promise<void>((resolveClose) => server.close(() => resolveClose()));
-      vi.resetModules();
-    }
+
+      return run().then((first) => {
+        firstIsSlow = false;
+        return run().then((second) => {
+          expect(stableJson(first)).toBe(stableJson(second));
+          expect(first.observations.map(({coordinate}) => coordinate)).toEqual([
+            {z: 1, x: 0, y: 0},
+          ]);
+          const [observation] = first.observations;
+          assert.isDefined(observation);
+          expect(Object.keys(observation.observation.layers)).toEqual(['alpha']);
+          expect(first.summary.bytes).toBe(firstTile.byteLength + secondTile.byteLength);
+          return expect(first.unresolved.map((item) => item.code)).toContain('tile-total-bytes-exceeded');
+        });
+      });
+    });
   });
 
-  it('cancels bodies before rejecting invalid lengths, oversized lengths, and non-OK status', async () => {
-    const cases = [
-      fakeResponse(200, {'content-length': 'invalid'}, pointTile()),
-      fakeResponse(200, {'content-length': '999'}, pointTile()),
-      fakeResponse(400, {}, pointTile()),
-    ];
-
-    for (const response of cases) {
-      transportMocks.httpRequest.mockClear();
-      installHttpResponses([response]);
-      await sampleTiles(
-        options({
-          bounds: [0, 0, 0, 0],
-          zooms: [0],
-          retries: 0,
-          maxResponseBytes: 100,
-          allowPrivateNetwork: true,
-        }),
-      );
-      expect(response.destroySpy).toHaveBeenCalledTimes(1);
-    }
+  it.each([
+    ['invalid length', fakeResponse(200, {'content-length': 'invalid'}, pointTile())],
+    ['oversized length', fakeResponse(200, {'content-length': '999'}, pointTile())],
+    ['non-OK status', fakeResponse(400, {}, pointTile())],
+  ] as const)('cancels the body before rejecting %s', (_reason, response) => {
+    transportMocks.httpRequest.mockClear();
+    installHttpResponses([response]);
+    return sampleTiles(
+      options({
+        bounds: [0, 0, 0, 0],
+        zooms: [0],
+        retries: 0,
+        maxResponseBytes: 100,
+        allowPrivateNetwork: true,
+      }),
+    ).then(() => {
+      return expect(response.destroySpy).toHaveBeenCalledTimes(1);
+    });
   });
 
-  it('permits at most three manual redirects', async () => {
+  it('permits at most three manual redirects', () => {
     const responses = Array.from({length: 4}, () => fakeResponse(302, {location: '/next'}));
     installHttpResponses(responses);
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         template: 'http://127.0.0.1/{z}/{x}/{y}.pbf',
         bounds: [0, 0, 0, 0],
@@ -563,17 +633,17 @@ describe('sampleTiles', () => {
         retries: 0,
         allowPrivateNetwork: true,
       }),
-    );
-
-    expect(transportMocks.httpRequest).toHaveBeenCalledTimes(4);
-    expect(responses.every((response) => response.destroySpy.mock.calls.length === 1)).toBe(true);
-    expect(result.unresolved.map((item) => item.code)).toEqual(['tile-redirect-limit']);
+    ).then((result) => {
+      expect(transportMocks.httpRequest).toHaveBeenCalledTimes(4);
+      expect(responses.every((response) => response.destroySpy.mock.calls.length === 1)).toBe(true);
+      return expect(result.unresolved.map((item) => item.code)).toEqual(['tile-redirect-limit']);
+    });
   });
 
-  it('revalidates the protocol of every manual redirect target', async () => {
+  it('revalidates the protocol of every manual redirect target', () => {
     const response = fakeResponse(302, {location: 'file:///private/tile.pbf'});
     installHttpResponses([response]);
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         template: 'http://127.0.0.1/{z}/{x}/{y}.pbf',
         bounds: [0, 0, 0, 0],
@@ -581,66 +651,68 @@ describe('sampleTiles', () => {
         retries: 0,
         allowPrivateNetwork: true,
       }),
-    );
-
-    expect(transportMocks.httpRequest).toHaveBeenCalledTimes(1);
-    expect(response.destroySpy).toHaveBeenCalledTimes(1);
-    expect(result.unresolved.map((item) => item.code)).toEqual([
-      'tile-template-not-inspectable',
-    ]);
+    ).then((result) => {
+      expect(transportMocks.httpRequest).toHaveBeenCalledTimes(1);
+      expect(response.destroySpy).toHaveBeenCalledTimes(1);
+      return expect(result.unresolved.map((item) => item.code)).toEqual([
+        'tile-template-not-inspectable',
+      ]);
+    });
   });
 
-  it('shares the 40-request budget across candidate attempts and redirect hops', async () => {
+  it('shares the 40-request budget across candidate attempts and redirect hops', () => {
     const responses = Array.from({length: 40}, () =>
       fakeResponse(302, {location: '/next'}),
     );
     installHttpResponses(responses);
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         template: 'http://tiles.example/{z}/{x}/{y}.pbf',
         maxRequests: 40,
         retries: 0,
         allowPrivateNetwork: true,
       }),
-    );
-
-    expect(transportMocks.httpRequest).toHaveBeenCalledTimes(40);
-    expect(result.summary.requested).toBe(40);
-    expect(result.summary.stopReason).toBe('budget-exhausted');
+    ).then((result) => {
+      expect(transportMocks.httpRequest).toHaveBeenCalledTimes(40);
+      expect(result.summary.requested).toBe(40);
+      return expect(result.summary.stopReason).toBe('budget-exhausted');
+    });
   });
 
-  it('enforces response and total-byte caps for injected fetchers', async () => {
-    const oversized = await sampleTiles(
+  it('enforces response and total-byte caps for injected fetchers', () => {
+    const oversized = sampleTiles(
       options({
         bounds: [0, 0, 0, 0],
         zooms: [0],
         retries: 20,
         maxResponseBytes: 2,
       }),
-      async () => new Uint8Array(3),
+      () => Promise.resolve(new Uint8Array(3)),
     );
-    const totalLimited = await sampleTiles(
+    const totalLimited = sampleTiles(
       options({maxRequests: 10, retries: 0, maxResponseBytes: 10, maxTotalBytes: 4}),
-      async () => new Uint8Array(3),
+      () => Promise.resolve(new Uint8Array(3)),
     );
 
-    expect(oversized.summary).toMatchObject({requested: 1, bytes: 0, failed: 1});
-    expect(oversized.unresolved.map((item) => item.code)).toEqual([
-      'tile-response-too-large',
-    ]);
-    expect(totalLimited.summary.bytes).toBeLessThanOrEqual(4);
-    expect(totalLimited.summary.stopReason).toBe('budget-exhausted');
-    expect(totalLimited.unresolved.map((item) => item.code)).toContain(
-      'tile-total-bytes-exceeded',
-    );
+    return Promise.all([oversized, totalLimited]).then(([response, total]) => {
+      expect(response.summary).toMatchObject({requested: 1, bytes: 0, failed: 1});
+      expect(response.unresolved.map((item) => item.code)).toEqual([
+        'tile-response-too-large',
+      ]);
+      expect(total.summary.bytes).toBeLessThanOrEqual(4);
+      expect(total.summary.stopReason).toBe('budget-exhausted');
+      return expect(total.unresolved.map((item) => item.code)).toContain(
+        'tile-total-bytes-exceeded',
+      );
+    });
   });
 
-  it('classifies gzip decoded-output overflow against the response budget', async () => {
+  it('classifies gzip decoded-output overflow against the response budget', () => {
     const compressed = gzipSync(new Uint8Array(2 * 1024));
     expect(compressed.byteLength).toBeLessThan(1024);
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         bounds: [0, 0, 0, 0],
         zooms: [0],
@@ -649,34 +721,34 @@ describe('sampleTiles', () => {
         maxResponseBytes: 1024,
         maxTotalBytes: 1024,
       }),
-      async () => compressed,
-    );
-
-    expect(result.summary).toMatchObject({requested: 1, decoded: 0, failed: 1});
-    expect(result.unresolved.map((item) => item.code)).toEqual(['tile-decoded-too-large']);
+      () => Promise.resolve(compressed),
+    ).then((result) => {
+      expect(result.summary).toMatchObject({requested: 1, decoded: 0, failed: 1});
+      return expect(result.unresolved.map((item) => item.code)).toEqual(['tile-decoded-too-large']);
+    });
   });
 
-  it('reports an evidence-bearing unresolved item for unsafe 64-bit tile values', async () => {
-    const result = await sampleTiles(
+  it('reports an evidence-bearing unresolved item for unsafe 64-bit tile values', () => {
+    return sampleTiles(
       options({bounds: [0, 0, 0, 0], zooms: [0], maxRequests: 1, retries: 0}),
-      async () => unsafeIntegerTile(),
-    );
-
-    expect(result.observations).toEqual([]);
-    expect(result.unresolved).toContainEqual(expect.objectContaining({
-      code: 'tile-unsafe-64-bit-value',
-      location: '#/tiles/0/0/0',
-      evidence: [expect.objectContaining({location: '#/tiles/0/0/0'})],
-    }));
-    expect(JSON.stringify(result)).not.toContain(String(Number.MAX_SAFE_INTEGER + 1));
+      () => Promise.resolve(unsafeIntegerTile()),
+    ).then((result) => {
+      expect(result.observations).toEqual([]);
+      expect(result.unresolved).toContainEqual(expect.objectContaining({
+        code: 'tile-unsafe-64-bit-value',
+        location: '#/tiles/0/0/0',
+        evidence: [expect.objectContaining({location: '#/tiles/0/0/0'})],
+      }));
+      return expect(JSON.stringify(result)).not.toContain(String(Number.MAX_SAFE_INTEGER + 1));
+    });
   });
 
-  it('applies injected-fetch byte budgets in candidate order, not completion order', async () => {
+  it('applies injected-fetch byte budgets in candidate order, not completion order', () => {
     const firstTile = pointTile('alpha');
     const secondTile = pointTile('bravo');
     expect(firstTile.byteLength).toBe(secondTile.byteLength);
 
-    const result = await sampleTiles(
+    return sampleTiles(
       options({
         bounds: [-180, -85, 180, 85],
         zooms: [1],
@@ -686,32 +758,42 @@ describe('sampleTiles', () => {
         maxResponseBytes: firstTile.byteLength,
         maxTotalBytes: firstTile.byteLength,
       }),
-      async (coordinate) => {
-        if (coordinate.y === 0) {
-          await new Promise((resolve) => setTimeout(resolve, 5));
-          return firstTile;
-        }
-        return secondTile;
+      (coordinate) => {
+        return coordinate.y === 0 ? delay(5, firstTile) : Promise.resolve(secondTile);
       },
-    );
+    ).then((result) => {
 
-    expect(result.observations.map(({coordinate}) => coordinate)).toEqual([{z: 1, x: 0, y: 0}]);
-    expect(Object.keys(result.observations[0]!.observation.layers)).toEqual(['alpha']);
-    expect(result.summary.stopReason).toBe('budget-exhausted');
+      expect(result.observations.map(({coordinate}) => coordinate)).toEqual([{z: 1, x: 0, y: 0}]);
+      const [firstObservation] = result.observations;
+      assert.isDefined(firstObservation);
+      expect(Object.keys(firstObservation.observation.layers)).toEqual(['alpha']);
+      return expect(result.summary.stopReason).toBe('budget-exhausted');
+    });
   });
 
-  it('times out an injected fetcher even when it ignores the abort signal', async () => {
-    const result = await sampleTiles(
+  it('reports synchronous local file errors once without retrying', () => {
+    return sampleTiles(
+      options({template: './missing\0/{z}/{x}/{y}.pbf', bounds: [0, 0, 0, 0], zooms: [0], retries: 1}),
+    ).then((result) => {
+      expect(result.summary).toMatchObject({requested: 1, decoded: 0, failed: 1});
+      return expect(result.unresolved.map((item) => item.code)).toEqual(['tile-file-read-failed']);
+    });
+  });
+
+  it('times out an injected fetcher even when it ignores the abort signal', () => {
+    return sampleTiles(
       options({
         bounds: [0, 0, 0, 0],
         zooms: [0],
         retries: 0,
         timeoutMs: 5,
       }),
-      async () => new Promise<Uint8Array>(() => undefined),
-    );
-
-    expect(result.summary).toMatchObject({requested: 1, failed: 1});
-    expect(result.unresolved.map((item) => item.code)).toEqual(['tile-fetch-timeout']);
+      () => new Promise<Uint8Array>(() => {
+        // Simulate a fetcher that never resolves, even after abort.
+      }),
+    ).then((result) => {
+      expect(result.summary).toMatchObject({requested: 1, failed: 1});
+      return expect(result.unresolved.map((item) => item.code)).toEqual(['tile-fetch-timeout']);
+    });
   });
 });

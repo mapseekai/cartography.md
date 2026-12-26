@@ -3,6 +3,6 @@ packages:
   - .agents/skills/data-profile
   - .agents/skills/cartography-init
 
-onlyBuiltDependencies:
-  - esbuild
-  - better-sqlite3
+allowBuilds:
+  esbuild: true
+  better-sqlite3: true

@@ -32,7 +32,8 @@ function record<T>(): Record<string, T> {
 }
 
 function ownValue<T>(values: Record<string, T>, key: string): T | undefined {
-  return Object.hasOwn(values, key) ? values[key] : undefined;
+  if (!Object.hasOwn(values, key)) return;
+  return values[key];
 }
 
 function isPlainObject(value: unknown): value is Record<string, unknown> {
@@ -54,36 +55,47 @@ function addFieldReference(references: FieldReferences, field: string): void {
   }
 }
 
+function collectOperator(
+  value: unknown[],
+  references: FieldReferences,
+  legacyFilter: boolean,
+): CollectorContext | null {
+  const [operator, field] = value;
+
+  if (operator === 'literal') {
+    return null;
+  }
+
+  const object = value[2];
+  const featureLookup =
+    (operator === 'get' || operator === 'has') &&
+    (value.length === 2 || (Array.isArray(object) && object[0] === 'properties'));
+  const legacyField =
+    legacyFilter &&
+    typeof operator === 'string' &&
+    (legacyFieldOperators.has(operator) || (operator === 'has' && value.length === 2));
+  if (legacyField && (field === '$type' || field === '$id')) return null;
+  if ((featureLookup || legacyField) && typeof field === 'string') {
+    addFieldReference(references, field);
+  } else if (featureLookup) {
+    references.dynamic = true;
+  }
+
+  const nestedFilter = legacyFilter &&
+    (operator === 'all' || operator === 'any' || operator === 'none');
+  return {legacyFilter: nestedFilter, textField: false};
+}
+
 function collectReferences(
   value: unknown,
   references: FieldReferences,
   context: CollectorContext,
 ): void {
   if (Array.isArray(value)) {
-    const [operator, field] = value;
-
-    if (operator === 'literal') {
-      return;
-    }
-
-    if (operator === 'get' || operator === 'has') {
-      if (typeof field === 'string') {
-        addFieldReference(references, field);
-      } else {
-        references.dynamic = true;
-      }
-    } else if (
-      context.legacyFilter &&
-      typeof operator === 'string' &&
-      legacyFieldOperators.has(operator)
-    ) {
-      if (typeof field === 'string') {
-        addFieldReference(references, field);
-      }
-    }
-
+    const nestedContext = collectOperator(value, references, context.legacyFilter);
+    if (!nestedContext) return;
     for (const item of value) {
-      collectReferences(item, references, {...context, textField: false});
+      collectReferences(item, references, nestedContext);
     }
     return;
   }
@@ -91,7 +103,7 @@ function collectReferences(
   if (isPlainObject(value)) {
     for (const [key, property] of Object.entries(value)) {
       collectReferences(property, references, {
-        ...context,
+        legacyFilter: context.legacyFilter,
         textField: context.textField || key === 'text-field',
       });
     }
@@ -100,7 +112,7 @@ function collectReferences(
 
   if (context.textField && typeof value === 'string') {
     for (const match of value.matchAll(templateFieldPattern)) {
-      const field = match[1]?.trim();
+      const field = (match[1] ?? '').trim();
       if (field) {
         addFieldReference(references, field);
       }
@@ -181,61 +193,39 @@ function mergeMinzoom(layer: LayerFact, minzoom: unknown): void {
   if (typeof minzoom !== 'number' || !Number.isFinite(minzoom)) {
     return;
   }
-  layer.minzoom = layer.minzoom === undefined ? minzoom : Math.min(layer.minzoom, minzoom);
+  layer.minzoom = Math.min(layer.minzoom ?? minzoom, minzoom);
 }
 
 function mergeMaxzoom(layer: LayerFact, maxzoom: unknown): void {
   if (typeof maxzoom !== 'number' || !Number.isFinite(maxzoom)) {
     return;
   }
-  layer.maxzoom = layer.maxzoom === undefined ? maxzoom : Math.max(layer.maxzoom, maxzoom);
+  layer.maxzoom = Math.max(layer.maxzoom ?? maxzoom, maxzoom);
+}
+
+function sourceTemplate(location: SourceTemplate['location'], url: string): SourceTemplate {
+  const {value, credentialRedacted, validHttpUrl, explicitLocalTemplate} = sanitizeReference(url);
+  return {location, value, credentialRedacted, validHttpUrl, explicitLocalTemplate};
 }
 
 function sourceTemplates(source: Record<string, unknown>): SourceTemplate[] {
   const templates: SourceTemplate[] = [];
   if (typeof source.url === 'string') {
-    templates.push({
-      location: 'url',
-      ...sanitizeReference(source.url),
-    });
+    templates.push(sourceTemplate('url', source.url));
   }
   if (Array.isArray(source.tiles)) {
     for (const [index, tile] of source.tiles.entries()) {
       if (typeof tile === 'string') {
-        templates.push({
-          location: `tiles/${index}`,
-          ...sanitizeReference(tile),
-        });
+        templates.push(sourceTemplate(`tiles/${index}`, tile));
       }
     }
   }
   return templates;
 }
 
-/**
- * Discovers only evidence available in a style document. It never fetches a
- * source and deliberately does not derive field values, categories, or types.
- */
-export function discoverStyle(style: unknown, input: string): ProfileFragment {
-  const fragment: ProfileFragment = {
-    inputs: [input],
-    sources: record<SourceFact>(),
-    unresolved: [],
-  };
-
-  if (!isPlainObject(style)) {
-    addUnresolved(
-      fragment.unresolved,
-      'style-not-plain-object',
-      input,
-      '#',
-      'The style document is not a plain object and cannot be inspected.',
-    );
-    return fragment;
-  }
-
-  if (isPlainObject(style.sources)) {
-    for (const [sourceId, source] of Object.entries(style.sources)) {
+function discoverSources(sources: unknown, input: string, fragment: ProfileFragment): void {
+  if (isPlainObject(sources)) {
+    for (const [sourceId, source] of Object.entries(sources)) {
       if (!isPlainObject(source)) {
         continue;
       }
@@ -285,6 +275,31 @@ export function discoverStyle(style: unknown, input: string): ProfileFragment {
       }
     }
   }
+}
+
+/**
+ * Discovers only evidence available in a style document. It never fetches a
+ * source and deliberately does not derive field values, categories, or types.
+ */
+export function discoverStyle(style: unknown, input: string): ProfileFragment {
+  const fragment: ProfileFragment = {
+    inputs: [input],
+    sources: record<SourceFact>(),
+    unresolved: [],
+  };
+
+  if (!isPlainObject(style)) {
+    addUnresolved(
+      fragment.unresolved,
+      'style-not-plain-object',
+      input,
+      '#',
+      'The style document is not a plain object and cannot be inspected.',
+    );
+    return fragment;
+  }
+
+  discoverSources(style.sources, input, fragment);
 
   if (!Array.isArray(style.layers)) {
     return fragment;
@@ -329,10 +344,11 @@ export function discoverStyle(style: unknown, input: string): ProfileFragment {
     mergeMaxzoom(layer, candidate.maxzoom);
 
     for (const field of references.fields) {
-      if (!Object.hasOwn(layer.fields, field)) {
+      const existing = ownValue(layer.fields, field);
+      if (!existing) {
         layer.fields[field] = fieldFact(contributionEvidence);
       } else {
-        appendEvidence(layer.fields[field]!.evidence, contributionEvidence);
+        appendEvidence(existing.evidence, contributionEvidence);
       }
     }
     if (references.dynamic) {

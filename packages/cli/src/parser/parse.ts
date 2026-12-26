@@ -1,17 +1,19 @@
 import {isAlias, isMap, isScalar, LineCounter, parseDocument, visit, type Document} from 'yaml';
-import {cartographySchema, RESERVED_ELEMENT_PROPERTIES, type CartographyConfig} from '../schema/cartography.js';
-import type {Finding, MarkdownSection, ParsedCartography} from '../model/types.js';
-import {isRecord, walkObject} from '../utils/object.js';
+import {cartographySchema, RESERVED_ELEMENT_PROPERTIES, type CartographyConfig} from '#core/schema/cartography';
+import type {Finding, MarkdownSection, ParsedCartography} from '#core/model/types';
+import {exactTokenReference, isRecord, validReferencePath, walkObject} from '#core/utils/object';
 import {scanTopLevelSections} from './markdown.js';
 import {canonicalSectionName} from './sections.js';
-import {FORMAT_VERSION} from '../version.js';
+import {FORMAT_VERSION} from '#core/version';
 
 const RESERVED_ELEMENT_PROPERTY_SET: Record<string, true> = Object.fromEntries(
   RESERVED_ELEMENT_PROPERTIES.map((name) => [name, true]),
 );
 
 function errorFinding(ruleId: string, message: string, line?: number): Finding {
-  return {ruleId, severity: 'error', message, ...(line ? {line} : {})};
+  const finding: Finding = {ruleId, severity: 'error', message};
+  if (line) finding.line = line;
+  return finding;
 }
 
 /** Line-level representation checks for the deterministic YAML profile (§4). */
@@ -24,7 +26,7 @@ function checkYamlLines(yamlSource: string, findings: Finding[]): void {
     if (/^%(?:YAML|TAG)\b/.test(line)) {
       findings.push(errorFinding('yaml-directive-prohibited', 'YAML directives are not permitted.', lineNumber));
     }
-    if (/^\.\.\.$/.test(line)) {
+    if (/^\.\.\.(?:[ \t]|$)/.test(line)) {
       findings.push(errorFinding('yaml-document-end-prohibited', 'YAML document end markers are not permitted.', lineNumber));
     }
   }
@@ -32,6 +34,10 @@ function checkYamlLines(yamlSource: string, findings: Finding[]): void {
 
 /** Check YAML nodes so syntax-like text in strings and comments stays literal. */
 function checkYamlKeys(document: Document, findings: Finding[], lineCounter: LineCounter): void {
+  function lineOf(range: readonly number[] | null | undefined): number | undefined {
+    if (range && typeof range[0] === 'number') return lineCounter.linePos(range[0]).line + 1;
+  }
+
   visit(document, {
     Pair(_, pair) {
       const key = pair.key;
@@ -46,7 +52,7 @@ function checkYamlKeys(document: Document, findings: Finding[], lineCounter: Lin
       if (/^\{[\s\S]*\}$/.test(key.value.trim())) {
         findings.push(errorFinding('reference-as-mapping-key', 'Token references are not allowed as mapping keys.'));
       }
-      const line = key.range ? lineCounter.linePos(key.range[0]).line + 1 : undefined;
+      const line = lineOf(key.range);
       if (key.type === 'PLAIN' && key.value === '<<') {
         findings.push(errorFinding('yaml-merge-key-prohibited', 'YAML merge keys are not permitted.', line));
       }
@@ -57,20 +63,60 @@ function checkYamlKeys(document: Document, findings: Finding[], lineCounter: Lin
       }
     },
     Node(_, node) {
-      const line = node.range ? lineCounter.linePos(node.range[0]).line + 1 : undefined;
-      if (isAlias(node) || ('anchor' in node && node.anchor !== undefined)) {
+      const line = lineOf(node.range);
+      if (isAlias(node) || ('anchor' in node && typeof node.anchor !== 'undefined')) {
         findings.push(errorFinding('yaml-alias-prohibited', 'YAML anchors and aliases are not permitted.', line));
       }
-      if (node.tag !== undefined) {
+      if (typeof node.tag !== 'undefined') {
         findings.push(errorFinding('yaml-custom-tag-prohibited', 'YAML tags are not permitted.', line));
       }
       // An unquoted `{path.to.token}` parses as a single-pair flow mapping with a null value.
-      const pair = isMap(node) && node.flow && node.items.length === 1 ? node.items[0] : undefined;
-      if (pair && pair.value == null) {
-        findings.push(errorFinding('yaml-reference-unquoted', 'Token references must be quoted YAML strings.'));
+      const pair = isMap(node) && node.flow && node.items.length === 1 ? node.items[0] : null;
+      const flowReference = pair && (pair.value === null || typeof pair.value === 'undefined') && isScalar(pair.key) && pair.key.type === 'PLAIN' &&
+        typeof pair.key.value === 'string' && validReferencePath(pair.key.value);
+      const unquotedScalar = isScalar(node) && node.type !== 'QUOTE_SINGLE' && node.type !== 'QUOTE_DOUBLE' &&
+        exactTokenReference(node.value);
+      if (flowReference || unquotedScalar) {
+        findings.push(errorFinding('yaml-reference-unquoted', 'Token references must be quoted YAML strings.', line));
       }
     },
   });
+}
+
+function validateFrontmatter(raw: unknown, findings: Finding[]): CartographyConfig | undefined {
+  if (typeof raw === 'undefined') return;
+  if (!isRecord(raw)) {
+    findings.push(errorFinding('yaml-syntax', 'Front matter must parse to a single mapping.'));
+  }
+  for (const entry of walkObject(raw)) {
+    if (typeof entry.value === 'number' && !Number.isFinite(entry.value)) {
+      findings.push(errorFinding('yaml-non-finite-number-prohibited', 'Non-finite numbers are not permitted.'));
+    }
+  }
+
+  const result = cartographySchema.safeParse(raw);
+  if (result.success) return result.data;
+  for (const issue of result.error.issues) {
+    const path = issue.path.length > 0 ? issue.path.join('.') : '$';
+    if (path === 'version') {
+      findings.push({ruleId: 'schema', severity: 'error', path,
+        message: `Unsupported format version. Expected ${FORMAT_VERSION}; older documents require semantic migration, not just a version edit.`});
+      continue;
+    }
+    const lastKey = issue.path[issue.path.length - 1];
+    // Exact reserved MapElement property names are rejected by the schema;
+    // re-tag them with the dedicated boundary diagnostic for clarity (§9.5).
+    if (issue.path[0] === 'elements' && typeof lastKey === 'string' && Object.hasOwn(RESERVED_ELEMENT_PROPERTY_SET, lastKey)) {
+      findings.push({
+        ruleId: 'element-reserved-property',
+        severity: 'error',
+        path,
+        message: `The MapElement property "${lastKey}" is a reserved data-binding property name.`,
+      });
+      continue;
+    }
+    findings.push({ruleId: 'schema', severity: 'error', path, message: issue.message});
+  }
 }
 
 export function parseCartography(source: string): ParsedCartography<CartographyConfig> {
@@ -80,12 +126,13 @@ export function parseCartography(source: string): ParsedCartography<CartographyC
   if (bom) {
     findings.push(errorFinding('yaml-bom-prohibited', 'A UTF-8 BOM is not permitted.'));
   }
+  let rawFrontmatter: unknown;
   const lines = normalized.split('\n');
 
   if (lines[0] !== '---') {
     return {
       source: normalized,
-      rawFrontmatter: undefined,
+      rawFrontmatter,
       body: normalized,
       bodyStartLine: 1,
       findings: [
@@ -100,7 +147,7 @@ export function parseCartography(source: string): ParsedCartography<CartographyC
   if (closeIndex < 0) {
     return {
       source: normalized,
-      rawFrontmatter: undefined,
+      rawFrontmatter,
       body: '',
       bodyStartLine: 1,
       findings: [
@@ -122,60 +169,19 @@ export function parseCartography(source: string): ParsedCartography<CartographyC
   const lineCounter = new LineCounter();
   const document = parseDocument(yamlSource, {prettyErrors: true, uniqueKeys: true, lineCounter});
   for (const error of document.errors) {
-    const line = error.linePos?.[0]?.line;
-    findings.push(errorFinding('yaml-syntax', error.message, line !== undefined ? line + 1 : undefined));
+    const start = error.linePos && error.linePos[0];
+    findings.push(errorFinding('yaml-syntax', error.message, start && start.line + 1));
   }
 
   checkYamlKeys(document, findings, lineCounter);
 
-  let rawFrontmatter: unknown;
   try {
     rawFrontmatter = document.toJS({maxAliasCount: 0});
   } catch (error) {
     findings.push(errorFinding('yaml-alias-prohibited', error instanceof Error ? error.message : String(error)));
   }
 
-  if (rawFrontmatter !== undefined && !isRecord(rawFrontmatter)) {
-    findings.push(errorFinding('yaml-syntax', 'Front matter must parse to a single mapping.'));
-  }
-  if (rawFrontmatter !== undefined) {
-    for (const entry of walkObject(rawFrontmatter)) {
-      if (typeof entry.value === 'number' && !Number.isFinite(entry.value)) {
-        findings.push(errorFinding('yaml-non-finite-number-prohibited', 'Non-finite numbers are not permitted.'));
-      }
-    }
-  }
-
-  let config: CartographyConfig | undefined;
-  if (rawFrontmatter !== undefined) {
-    const result = cartographySchema.safeParse(rawFrontmatter);
-    if (result.success) {
-      config = result.data;
-    } else {
-      for (const issue of result.error.issues) {
-        const path = issue.path.length > 0 ? issue.path.join('.') : '$';
-        if (path === 'version') {
-          findings.push({ruleId: 'schema', severity: 'error', path,
-            message: `Unsupported format version. Expected ${FORMAT_VERSION}; older documents require semantic migration, not just a version edit.`});
-          continue;
-        }
-        const lastKey = issue.path[issue.path.length - 1];
-        // Exact reserved MapElement property names are rejected by the schema;
-        // re-tag them with the dedicated boundary diagnostic for clarity (§9.5).
-        if (issue.path[0] === 'elements' && typeof lastKey === 'string' && Object.hasOwn(RESERVED_ELEMENT_PROPERTY_SET, lastKey)) {
-          findings.push({
-            ruleId: 'element-reserved-property',
-            severity: 'error',
-            path,
-            message: `The MapElement property "${lastKey}" is a reserved data-binding property name.`,
-          });
-          continue;
-        }
-        findings.push({ruleId: 'schema', severity: 'error', path, message: issue.message});
-      }
-    }
-  }
-
+  const config = validateFrontmatter(rawFrontmatter, findings);
   const sections: MarkdownSection[] = scanTopLevelSections(body, closing + 1).map((item) => ({
     heading: item.heading,
     canonicalHeading: canonicalSectionName(item.heading) ?? item.heading,
@@ -193,13 +199,14 @@ export function parseCartography(source: string): ParsedCartography<CartographyC
     seen.add(canonical);
   }
 
-  return {
+  const parsed: ParsedCartography<CartographyConfig> = {
     source: normalized,
     rawFrontmatter,
-    ...(config ? {config} : {}),
     body,
     bodyStartLine: closing + 2,
     sections,
     findings,
   };
+  if (config) parsed.config = config;
+  return parsed;
 }

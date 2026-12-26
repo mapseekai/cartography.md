@@ -25,7 +25,7 @@ export default defineCommand({
   args: {
     output: {type: 'string', description: 'Optional output file; stdout is used by default'},
   },
-  async run({args}: {args: {output?: string}}) {
+  async run({args}) {
     try {
       const spec = await loadSpec();
       if (args.output) await writeFile(args.output, spec, 'utf8');

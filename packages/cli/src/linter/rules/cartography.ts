@@ -1,5 +1,5 @@
 import type * as z from 'zod';
-import type {Finding, LintRule} from '../../model/types.js';
+import type {Finding, LintRule} from '#core/model/types';
 import {
   absoluteDimensionSchema,
   nonEmptyString,
@@ -8,16 +8,18 @@ import {
   patternSpecSchema,
   positiveAbsoluteDimensionSchema,
   typographySchema,
-} from '../../schema/cartography.js';
-import {isCoreColor} from '../../utils/color.js';
+} from '#core/schema/cartography';
+import {isCoreColor} from '#core/utils/color';
 import {
+  exactTokenReference,
   extractTokenReferences,
   isRecord,
+  parseReferencePath,
   resolveReferencesDeep,
   resolveTokenValue,
   walkObject,
-} from '../../utils/object.js';
-import {maskMarkdownReferenceLiterals} from '../../parser/markdown.js';
+} from '#core/utils/object';
+import {maskMarkdownReferenceLiterals} from '#core/parser/markdown';
 
 const STYLE_GROUPS = ['colors', 'typography', 'widths', 'sizes', 'opacities', 'spacing', 'dashes'] as const;
 const DIMENSION_GROUPS = ['widths', 'sizes', 'spacing'] as const;
@@ -42,7 +44,7 @@ const ELEMENT_PROPERTY_TYPES: Record<string, {schema: z.ZodType; label: string}>
 /** Resolve a value and, for composite results, every descendant reference; undefined when unresolvable. */
 function resolveFinal(root: unknown, value: unknown): unknown {
   const result = resolveTokenValue(root, value);
-  return result.resolved ? resolveReferencesDeep(result.value, root) : undefined;
+  if (result.resolved) return resolveReferencesDeep(result.value, root);
 }
 
 export const colorTokenRule: LintRule = {
@@ -52,9 +54,9 @@ export const colorTokenRule: LintRule = {
   description: 'Requires resolved color values to be self-contained CSS Color 4 colors.',
   run({cartography}) {
     const findings: Finding[] = [];
-    const examine = (value: unknown, path: string) => {
+    const examine = (value: unknown, path: string): void => {
       const finalValue = resolveFinal(cartography, value);
-      if (finalValue !== undefined && (typeof finalValue !== 'string' || !isCoreColor(finalValue))) {
+      if (typeof finalValue !== 'undefined' && (typeof finalValue !== 'string' || !isCoreColor(finalValue))) {
         findings.push({
           ruleId: this.id,
           severity: this.severity,
@@ -83,37 +85,33 @@ export const knownTokenTypeRule: LintRule = {
   description: 'Requires resolved token values to satisfy the type of the group or field that uses them.',
   run({cartography}) {
     const findings: Finding[] = [];
-    const report = (path: string, message: string) => {
-      findings.push({ruleId: this.id, severity: this.severity, path, message});
+    const check = (path: string, value: unknown, schema: z.ZodType, label: string): void => {
+      const finalValue = resolveFinal(cartography, value);
+      if (typeof finalValue !== 'undefined' && !schema.safeParse(finalValue).success) {
+        findings.push({
+          ruleId: this.id,
+          severity: this.severity,
+          path,
+          message: `The resolved value at "${path}" is not ${label}.`,
+        });
+      }
     };
     for (const group of DIMENSION_GROUPS) {
       for (const [key, value] of Object.entries(cartography[group] ?? {})) {
-        const finalValue = resolveFinal(cartography, value);
-        if (finalValue !== undefined && !nonNegativeAbsoluteDimensionSchema.safeParse(finalValue).success) {
-          report(`${group}.${key}`, `The resolved value at "${group}.${key}" is not a non-negative absolute dimension.`);
-        }
+        check(`${group}.${key}`, value, nonNegativeAbsoluteDimensionSchema, 'a non-negative absolute dimension');
       }
     }
     for (const [key, value] of Object.entries(cartography.opacities ?? {})) {
-      const finalValue = resolveFinal(cartography, value);
-      if (finalValue !== undefined && !opacitySchema.safeParse(finalValue).success) {
-        report(`opacities.${key}`, `The resolved value at "opacities.${key}" is not an opacity between 0 and 1.`);
-      }
+      check(`opacities.${key}`, value, opacitySchema, 'an opacity between 0 and 1');
     }
     for (const [key, value] of Object.entries(cartography.typography ?? {})) {
-      const finalValue = resolveFinal(cartography, value);
-      if (finalValue !== undefined && !typographySchema.safeParse(finalValue).success) {
-        report(`typography.${key}`, `The resolved value at "typography.${key}" is not a valid Typography object.`);
-      }
+      check(`typography.${key}`, value, typographySchema, 'a valid Typography object');
     }
     for (const [element, value] of Object.entries(cartography.elements ?? {})) {
       if (!isRecord(value)) continue;
       for (const [property, requirement] of Object.entries(ELEMENT_PROPERTY_TYPES)) {
         if (!Object.hasOwn(value, property)) continue;
-        const finalValue = resolveFinal(cartography, value[property]);
-        if (finalValue !== undefined && !requirement.schema.safeParse(finalValue).success) {
-          report(`elements.${element}.${property}`, `The resolved value at "elements.${element}.${property}" is not ${requirement.label}.`);
-        }
+        check(`elements.${element}.${property}`, value[property], requirement.schema, requirement.label);
       }
     }
     return findings;
@@ -127,7 +125,7 @@ export const dashPatternRule: LintRule = {
   description: 'Requires resolved dash patterns to have an even member count, positive absolute dimensions, and one common unit.',
   run({cartography}) {
     const findings: Finding[] = [];
-    const check = (value: unknown, path: string) => {
+    const check = (value: unknown, path: string): void => {
       const dash = resolveFinal(cartography, value);
       if (
         !Array.isArray(dash) ||
@@ -143,7 +141,10 @@ export const dashPatternRule: LintRule = {
         });
         return;
       }
-      const units = dash.map((item) => /(?:px|pt|mm|cm|in)$/.exec(String(resolveFinal(cartography, item)))?.[0]);
+      const units = dash.map((item) => {
+        const match = /(?:px|pt|mm|cm|in)$/.exec(String(resolveFinal(cartography, item)));
+        return match && match[0];
+      });
       if (new Set(units).size > 1) {
         findings.push({
           ruleId: this.id,
@@ -169,15 +170,18 @@ export const unusedTokenRule: LintRule = {
   scope: 'document',
   description: 'Notes standard-group tokens that neither prose nor other values reference.',
   run({cartography, parsed}) {
-    const referenced = [
-      ...walkObject(cartography)
-        .filter((entry) => typeof entry.value === 'string')
-        .flatMap((entry) => extractTokenReferences(entry.value as string)),
+    const references = [
+      ...walkObject(cartography).flatMap(({value}) => exactTokenReference(value) ?? []),
       ...extractTokenReferences(maskMarkdownReferenceLiterals(parsed.body)),
     ];
+    const referenced = new Set<string>();
+    for (const path of references) {
+      const [group, token] = parseReferencePath(path) ?? [];
+      if (group && group.kind === 'key' && token && token.kind === 'key') referenced.add(`${group.name}.${token.name}`);
+    }
     return STYLE_GROUPS.flatMap((group) =>
       Object.keys(cartography[group] ?? {})
-        .filter((key) => !referenced.includes(`${group}.${key}`))
+        .filter((key) => !referenced.has(`${group}.${key}`))
         .map((key) => ({
           ruleId: this.id,
           severity: this.severity,
@@ -211,7 +215,8 @@ export const undocumentedElementRule: LintRule = {
   scope: 'document',
   description: 'Notes elements that the Map Elements section does not mention.',
   run({cartography, parsed}) {
-    const body = parsed.sections.find((section) => section.canonicalHeading === 'Map Elements')?.body ?? '';
+    const section = parsed.sections.find((item) => item.canonicalHeading === 'Map Elements');
+    const body = section ? section.body : '';
     return Object.keys(cartography.elements ?? {})
       .filter((key) => !body.includes(key))
       .map((key) => ({

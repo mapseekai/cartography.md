@@ -25,9 +25,9 @@ const SECTION_ALIASES: Record<string, string[]> = {
 };
 
 /**
- * Heading normalization per §11.3: strip inline markup, NFKC, lowercase
- * (the NFKC_Casefold approximation used by this implementation), unify curly
- * apostrophes, then trim and collapse Unicode whitespace.
+ * Heading normalization per §11.3. The registered aliases use Latin and
+ * Chinese text. Apply compatibility folding and drop default ignorables
+ * here only, so token and YAML paths keep their original spelling.
  */
 export function normalizeSectionText(text: string): string {
   return text
@@ -35,11 +35,14 @@ export function normalizeSectionText(text: string): string {
     .replace(/!?\[([^\]]*)\]\([^)]*\)/g, '$1')
     .replace(/<[^>]*>/g, '')
     .replace(/\*\*|__|~~|\*|_/g, '')
+    .replace(/\p{Default_Ignorable_Code_Point}/gu, '')
     .normalize('NFKC')
     .toLowerCase()
-    .replace(/[''ʼ]/g, "'")
-    .trim()
-    .replace(/\p{White_Space}+/gu, ' ');
+    .replace(/ß/g, 'ss')
+    .replace(/ς/g, 'σ')
+    .replace(/[‘’ʼ]/g, "'")
+    .replace(/\p{White_Space}+/gu, ' ')
+    .trim();
 }
 
 const sectionLookup: Record<string, string> = Object.fromEntries(
@@ -51,7 +54,7 @@ const sectionLookup: Record<string, string> = Object.fromEntries(
 /** Resolve heading text to a canonical standard section name, or undefined for unknown headings. */
 export function canonicalSectionName(headingText: string): string | undefined {
   const name = normalizeSectionText(headingText);
-  return Object.hasOwn(sectionLookup, name) ? sectionLookup[name] : undefined;
+  if (Object.hasOwn(sectionLookup, name)) return sectionLookup[name];
 }
 
 /** `omitted.section` uses the same normalization and alias matching as headings (§5.4). */

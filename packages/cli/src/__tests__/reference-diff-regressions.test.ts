@@ -1,7 +1,7 @@
 import {describe, expect, it} from 'vitest';
-import {diffCartography} from '../linter/diff.js';
-import {lint, resolveReferences} from '../linter/index.js';
-import {resolveTokenReference} from '../utils/object.js';
+import {diffCartography} from '#core/linter/diff';
+import {lint, resolveReferences} from '#core/linter/index';
+import {resolveTokenReference} from '#core/utils/object';
 
 function document(yaml: string): string {
   return `---\nversion: "0.4.0"\nname: Regression\n${yaml}\n---\n\n## Overview\n\nText.\n`;
@@ -53,6 +53,15 @@ describe('composite reference cycles', () => {
 });
 
 describe('unambiguous diff leaf paths', () => {
+  it('compares empty containers at their own path, including nested ones', () => {
+    const before = document('custom: {items: [], extra: [{}]}');
+    const after = document('custom: {items: {}, extra: [[]]}');
+    expect(diffCartography(before, after).values).toEqual({
+      added: [], removed: [], modified: ['$.custom.extra[0]', '$.custom.items'],
+    });
+    expect(diffCartography(document(''), document('custom: []')).values.added).toEqual(['$.custom']);
+  });
+
   it.each([
     ['a.b', 'a: {b: 2}'],
     ['a[0]', 'a: [2]'],
@@ -78,5 +87,32 @@ describe('unambiguous diff leaf paths', () => {
     const before = document(`custom: {${JSON.stringify(key)}: 1}`);
     const after = document(`custom: {${JSON.stringify(key)}: 2}`);
     expect(diffCartography(before, after).values.modified).toEqual([`$.custom[${JSON.stringify(key)}]`]);
+  });
+});
+
+describe('repeated custom headings', () => {
+  const before = document('') + '\n## Custom\nX\n## Custom\nY\n';
+
+  it.each(['## Custom\nZ\n## Custom\nY', '## Custom\nY', '## Custom\nY\n## Custom\nX'])(
+    'notices edits, removal and reordering within the same heading: %s', (body) => {
+      const after = document('') + '\n' + body + '\n';
+      expect(lint(after).valid).toBe(true);
+      expect(diffCartography(before, after).sections).toEqual({added: [], removed: [], modified: ['Custom']});
+    },
+  );
+
+  it('keeps the original order without reporting untouched headings', () => {
+    expect(diffCartography(before, before).sections.modified).toEqual([]);
+  });
+});
+
+describe('whole-scalar token references', () => {
+  it.each(['{colors.ink}\n', ' {colors.ink}', '{colors.ink}\u2028'])('does not silently trim %j', (marker) => {
+    const root = {colors: {ink: 'red'}, custom: {marker}};
+    const input = document('colors: {ink: red}\ncustom: {marker: ' + JSON.stringify(marker) + '}');
+    const report = lint(input);
+    expect(report.findings).toContainEqual(expect.objectContaining({ruleId: 'token-reference', path: '$.custom.marker'}));
+    expect(report.resolved).toMatchObject(root);
+    expect(resolveReferences(root)).toEqual(root);
   });
 });

@@ -6,11 +6,11 @@ cartography.md welcomes contributions to the format, document-scoped validation,
 
 Requirements:
 
-- Node.js 20 or newer;
-- pnpm 10 or newer.
+- Node.js 22.x starting at 22.14, 24.x, or 26 and newer
+- pnpm 12.31.0 as pinned in `package.json`
 
 ```bash
-pnpm install
+pnpm install --frozen-lockfile
 pnpm check
 pnpm lint:example
 ```

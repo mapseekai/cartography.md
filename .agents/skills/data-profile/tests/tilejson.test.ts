@@ -1,9 +1,22 @@
-import {describe, expect, it} from 'vitest';
+import {assert, describe, expect, it} from 'vitest';
 
-import {stableJson} from '../src/stable-json.js';
-import {discoverTileJson} from '../src/tilejson.js';
+import {stableJson} from '#src/stable-json';
+import {discoverTileJson} from '#src/tilejson';
 
 describe('discoverTileJson', () => {
+  it('only attaches the source when a usable declaration survives extraction', () => {
+    const empty = discoverTileJson({
+      tiles: [' ', false], vector_layers: [{id: ' '}], bounds: [], center: [1], minzoom: null,
+    }, 'roads', 'metadata.json');
+    expect(Object.keys(empty.sources)).toEqual([]);
+    expect(empty.unresolved.map(({code}) => code)).toEqual([
+      'tilejson-vector-layer-invalid', 'tilejson-no-declarations',
+    ]);
+    const declared = discoverTileJson({minzoom: 0}, 'roads', 'metadata.json');
+    expect(declared.sources.roads.minzoom).toBe(0);
+    expect(declared.unresolved).toEqual([]);
+  });
+
   it('records TileJSON declarations as metadata without treating them as observations', () => {
     const fragment = discoverTileJson(
       {
@@ -43,11 +56,9 @@ describe('discoverTileJson', () => {
       active: {types: ['boolean'], categories: [], missingObserved: false, nullObserved: false},
       meta: {types: ['json'], categories: [], missingObserved: false, nullObserved: false},
     });
-    expect(fragment.sources.ecology.evidence[0]?.kind).toBe('tilejson-declared');
-    expect(fragment.sources.ecology.layers.habitat.evidence[0]?.kind).toBe('tilejson-declared');
-    expect(fragment.sources.ecology.layers.habitat.fields.score.evidence[0]?.kind).toBe(
-      'tilejson-declared',
-    );
+    expect(fragment.sources.ecology.evidence[0]).toMatchObject({kind: 'tilejson-declared'});
+    expect(fragment.sources.ecology.layers.habitat.evidence[0]).toMatchObject({kind: 'tilejson-declared'});
+    expect(fragment.sources.ecology.layers.habitat.fields.score.evidence[0]).toMatchObject({kind: 'tilejson-declared'});
   });
 
   it('retains only credential-safe templates and marks unknown declarations unresolved', () => {
@@ -75,9 +86,9 @@ describe('discoverTileJson', () => {
         'tilejson-field-type-unknown',
       ]),
     );
-    expect(fragment.unresolved.every((item) => item.evidence[0]?.kind === 'tilejson-declared')).toBe(
-      true,
-    );
+    for (const item of fragment.unresolved) {
+      expect(item.evidence[0]).toMatchObject({kind: 'tilejson-declared'});
+    }
     expect(JSON.stringify(fragment)).not.toContain('user');
     expect(JSON.stringify(fragment)).not.toContain('password');
     expect(JSON.stringify(fragment)).not.toContain('top-secret');
@@ -118,12 +129,15 @@ describe('discoverTileJson', () => {
       'tilejson.json',
     );
 
+    const identifier = '__proto__';
     expect(Object.getPrototypeOf(fragment.sources)).toBeNull();
-    expect(Object.prototype.propertyIsEnumerable.call(fragment.sources, '__proto__')).toBe(true);
-    const source = fragment.sources.__proto__!;
+    expect(Object.prototype.propertyIsEnumerable.call(fragment.sources, identifier)).toBe(true);
+    const source = fragment.sources[identifier];
+    assert.isDefined(source);
     expect(Object.getPrototypeOf(source.layers)).toBeNull();
-    expect(Object.prototype.propertyIsEnumerable.call(source.layers, '__proto__')).toBe(true);
-    const layer = source.layers.__proto__!;
+    expect(Object.prototype.propertyIsEnumerable.call(source.layers, identifier)).toBe(true);
+    const layer = source.layers[identifier];
+    assert.isDefined(layer);
     expect(Object.getPrototypeOf(layer.fields)).toBeNull();
     expect(Object.keys(layer.fields)).toEqual(['__proto__', 'constructor', 'toString']);
     expect(stableJson(fragment)).toContain('"__proto__"');

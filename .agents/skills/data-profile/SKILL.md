@@ -52,7 +52,7 @@ The generator sanitizes retained references, but credentials must not be placed 
 Use this to discover source and field references without fetching TileJSON or tiles:
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --style .agents/skills/data-profile/fixtures/openfreemap-bright/style.json \
   --observed-at 2026-08-29T00:00:00Z
 ```
@@ -62,7 +62,7 @@ Expect `style-inferred` evidence plus unresolved field domains and tile contents
 ### TileJSON metadata
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --tilejson ./data/metadata.json \
   --source-id openmaptiles \
   --observed-at 2026-08-29T00:00:00Z \
@@ -74,7 +74,7 @@ pnpm --filter @cartographymd/data-profile-skill profile -- \
 Supply explicit spatial and request bounds. Relative tile paths resolve from the directory where pnpm was invoked, even though pnpm executes the private package script with a package-local working directory.
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --source-id openmaptiles \
   --tile-template './tiles/{z}/{x}/{y}.pbf' \
   --bbox=-123.2,37.2,-121.7,38.2 \
@@ -89,7 +89,7 @@ pnpm --filter @cartographymd/data-profile-skill profile -- \
 Combine metadata with actual observations when the declaration is insufficient:
 
 ```bash
-pnpm --filter @cartographymd/data-profile-skill profile -- \
+pnpm --silent --filter @cartographymd/data-profile-skill run profile -- \
   --tilejson ./data/metadata.json \
   --source-id openmaptiles \
   --tile-template 'https://tiles.example.org/{z}/{x}/{y}.pbf' \

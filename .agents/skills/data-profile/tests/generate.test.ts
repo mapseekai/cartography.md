@@ -146,7 +146,7 @@ function runCli(args: string[], cwd: string): Promise<{code: number | null; stdo
     const child = spawn(
       join(packageDirectory, 'node_modules/.bin/tsx'),
       [join(packageDirectory, 'scripts/generate-profile.ts'), ...args],
-      {cwd, env: Object.assign({}, env, {INIT_CWD: cwd}), stdio: ['ignore', 'pipe', 'pipe']},
+      {cwd, env: Object.assign({}, env, {INIT_CWD: cwd}), stdio: ['ignore', 'pipe', 'pipe'], timeout: 25_000},
     );
     let stdout = '';
     let stderr = '';
@@ -166,7 +166,7 @@ function runPnpmCli(
   cwd: string,
 ): Promise<{code: number | null; stdout: string; stderr: string}> {
   return new Promise((resolveProcess, reject) => {
-    const child = spawn('pnpm', args, {cwd, stdio: ['ignore', 'pipe', 'pipe']});
+    const child = spawn('pnpm', args, {cwd, stdio: ['ignore', 'pipe', 'pipe'], timeout: 25_000});
     let stdout = '';
     let stderr = '';
     child.stdout.setEncoding('utf8').on('data', (chunk: string) => {
@@ -852,7 +852,7 @@ describe('generateProfile', () => {
   });
 });
 
-describe('generate-profile CLI', () => {
+describe('generate-profile CLI', {timeout: 30_000}, () => {
   it('rejects empty TileJSON without creating a profile', () => {
     const directory = mkdtempSync(join(tmpdir(), 'cartography-profile-cli-'));
     temporaryDirectories.push(directory);

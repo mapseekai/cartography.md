@@ -1,14 +1,18 @@
 export function isRecord(value: unknown): value is Record<string, unknown> { return typeof value === 'object' && value !== null && !Array.isArray(value); }
 export interface WalkEntry { path: string; value: unknown; }
-export function walkObject(value: unknown, path = '$'): WalkEntry[] {
-  const entries: WalkEntry[] = [{path, value}];
+function collectEntries(value: unknown, path: string, entries: WalkEntry[]): void {
+  entries.push({path, value});
   if (Array.isArray(value)) {
     for (const [index, item] of value.entries()) {
-      if (index in value) entries.push(...walkObject(item, `${path}[${index}]`));
+      if (index in value) collectEntries(item, `${path}[${index}]`, entries);
     }
   } else if (isRecord(value)) {
-    for (const key of Object.keys(value)) entries.push(...walkObject(value[key], `${path}.${key}`));
+    for (const key of Object.keys(value)) collectEntries(value[key], `${path}.${key}`, entries);
   }
+}
+export function walkObject(value: unknown, path = '$'): WalkEntry[] {
+  const entries: WalkEntry[] = [];
+  collectEntries(value, path, entries);
   return entries;
 }
 export const TOKEN_IDENTIFIER_SOURCE = '[A-Za-z0-9_-]+';

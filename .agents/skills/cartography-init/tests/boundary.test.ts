@@ -1,9 +1,9 @@
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { emitDocument } from '../src/emit.js';
-import { consolidate } from '../src/consolidate.js';
-import { parseStyleJson } from '../src/adapters/style-json.js';
+import { emitDocument } from '#src/emit';
+import { consolidate } from '#src/consolidate';
+import { parseStyleJson } from '#src/adapters/style-json';
 import { fixturesDir } from './helpers.js';
 
 describe('boundary', () => {
@@ -17,7 +17,7 @@ describe('boundary', () => {
 
   it('package does not depend on renderer libraries', () => {
     const pkg = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
-    const deps = Object.keys({ ...pkg.dependencies, ...pkg.devDependencies });
+    const deps = Object.keys(Object.assign({}, pkg.dependencies, pkg.devDependencies));
     for (const forbidden of ['maplibre-gl', 'mapbox-gl', 'leaflet', 'openlayers', 'arcgis-rest-js']) {
       expect(deps).not.toContain(forbidden);
     }

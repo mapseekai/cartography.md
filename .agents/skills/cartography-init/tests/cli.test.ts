@@ -1,45 +1,60 @@
-import { spawnSync } from 'node:child_process';
+import { env as environment } from 'node:process';
+import { spawnSync, type SpawnSyncReturns } from 'node:child_process';
 import { existsSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { runCli } from '../src/cli.js';
+import { runCli, runCliSync } from '#src/cli';
 import { fixturesDir, makeStylx } from './helpers.js';
 
 describe('pnpm init entry point', () => {
-  it.each([true, false])('resolves root-relative paths with forwarding separator=%s', (separator) => {
-    const repoRoot = path.resolve(fixturesDir, '../../../..');
-    const directory = mkdtempSync(path.join(tmpdir(), 'init-pnpm-'));
-    const output = path.join(directory, 'CARTOGRAPHY.md');
-    const report = path.join(directory, 'INIT_REPORT.md');
-    const reportJson = path.join(directory, 'INIT_REPORT.json');
-    const env = { ...process.env };
-    delete env.INIT_CWD;
-    const invoke = (args: string[]) => spawnSync('pnpm', [
-      '--filter', '@cartographymd/init-skill', 'run', 'init', ...(separator ? ['--'] : []), ...args,
-    ], { cwd: repoRoot, env, encoding: 'utf8' });
-    try {
-      const generated = invoke([
-        '--input', path.relative(repoRoot, path.join(fixturesDir, 'style-boundary.json')),
-        '--output', path.relative(repoRoot, output),
-        '--report', path.relative(repoRoot, report),
-        '--report-json', path.relative(repoRoot, reportJson),
-      ]);
-      expect(generated.status, generated.stdout + generated.stderr).toBe(0);
-      expect(readFileSync(output, 'utf8')).toContain('version: "0.4.0"');
-      expect(readFileSync(report, 'utf8')).toContain('style-boundary.json');
-      const pending = invoke(['--check-report', path.relative(repoRoot, reportJson)]);
-      expect(pending.status, pending.stdout + pending.stderr).toBe(1);
-      const parsed = JSON.parse(readFileSync(reportJson, 'utf8'));
-      expect(parsed.bindings.length).toBeGreaterThan(0);
-      for (const binding of parsed.bindings) binding.triage = { decision: 'runtime' };
-      writeFileSync(reportJson, JSON.stringify(parsed));
-      const checked = invoke(['--check-report', path.relative(repoRoot, reportJson)]);
-      expect(checked.status, checked.stdout + checked.stderr).toBe(0);
-    } finally {
-      rmSync(directory, { recursive: true, force: true });
-    }
-  }, 30_000);
+  it.each([true, false])(
+    'resolves root-relative paths with forwarding separator=%s',
+    (separator) => {
+      const repoRoot = path.resolve(fixturesDir, '../../../..');
+      const directory = mkdtempSync(path.join(tmpdir(), 'init-pnpm-'));
+      const output = path.join(directory, 'CARTOGRAPHY.md');
+      const report = path.join(directory, 'INIT_REPORT.md');
+      const reportJson = path.join(directory, 'INIT_REPORT.json');
+      const env = Object.assign({}, environment);
+      delete env.INIT_CWD;
+      const invoke = (args: string[]): SpawnSyncReturns<string> => {
+        const result = spawnSync(
+          'pnpm',
+          ['--filter', '@cartographymd/init-skill', 'run', 'init', ...(separator ? ['--'] : []), ...args],
+          { cwd: repoRoot, env, encoding: 'utf8', timeout: 25_000 },
+        );
+        if (result.error) throw result.error;
+        return result;
+      };
+      try {
+        const generated = invoke([
+          '--input',
+          path.relative(repoRoot, path.join(fixturesDir, 'style-boundary.json')),
+          '--output',
+          path.relative(repoRoot, output),
+          '--report',
+          path.relative(repoRoot, report),
+          '--report-json',
+          path.relative(repoRoot, reportJson),
+        ]);
+        expect(generated.status, generated.stdout + generated.stderr).toBe(0);
+        expect(readFileSync(output, 'utf8')).toContain('version: "0.4.0"');
+        expect(readFileSync(report, 'utf8')).toContain('style-boundary.json');
+        const pending = invoke(['--check-report', path.relative(repoRoot, reportJson)]);
+        expect(pending.status, pending.stdout + pending.stderr).toBe(1);
+        const parsed = JSON.parse(readFileSync(reportJson, 'utf8'));
+        expect(parsed.bindings.length).toBeGreaterThan(0);
+        for (const binding of parsed.bindings) binding.triage = { decision: 'runtime' };
+        writeFileSync(reportJson, JSON.stringify(parsed));
+        const checked = invoke(['--check-report', path.relative(repoRoot, reportJson)]);
+        expect(checked.status, checked.stdout + checked.stderr).toBe(0);
+      } finally {
+        rmSync(directory, { recursive: true, force: true });
+      }
+    },
+    30_000,
+  );
 });
 
 describe('runCli end-to-end', () => {
@@ -52,17 +67,13 @@ describe('runCli end-to-end', () => {
   ];
 
   for (const input of inputs) {
-    it(`generates a lint-clean document from ${input.name}`, async () => {
+    it(`generates a lint-clean document from ${input.name}`, () => {
       const dir = mkdtempSync(path.join(tmpdir(), 'init-e2e-'));
       const source = input.fixture ? path.join(fixturesDir, input.fixture) : path.join(dir, input.name);
       if (input.stylx) writeFileSync(source, makeStylx());
       const out = path.join(dir, 'CARTOGRAPHY.md');
       const reportJson = path.join(dir, 'INIT_REPORT.json');
-      const code = await runCli([
-        '--input', source,
-        '--output', out,
-        '--report-json', reportJson,
-      ]);
+      const code = runCliSync(['--input', source, '--output', out, '--report-json', reportJson]);
       expect(code).toBe(0);
       expect(existsSync(out)).toBe(true);
       expect(readFileSync(out, 'utf8')).toContain('version: "0.4.0"');
@@ -77,17 +88,12 @@ describe('runCli end-to-end', () => {
           }
           return item.topic;
         });
-        expect(topics).toEqual([
-          'target tile source url/type',
-          'crs/tiling',
-          'glyphs',
-          'sprites',
-        ]);
+        expect(topics).toEqual(['target tile source url/type', 'crs/tiling', 'glyphs', 'sprites']);
       }
     });
   }
 
-  it('detects style.json whose "layers" key lies beyond the first 4 KiB', async () => {
+  it('detects style.json whose "layers" key lies beyond the first 4 KiB', () => {
     const dir = mkdtempSync(path.join(tmpdir(), 'init-e2e-'));
     const base = JSON.parse(readFileSync(path.join(fixturesDir, 'style-min.json'), 'utf8')) as {
       version: number;
@@ -95,40 +101,46 @@ describe('runCli end-to-end', () => {
       sources: unknown;
       layers: unknown;
     };
-    const padded = Buffer.from(JSON.stringify({
-      version: base.version,
-      name: base.name,
-      metadata: { pad: 'x'.repeat(8192) },
-      sources: base.sources,
-      layers: base.layers,
-    }));
+    const padded = Buffer.from(
+      JSON.stringify({
+        version: base.version,
+        name: base.name,
+        metadata: { pad: 'x'.repeat(8192) },
+        sources: base.sources,
+        layers: base.layers,
+      }),
+    );
     expect(padded.indexOf('"layers"')).toBeGreaterThan(4096);
     const source = path.join(dir, 'big.style.json');
     writeFileSync(source, padded);
     const out = path.join(dir, 'CARTOGRAPHY.md');
-    const code = await runCli(['--input', source, '--output', out]);
+    const code = runCliSync(['--input', source, '--output', out]);
     expect(code).toBe(0);
     expect(readFileSync(out, 'utf8')).toContain('version: "0.4.0"');
   });
-  it('refuses to write on unrecognised input', async () => {
+  it('refuses to write on unrecognised input', () => {
     const dir = mkdtempSync(path.join(tmpdir(), 'init-e2e-'));
     const out = path.join(dir, 'CARTOGRAPHY.md');
     const bad = path.join(dir, 'mystery.bin');
     writeFileSync(bad, Buffer.from([0, 1, 2, 3]));
-    const code = await runCli(['--input', bad, '--output', out]);
-    expect(code).toBe(2);
-    expect(existsSync(out)).toBe(false);
+    return runCli(['--input', bad, '--output', out]).then((code) => {
+      expect(code).toBe(2);
+      return expect(existsSync(out)).toBe(false);
+    });
   });
 
-  it('--check-report exits 1 until every binding is triaged', async () => {
+  it('--check-report exits 1 until every binding is triaged', () => {
     const dir = mkdtempSync(path.join(tmpdir(), 'init-e2e-'));
     const reportJson = path.join(dir, 'INIT_REPORT.json');
-    const code1 = await runCli([
-      '--input', path.join(fixturesDir, 'style-boundary.json'),
-      '--output', path.join(dir, 'CARTOGRAPHY.md'),
-      '--report-json', reportJson,
+    const code1 = runCliSync([
+      '--input',
+      path.join(fixturesDir, 'style-boundary.json'),
+      '--output',
+      path.join(dir, 'CARTOGRAPHY.md'),
+      '--report-json',
+      reportJson,
     ]);
     expect(code1).toBe(0);
-    expect(await runCli(['--check-report', reportJson])).toBe(1);
+    expect(runCliSync(['--check-report', reportJson])).toBe(1);
   });
 });

@@ -54,8 +54,11 @@ export interface ExtractedType {
   usedBy: string[];
 }
 
-/** 元素级样式属性;全部值保持抽取原样(引用在 emit 阶段替换)。 */
+export type VisualValue = string | number | boolean | VisualValue[] | { [key: string]: VisualValue };
+export type VisualPart = { kind: string; [key: string]: VisualValue };
+
 export interface CoreStyleProps {
+  composition?: VisualPart[];
   color?: string;
   fillColor?: string;
   strokeColor?: string;
@@ -72,6 +75,7 @@ export interface CoreStyleProps {
   strokeOpacity?: number;
   typography?: string; // 指向 consolidate 产出的 typography Token 名;适配器阶段由 ExtractedElement.rawTypography 携带
   symbol?: string;
+  pattern?: string;
   dash?: Dimension[];
   offset?: Dimension;
   spacing?: Dimension;
@@ -97,6 +101,7 @@ export interface ScaleHint {
 }
 
 export interface SkippedItem {
+  triage?: BindingTriage;
   source: SourceKind;
   layer?: string; // 原始图层/规则名(未 slug)
   reason: string; // 人类可读原因
@@ -117,6 +122,7 @@ export interface BindingItem {
   family?: string;
   kind: 'filter' | 'source-layer' | 'field-ref' | 'field-override';
   expression: string; // 原始表达式/字段名
+  condition?: Record<string, unknown>;
   /** 当前来源中匹配的 elements 下标；空数组表示规则没有可转换的符号。 */
   elementIndices?: number[];
   /** 指回 consolidate 后 elements 中的元素名(emit 前填充) */
@@ -135,8 +141,19 @@ export interface UnresolvedItem {
   detail: string;
 }
 
+export interface SourceRecord {
+  triage?: BindingTriage;
+  path: string;
+  kind: string;
+  status: 'preserved' | 'approximated' | 'externalized' | 'unsupported' | 'unresolved' | 'lost';
+  reason?: string;
+  elementIndices?: number[];
+  metadata?: Record<string, unknown>;
+}
+
 export interface ExtractedStyle {
-  source: { kind: SourceKind; name?: string };
+  inventory: SourceRecord[];
+  source: { kind: SourceKind; name?: string; sha256?: string };
   colors: ExtractedColor[];
   widths: ExtractedWidth[];
   sizes: ExtractedWidth[];
@@ -154,7 +171,7 @@ export interface ExtractedStyle {
 
 export function emptyExtracted(source: ExtractedStyle['source']): ExtractedStyle {
   return {
-    source,
+    source, inventory: [],
     colors: [], widths: [], sizes: [], spacing: [], dashes: [], opacities: [], typography: [],
     elements: [], scaleHints: [], skipped: [], datasources: [], bindings: [], unresolved: [],
   };

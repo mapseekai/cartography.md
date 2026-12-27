@@ -1,6 +1,6 @@
 ---
 name: cartography-init
-description: Use when the user wants to convert an existing map style (style.json, .qgs/.qgz, .lyrx/.stylx, .sld) into a CARTOGRAPHY.md draft while keeping runtime data bindings outside the document.
+description: Use when converting style.json, QGIS (.qgs/.qgz/.qml/.qlr/.qpt), ArcGIS (.lyrx/.stylx/.mapx/.pagx or compatible .lpkx/.mpkx), or SLD into a CARTOGRAPHY.md draft with separate runtime bindings and import reports.
 ---
 
 # 从既有样式初始化 CARTOGRAPHY.md
@@ -9,7 +9,13 @@ description: Use when the user wants to convert an existing map style (style.jso
 
 ## 触发与不触发
 
-在用户提供或指定既有 `style.json`、QGIS `.qgs`/`.qgz`、ArcGIS `.lyrx`/`.stylx`、或 SLD `.sld` 样式，并要求转换、迁移、初始化或提取为 CARTOGRAPHY.md 时使用本技能。
+在用户要求将既有地图样式提取为 CARTOGRAPHY.md 时使用本技能。保留输入原件与关联资源，后续核对原生效果需要它们。
+
+| 来源 | 可读范围 |
+|---|---|
+| QGIS | 工程 `.qgs`、只有一个工程入口的 `.qgz`、样式 `.qml`、图层定义 `.qlr`、布局模板 `.qpt`。布局仅提取可识别的视觉项。 |
+| ArcGIS | 图层 `.lyrx`、样式库 `.stylx`、可读取图层定义的 `.mapx` / `.pagx`。对 `.lpkx` / `.mpkx` 只读 ZIP 中的单个可识别文档。多入口请先选定并导出目标图层。`.aprx`、`.mxd`、二进制 `.lyr` 需先导出。 |
+| 其他 | `style.json` 和 SLD `.sld`。 |
 
 不要用于从零创作、重设计地图语言、或直接编辑已有 CARTOGRAPHY.md 的持久设计决策；这些任务使用 `cartography-md` 技能。不要把初始化器当作数据探测器：数据集、瓦片字段和值域的运行时事实由 `data-profile` 处理。
 
@@ -25,7 +31,7 @@ pnpm --filter @cartographymd/init-skill run init -- \
   --report-json INIT_REPORT.json
 ```
 
-可用 `--name "地图名称"` 覆盖草稿名称。支持的输入格式由文件内容和扩展名识别：`style.json`、`.qgs`、`.qgz`、`.lyrx`、`.stylx`、`.sld`。
+可用 `--name "地图名称"` 覆盖草稿名称。输入、草稿和两份报告分别使用不同路径。解析或校验失败时先看报告中的 `validation.errors`。失败不会用无效草稿覆盖旧文档，目录中的旧文档可能来自上次运行。
 
 未指定名称时使用中性占位名 Imported cartographic design；输入文件名保留在报告中，不充当设计系统名称。
 
@@ -36,7 +42,14 @@ pnpm --filter @cartographymd/init-skill run init -- \
   --check-report INIT_REPORT.json
 ```
 
-退出码：`0` 表示生成成功或报告全部完成分诊；`1` 表示验证失败或仍有未分诊 bindings；`2` 表示参数、读取、解析或报告格式错误。
+生成命令返回 `0` 表示草稿通过格式校验。检查命令返回 `0` 表示报告满足分诊要求。`1` 表示草稿无效、无可用样式或仍有待核对项。`2` 表示参数、读写、解析或报告结构错误。旧报告缺少清单或计数时，请从原件重新生成。
+
+## 桌面样式的核对方法
+
+1. 用 `source.sha256` 核对原件。只有 `validation.status` 为 `passed` 时才有有效草稿。`empty`、`failed`、`parse-error` 分别表示无可用样式、校验失败、解析失败。
+2. 按 `inventory[].path` 定位源项，结合 `kind`、`reason`、`metadata` 和 `symbolRefs` 追踪元素。清单同时包含父项和子项，统计样式库条目时只数 `kind=item`。核对 `bindings[].condition` 中的字段顺序、值元组、分级边界、父子规则和启用状态。只在报告和运行时保留这些条件。
+3. `preserved` 表示该项已提取，仍需检查子项。`externalized` 表示依赖报告或原件。`approximated`、`unsupported`、`unresolved` 及有清单时的 `skipped` 都需要按下表记录决定和非空理由。例如给相应条目加上 `"triage":{"decision":"runtime","note":"在目标引擎中重建标注避让"}`。`lost` 必须修复引用并重新生成。不要删条目或更改统计数来通过检查。
+4. 单独处理顶层 `unresolved` 里的字体、图标、坐标系和数据源等部署条件。用相同数据、字体、比例尺和输出尺寸对照原生渲染。报告通过不能证明视觉等价或工程可往返。
 
 ## 工作流
 
@@ -66,6 +79,6 @@ pnpm --filter @cartographymd/init-skill run init -- \
 - 格式校验、设计评审、目标验证和视觉评审分别报告；lint 通过不能替代后三者。
 
 - 数据绑定绝不进入 CARTOGRAPHY.md：不得写入 `source-layer`、字段名、过滤表达式、数据画像或其他运行时数据契约。
-- 不支持的 CIM 或符号层必须保留在报告的 `skipped` 中；不要伪造等价设计或静默吞掉它们。
+- 在 `inventory` 和 `skipped` 中检查未转换的 CIM 或符号层。核对可选的 `composition` 扩展与基础样式，避免把同一符号重复绘制。
 - 初始化产物是草稿，不是成品。完成语义补写、设计意图、TODO(agent)、bindings 分诊、报告检查与 lint 之前，绝不宣称迁移完成。
 - `datasources` 和 `bindings` 是追溯证据，不是文档内容。需要运行时事实时，使用 `data-profile`，且不要反向改写 CARTOGRAPHY.md 以迎合数据。

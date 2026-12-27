@@ -1,9 +1,9 @@
 import { describe, expect, it } from 'vitest';
-import { emitDocument } from '../src/emit.js';
-import { consolidate } from '../src/consolidate.js';
-import { emptyExtracted } from '../src/ir.js';
+import { emitDocument } from '#src/emit';
+import { consolidate } from '#src/consolidate';
+import { emptyExtracted } from '#src/ir';
 
-function sample() {
+function sample(): { ir: ReturnType<typeof emptyExtracted>; c: ReturnType<typeof consolidate> } {
   const ir = emptyExtracted({ kind: 'style', name: 'Demo' });
   ir.colors.push({ value: '#3388ff', nameHint: 'accent', usedBy: ['road-a'] });
   ir.widths.push({ value: { value: 2, unit: 'px' }, nameHint: 'line', usedBy: ['road-a'] });

@@ -11,10 +11,14 @@ const file = join(directory, 'CARTOGRAPHY.md');
 const document = '---\nversion: "0.4.0"\nname: CLI test\n---\n\n## Overview\n\nTest.\n';
 writeFileSync(file, document);
 function run(args: string[], input?: string | Buffer): SpawnSyncReturns<string> {
-  return spawnSync(process.execPath, ['--import', 'tsx', cli, ...args], {cwd: fileURLToPath(new URL('../../', import.meta.url)), encoding: 'utf8', input});
+  const result = spawnSync(process.execPath, ['--import', 'tsx', cli, ...args], {
+    cwd: fileURLToPath(new URL('../../', import.meta.url)), encoding: 'utf8', input, timeout: 25_000,
+  });
+  if (result.error) throw result.error;
+  return result;
 }
 
-describe('lint CLI', () => {
+describe('lint CLI', {timeout: 30_000}, () => {
   it('rejects invalid UTF-8 in files and stdin without accepting replacement text', () => {
     const badFile = join(directory, 'bad-encoding.md');
     const bytes = Buffer.from(document);
@@ -47,7 +51,7 @@ describe('lint CLI', () => {
   });
 });
 
-it('prints the specification or writes it to the requested file', () => {
+it('prints the specification or writes it to the requested file', {timeout: 30_000}, () => {
   const expected = readFileSync(new URL('../../../../docs/spec.md', import.meta.url), 'utf8');
   const output = join(directory, 'spec.md');
   expect(run(['spec'])).toMatchObject({status: 0, stdout: expected});

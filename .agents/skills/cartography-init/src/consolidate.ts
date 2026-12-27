@@ -23,6 +23,7 @@ export interface ConsolidatedElement {
   state?: string;
   layerRole?: LayerRole;
   style: ConsolidatedStyle;
+  composition?: NonNullable<CoreStyleProps['composition']>;
   scaleHints: ScaleHint[];
 }
 
@@ -141,6 +142,7 @@ export function consolidate(ir: ExtractedStyle): Consolidated {
     }
     if (element.rawTypography) style.typography = tokenFor('typography', typeToken(element.rawTypography), element, 'typography', name);
     const result: ConsolidatedElement = { name, geometry: element.geometry, style, scaleHints: element.scaleHints };
+    if (element.style.composition) result.composition = element.style.composition;
     if (typeof element.family === 'string') result.family = element.family;
     if (element.roleHint) result.role = element.roleHint;
     if (typeof element.stateHint === 'string') result.state = element.stateHint;

@@ -1,6 +1,7 @@
+import { required } from './helpers.js';
 import { describe, expect, it } from 'vitest';
-import { consolidate, slugify } from '../src/consolidate.js';
-import { emptyExtracted } from '../src/ir.js';
+import { consolidate, slugify } from '#src/consolidate';
+import { emptyExtracted } from '#src/ir';
 
 describe('slugify', () => {
   it('keeps TokenIdentifier charset and transliterates nothing', () => {
@@ -46,9 +47,9 @@ describe('consolidate', () => {
     );
     ir.widths.push({ value: { value: 2, unit: 'px' }, nameHint: 'line', usedBy: ['a', 'b'] });
     const c = consolidate(ir);
-    expect(c.elements[0]!.role).toBe('primary');
-    expect(c.tokens.colors[c.elements[0]!.style.strokeColor as string]).toBe('#3388ff');
-    expect(c.tokens.widths[c.elements[0]!.style.strokeWidth as string]).toEqual({value: 2, unit: 'px'});
-    expect(c.elements[0]!.style.strokeWidth).not.toBe(c.elements[1]!.style.strokeWidth);
+    expect(required(c.elements[0]).role).toBe('primary');
+    expect(c.tokens.colors[required(c.elements[0]).style.strokeColor as string]).toBe('#3388ff');
+    expect(c.tokens.widths[required(c.elements[0]).style.strokeWidth as string]).toEqual({value: 2, unit: 'px'});
+    expect(required(c.elements[0]).style.strokeWidth).not.toBe(required(c.elements[1]).style.strokeWidth);
   });
 });

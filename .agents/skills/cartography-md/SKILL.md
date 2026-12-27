@@ -28,6 +28,12 @@ Conflict priority: explicit current user requirements → explicit document requ
 
 Token values remain stable across scales; change their application, never their meaning. No inheritance, interpolation DSL or automatic family/state composition exists. A 0.3.0 document requires semantic migration before applying 0.4.0 conventions.
 
+## Imported symbols
+
+An imported element can include an optional `composition` extension under §9.2. It lists visual parts in source order. Check the source stacking convention before choosing a draw order. Preserve marker-local geometry, both offset axes, rotations, line caps and joins, gradients, effects and group opacity when present. Use the core properties as a fallback for parts the target cannot draw. Avoid drawing the same part twice.
+
+Keep the original project and `INIT_REPORT.json` available. Follow `inventory[].symbolRefs` to the source entries and check their child records. Review approximate substitutions and missing resources against a native render at the same scale, extent and output size. Keep field conditions and data bindings outside the document.
+
 ## Boundaries
 
 `CARTOGRAPHY.md` holds stable visual guidance. Do not alter it to record a one-off task, observed data fields, runtime assumptions, or target-specific details.

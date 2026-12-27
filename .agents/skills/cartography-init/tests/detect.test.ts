@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { detectSource } from '../src/detect.js';
+import { detectSource } from '#src/detect';
 import { loadFixture } from './helpers.js';
 
 describe('detectSource', () => {

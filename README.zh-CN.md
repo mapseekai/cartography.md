@@ -170,7 +170,7 @@ for (const finding of report.findings) {
 | Skill | 能力与产物 |
 | --- | --- |
 | [cartography-md](.agents/skills/cartography-md/SKILL.md) | 指导 Agent 读取设计系统、选择组件、解析 Token、应用尺度与状态规则，并分项开展格式校验、设计评审、目标验证和视觉评审。 |
-| [cartography-init](.agents/skills/cartography-init/SKILL.md) | 从 `style.json`、QGIS `.qgs` / `.qgz`、ArcGIS `.lyrx` / `.stylx` 和 SLD `.sld` 提取样式信息，生成可编辑的 `CARTOGRAPHY.md` 草稿，以及 Markdown、JSON 形式的初始化报告。 |
+| [cartography-init](.agents/skills/cartography-init/SKILL.md) | 从 `style.json`、QGIS（`.qgs`、`.qgz`、`.qml`、`.qlr`、`.qpt`）、ArcGIS（`.lyrx`、`.stylx`、部分 `.mapx`、`.pagx` 和 ZIP 格式的 `.lpkx`、`.mpkx`）及 SLD `.sld` 提取视觉规则。生成可编辑的草稿和 Markdown、JSON 报告，列出绑定、近似转换和遗漏项。 |
 | [data-profile](.agents/skills/data-profile/SKILL.md) | 从样式引用、TileJSON 元数据和 MVT 采样生成 `DATA_PROFILE.json`，分别记录声明、采样与样式推断证据。 |
 
 初始化和数据画像脚本通过仓库工作区运行，各 Skill 文档提供调用方式与产物说明。

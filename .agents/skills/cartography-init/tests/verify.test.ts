@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { verifyDocument } from '../src/verify.js';
-import { emitDocument } from '../src/emit.js';
-import { consolidate } from '../src/consolidate.js';
-import { emptyExtracted } from '../src/ir.js';
+import { verifyDocument } from '#src/verify';
+import { emitDocument } from '#src/emit';
+import { consolidate } from '#src/consolidate';
+import { emptyExtracted } from '#src/ir';
 
 function validDoc(): string {
   const ir = emptyExtracted({ kind: 'style', name: 'Demo' });

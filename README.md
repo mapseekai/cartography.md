@@ -172,7 +172,7 @@ The repository includes three cartographic workflows under `.agents/skills`. Des
 | Skill | Capabilities and outputs |
 | --- | --- |
 | [cartography-md](.agents/skills/cartography-md/SKILL.md) | Guides agents through reading a design system, selecting components, resolving tokens, applying scale and state rules, and separately performing format validation, design review, target validation, and visual review. |
-| [cartography-init](.agents/skills/cartography-init/SKILL.md) | Extracts style information from `style.json`, QGIS `.qgs` / `.qgz`, ArcGIS `.lyrx` / `.stylx`, and SLD `.sld`; produces an editable `CARTOGRAPHY.md` draft and initialization reports in Markdown and JSON. |
+| [cartography-init](.agents/skills/cartography-init/SKILL.md) | Extracts visual rules from `style.json`, QGIS (`.qgs`, `.qgz`, `.qml`, `.qlr`, `.qpt`), ArcGIS (`.lyrx`, `.stylx`, selected `.mapx`, `.pagx`, ZIP-based `.lpkx` and `.mpkx`), and SLD `.sld`. Produces an editable draft and Markdown and JSON reports of bindings, approximations and omissions. |
 | [data-profile](.agents/skills/data-profile/SKILL.md) | Generates `DATA_PROFILE.json` from style references, TileJSON metadata, and MVT sampling, retaining declared, sampled, and style-inferred evidence separately. |
 
 Run initialization and data-profile scripts through the repository workspace. Each skill document describes its commands and outputs.

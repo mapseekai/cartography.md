@@ -21,19 +21,14 @@ function quoted(value: string): string {
   return JSON.stringify(value);
 }
 
-function scalar(value: YamlScalar, inArray = false): string {
-  return JSON.stringify(value);
-}
-
 /** Emits the intentionally small YAML subset used by CARTOGRAPHY.md front matter. */
 function emitYaml(value: YamlValue, indent = 0): string[] {
   if (isDimension(value)) return [quoted(value.value)];
   if (Array.isArray(value)) return [`[${value.map(item => {
     if (isDimension(item)) return quoted(item.value);
-    if (typeof item === 'object' && item !== null) return JSON.stringify(item);
-    return scalar(item as YamlScalar, true);
+    return JSON.stringify(item);
   }).join(', ')}]`];
-  if (typeof value !== 'object' || value === null) return [scalar(value)];
+  if (typeof value !== 'object' || value === null) return [JSON.stringify(value)];
 
   const lines: string[] = [];
   for (const [key, child] of Object.entries(value)) {
@@ -49,21 +44,18 @@ function emitYaml(value: YamlValue, indent = 0): string[] {
 }
 
 function typographyYaml(token: TypographyToken): YamlValue {
-  return {
-    ...token as Record<string, YamlValue>,
-    fontFamily: token.fontFamily,
-    fontSize: formatDimension(token.fontSize),
-    ...(token.fontWeight === undefined ? {} : { fontWeight: token.fontWeight }),
-    ...(token.letterSpacing === undefined ? {} : { letterSpacing: formatDimension(token.letterSpacing) }),
-    ...(token.lineHeight === undefined
-      ? {}
-      : { lineHeight: typeof token.lineHeight === 'number' ? token.lineHeight : formatDimension(token.lineHeight) }),
-    ...(token.textTransform === undefined ? {} : { textTransform: token.textTransform }),
-  };
+  const result = Object.assign({}, token as Record<string, YamlValue>);
+  result.fontSize = formatDimension(token.fontSize);
+  if (token.letterSpacing) result.letterSpacing = formatDimension(token.letterSpacing);
+  if (typeof token.lineHeight === 'object') result.lineHeight = formatDimension(token.lineHeight);
+  return result;
 }
 
 function elementYaml(element: ConsolidatedElement): YamlValue {
-  const style: Record<string, YamlValue> = {};
+  const style: Record<string, YamlValue> = { geometry: element.geometry };
+  for (const key of ['family', 'role', 'state', 'layerRole'] as const) {
+    if (typeof element[key] === 'string') style[key] = element[key];
+  }
   for (const [property, token] of Object.entries(element.style)) {
     if (Array.isArray(token)) style[property] = token;
     else if (token) {
@@ -74,19 +66,13 @@ function elementYaml(element: ConsolidatedElement): YamlValue {
               : property === 'size' ? 'sizes'
                 : property === 'spacing' ? 'spacing'
               : ['opacity', 'fillOpacity', 'strokeOpacity'].includes(property) ? 'opacities'
-                : undefined;
+                : null;
       style[property] = group ? `{${group}.${token}}` : token;
     }
   }
 
-  return {
-    geometry: element.geometry,
-    ...(element.family === undefined ? {} : { family: element.family }),
-    ...(element.role === undefined ? {} : { role: element.role }),
-    ...(element.state === undefined ? {} : { state: element.state }),
-    ...(element.layerRole === undefined ? {} : { layerRole: element.layerRole }),
-    ...style,
-  };
+  if (element.composition) style.composition = element.composition;
+  return style;
 }
 
 function section(title: string, body: string[]): string {
@@ -98,7 +84,7 @@ function section(title: string, body: string[]): string {
  * Runtime bindings and datasource identities deliberately remain out of the document.
  */
 export function emitDocument(c: Consolidated, ir: ExtractedStyle, opts: { name: string; sourceFile: string }): string {
-  const tokens: Record<string, YamlValue> = {};
+  const tokens: Record<string, YamlValue> = {version: '0.4.0', name: opts.name};
   if (Object.keys(c.tokens.colors).length) tokens.colors = c.tokens.colors;
   if (Object.keys(c.tokens.widths).length) {
     tokens.widths = Object.fromEntries(Object.entries(c.tokens.widths).map(([name, value]) => [name, formatDimension(value)]));
@@ -114,12 +100,7 @@ export function emitDocument(c: Consolidated, ir: ExtractedStyle, opts: { name: 
     tokens.typography = Object.fromEntries(Object.entries(c.tokens.typography).map(([name, value]) => [name, typographyYaml(value)]));
   }
 
-  const frontMatter: YamlValue = {
-    version: '0.4.0',
-    name: opts.name,
-    ...tokens,
-    elements: Object.fromEntries(c.elements.map(element => [element.name, elementYaml(element)])),
-  };
+  tokens.elements = Object.fromEntries(c.elements.map(element => [element.name, elementYaml(element)]));
   const sections = [
     section('Overview', ['> TODO(agent): 说明稳定视觉身份、主题和适用边界。']),
     section('Colors', ['> TODO(agent): 说明颜色的稳定语义、禁用组合与冗余视觉通道。']),
@@ -134,5 +115,5 @@ export function emitDocument(c: Consolidated, ir: ExtractedStyle, opts: { name: 
     ]),
     section("Do's and Don'ts", ['> TODO(agent): 说明最容易破坏视觉身份的错误；语义状态优先于操作反馈和装饰。']),
   ];
-  return `---\n${emitYaml(frontMatter).join('\n')}\n---\n\n${sections.join('\n\n')}\n`;
+  return `---\n${emitYaml(tokens).join('\n')}\n---\n\n${sections.join('\n\n')}\n`;
 }

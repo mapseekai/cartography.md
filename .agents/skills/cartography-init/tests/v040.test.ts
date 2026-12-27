@@ -1,13 +1,13 @@
 import {describe, expect, it} from 'vitest';
 import {lint, parseCartography, resolveReferences} from '@mapseekai/cartography.md';
-import {emptyExtracted, type ExtractedType} from '../src/ir.js';
-import {consolidate} from '../src/consolidate.js';
-import {emitDocument} from '../src/emit.js';
-import {renderReportJson, renderReportMarkdown} from '../src/report.js';
-import {parseStyleJson} from '../src/adapters/style-json.js';
-import {parseQgis} from '../src/adapters/qgis.js';
-import {parseLyrx} from '../src/adapters/arcgis.js';
-import {loadFixture} from './helpers.js';
+import {emptyExtracted, type ExtractedType} from '#src/ir';
+import {consolidate} from '#src/consolidate';
+import {emitDocument} from '#src/emit';
+import {renderReportJson, renderReportMarkdown} from '#src/report';
+import {parseStyleJson} from '#src/adapters/style-json';
+import {parseQgis} from '#src/adapters/qgis';
+import {parseLyrx} from '#src/adapters/arcgis';
+import { loadFixture, required } from './helpers.js';
 
 const options = {name: 'Contract', sourceFile: '/private/source.json'};
 
@@ -19,8 +19,8 @@ describe('0.4.0 initializer regressions', () => {
       size: {value: 12, unit: 'px'}, spacing: {value: 3, unit: 'px'}, offset: {value: -2, unit: 'px'},
     }});
     const c = consolidate(ir);
-    expect(c.elements[0]?.role).toBeUndefined();
-    expect(c.elements[0]?.state).toBeUndefined();
+    expect(required(c.elements[0]).role).toBeUndefined();
+    expect(required(c.elements[0]).state).toBeUndefined();
     expect(Object.values(c.tokens.widths)).toEqual([{value: 4, unit: 'px'}, {value: 1, unit: 'px'}]);
     expect(Object.values(c.tokens.sizes)).toEqual([{value: 12, unit: 'px'}]);
     expect(Object.values(c.tokens.spacing)).toEqual([{value: 3, unit: 'px'}]);
@@ -39,15 +39,15 @@ describe('0.4.0 initializer regressions', () => {
   ])('does not merge or discard typography variation %j', variation => {
     const ir = emptyExtracted({kind: 'style'});
     const baseline: ExtractedType = {fontFamily: ['Sans'], fontSize: {value: 12, unit: 'px'}, letterSpacing: {value: 0, unit: 'em'}, usedBy: []};
-    ir.typography.push({...baseline, nameHint: 'label'}, {...baseline, ...variation, nameHint: 'label'} as ExtractedType);
+    ir.typography.push(Object.assign({}, baseline, {nameHint: 'label'}), Object.assign({}, baseline, variation, {nameHint: 'label'}));
     const c = consolidate(ir);
     expect(Object.keys(c.tokens.typography)).toHaveLength(2);
     const source = emitDocument(c, ir, options);
     expect(lint(source).valid).toBe(true);
-    const config = parseCartography(source).config!;
+    const config = required(parseCartography(source).config);
     const expected = Object.fromEntries(Object.entries(variation).map(([key, value]) => [key,
       value && typeof value === 'object' && 'unit' in value ? `${value.value}${value.unit}` : value]));
-    expect(Object.values(config.typography!)[1]).toMatchObject(expected);
+    expect(Object.values(required(config.typography))[1]).toMatchObject(expected);
   });
 
   it('preserves equal-valued semantic tokens and reports sharing candidates', () => {
@@ -55,7 +55,7 @@ describe('0.4.0 initializer regressions', () => {
     ir.elements.push(...['road-secondary', 'waterway'].map(name => ({name, geometry: 'line' as const, style: {strokeWidth: {value: 1.25, unit: 'px' as const}}, scaleHints: []})));
     const c = consolidate(ir);
     expect(Object.keys(c.tokens.widths)).toHaveLength(2);
-    expect(c.elements[0]?.style.strokeWidth).not.toBe(c.elements[1]?.style.strokeWidth);
+    expect(required(c.elements[0]).style.strokeWidth).not.toBe(required(c.elements[1]).style.strokeWidth);
     expect(c.notes.some(note => note.includes('Shared-value candidate'))).toBe(true);
   });
 
@@ -92,22 +92,22 @@ describe('0.4.0 initializer regressions', () => {
     ]}));
     const source = emitDocument(consolidate(ir), ir, options);
     expect(lint(source).valid).toBe(true);
-    const resolved = resolveReferences(parseCartography(source).rawFrontmatter) as any;
-    expect(resolved.elements.circle.size).toBe('12px');
-    expect(resolved.elements.circle.outlineWidth).toBe('2px');
-    expect(resolved.elements.label.typography.letterSpacing).toBe('0.05em');
-    expect(resolved.elements.label.typography.lineHeight).toBe(1.3);
+    const resolved = resolveReferences(parseCartography(source).rawFrontmatter);
+    expect(resolved).toMatchObject({elements: {
+      circle: {size: '12px', outlineWidth: '2px'},
+      label: {typography: {letterSpacing: '0.05em', lineHeight: 1.3}},
+    }});
     expect(ir.widths.every(f => f.value.value !== 12)).toBe(true);
   });
 
   it('does not infer roles from QGIS or ArcGIS class ordering', () => {
     const qgis = parseQgis(loadFixture('qgis-rulebased.qgs'), 'rules.qgs');
-    expect(qgis.elements.every(e => e.roleHint === undefined)).toBe(true);
+    expect(qgis.elements.every(e => typeof e.roleHint === 'undefined')).toBe(true);
     const arcgis = parseLyrx(Buffer.from(JSON.stringify({layerDefinitions: [{name: 'classes', renderer: {
       type: 'CIMUniqueValueRenderer', groups: [{classes: ['a', 'b'].map(label => ({label,
         symbol: {symbol: {type: 'CIMLineSymbol', symbolLayers: [{type: 'CIMSolidStroke', width: 2}]}}}))}],
     }}]})), 'classes.lyrx');
     expect(arcgis.elements).toHaveLength(2);
-    expect(arcgis.elements.every(e => e.roleHint === undefined)).toBe(true);
+    expect(arcgis.elements.every(e => typeof e.roleHint === 'undefined')).toBe(true);
   });
 });

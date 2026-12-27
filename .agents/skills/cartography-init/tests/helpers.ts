@@ -35,3 +35,8 @@ export function makeStylx(items: Array<{ category: string; name: string; content
   database.close();
   return readFileSync(file);
 }
+
+export function required<T>(value: T | null | undefined): T {
+  if (value === null || typeof value === 'undefined') throw new Error('Expected a value from the imported style');
+  return value;
+}

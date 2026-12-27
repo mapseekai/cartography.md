@@ -186,12 +186,34 @@ function patternPart(
     if (off(method)) part.countMode = 'absolute';
     if (on(method)) part.countMode = 'density';
     measure('densityArea', 'density_area');
+    if (part.densityArea) part.areaUnitPower = 2;
   } else if (type === 'CentroidFill') {
     if (on(props.get('point_on_surface'))) part.placement = 'interior';
     else if (off(props.get('point_on_surface'))) part.placement = 'centroid';
     flag(part, 'perPart', props.get('point_on_all_parts'));
     flag(part, 'clipCurrentPart', props.get('clip_on_current_part_only'));
   }
+}
+
+function penDetails(
+  part: VisualPart,
+  type: string,
+  style: CoreStyleProps,
+  props: Map<string, string>,
+  layer: XmlNode,
+): void {
+  const pass = numeric(attr(layer, 'pass'));
+  if (typeof pass === 'number' && Number.isSafeInteger(pass) && pass >= 0) part.pass = pass;
+  if ((style.strokeWidth && style.strokeWidth.value === 0) || (style.outlineWidth && style.outlineWidth.value === 0))
+    part.zeroWidth = 'cosmetic';
+  if (type !== 'SimpleMarker' && type !== 'SimpleFill') return;
+  const pen = props.get('outline_style');
+  if (pen && ['solid', 'no', 'dash', 'dot', 'dash dot', 'dash dot dot'].includes(pen)) part.pen = pen;
+  if (type === 'SimpleMarker' && pen === 'solid' && style.outlineWidth) {
+    part.penWidth = style.outlineWidth.value + style.outlineWidth.unit;
+    part.outlineWidth = style.outlineWidth.value / 2 + style.outlineWidth.unit;
+  }
+  if (type === 'SimpleFill' && style.strokeWidth) part.strokeAlignment = 'center';
 }
 
 export function visualPart(
@@ -202,6 +224,7 @@ export function visualPart(
 ): VisualPart {
   const part = styledPart(type, style);
   placement(part, props);
+  penDetails(part, type, style, props, layer);
   const measure = (name: string, key: string): void => dimension(part, name, props.get(key), props.get(key + '_unit'));
   if (type === 'MarkerLine' || type === 'HashedLine') {
     measure('spacing', 'interval');
@@ -213,6 +236,7 @@ export function visualPart(
     if (off(props.get('rotate'))) part.followLine = false;
   } else if (type === 'SimpleLine') {
     if (style.dash || style.pattern) measure('dashOffset', 'dash_pattern_offset');
+    if (numeric(props.get('offset'))) part.reference = 'geometry-normal';
     measure('trimStart', 'trim_distance_start');
     measure('trimEnd', 'trim_distance_end');
     flag(part, 'inside', props.get('draw_inside_polygon'));

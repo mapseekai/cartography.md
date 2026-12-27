@@ -198,6 +198,8 @@ export function visualLayer(source: Input): VisualPart | undefined {
   if (!kind) return;
   const part: VisualPart = { kind };
   visualProperties(source, part);
+  if (kind === 'stroke' && source.anchor3D === 'Center') part.anchor3D = 'center';
+  fields(part, source, { height3D: 'height3D', depth3D: 'depth3D' }, points);
   if (kind === 'glyph') {
     const index = scalar(source.characterIndex);
     if (
@@ -208,6 +210,7 @@ export function visualLayer(source: Input): VisualPart | undefined {
       !(index >= 0xd800 && index <= 0xdfff)
     ) {
       part.glyph = String.fromCodePoint(index);
+      part.codePoint = index;
     }
     if (typeof source.character === 'string' && Array.from(source.character).length === 1)
       part.glyph = source.character;
@@ -270,7 +273,10 @@ export function visualPlacement(source: Input): VisualPart | undefined {
   );
   fields(part, source, { beginPosition: 'start', randomness: 'randomness', seed: 'seed' }, scalar);
   const intervals = tuple(source.placementTemplate);
-  if (intervals) part.intervals = intervals.map((value) => points(value));
+  if (intervals) {
+    part.intervals = intervals.map((value) => points(value));
+    part.spacingReference = 'path-repeat';
+  }
   const ratios = tuple(source.positionArray);
   if (ratios) part.ratios = ratios;
   return part;
@@ -340,6 +346,91 @@ export function visualEffect(source: Input): VisualPart | undefined {
     part.reference = 'geometry-normal';
   }
   return part;
+}
+
+const operatorFields: Record<string, string> = {
+  angleToLine: 'alignToLine',
+  placePerPart: 'perPart',
+  placeOnControlPoints: 'controlPoints',
+  placeOnEndPoints: 'endPoints',
+  placeOnRegularVertices: 'regularVertices',
+  clipAtBoundary: 'clip',
+  endings: 'ends',
+  controlPointPlacement: 'corners',
+  extremityPlacement: 'ends',
+  relativeTo: 'reference',
+  gridType: 'grid',
+  offsetAlongLine: 'phase',
+  customEndingOffset: 'endOffset',
+  startPointOffset: 'startOffset',
+  beginPosition: 'start',
+  placementTemplate: 'intervals',
+  positionArray: 'ratios',
+  beginCut: 'startCut',
+  endCut: 'endCut',
+  fromWidth: 'startWidth',
+  toWidth: 'endWidth',
+  angleTolerance: 'tolerance',
+  xScaleFactor: 'scaleX',
+  yScaleFactor: 'scaleY',
+  geometricEffectArrowType: 'shape',
+  option: 'quality',
+  lineDashEnding: 'ends',
+  controlPointEnding: 'corners',
+  dashTemplate: 'pattern',
+  dashPattern: 'pattern',
+  template: 'pattern',
+};
+
+const required: Record<string, string[]> = {
+  offset: ['offset'],
+  dash: ['pattern'],
+  arrow: ['shape', 'width'],
+  'control-points': ['tolerance'],
+  cut: ['startCut', 'endCut'],
+  rotate: ['angle'],
+  wave: ['period', 'amplitude', 'waveform'],
+  reverse: ['reverse'],
+  taper: ['startWidth', 'endWidth'],
+  jog: ['position', 'length'],
+  scale: ['scaleX', 'scaleY'],
+  'along-line': ['intervals'],
+  ends: ['ends'],
+  'on-line': ['reference'],
+  'polygon-center': ['method'],
+  vertices: ['controlPoints', 'endPoints', 'regularVertices'],
+  grid: ['stepX', 'stepY', 'grid'],
+  ratios: ['ratios'],
+};
+
+function validOperatorUnits(source: Input, kind: string): boolean {
+  if (kind === 'along-line') {
+    const intervals = tuple(source.placementTemplate);
+    return !!intervals && intervals.every((n) => n > 0);
+  }
+  if (kind === 'grid') return Number(source.stepX) > 0 && Number(source.stepY) > 0;
+  if (kind === 'ratios') {
+    const ratios = tuple(source.positionArray);
+    return !!ratios && ratios.every((n) => n >= 0 && n <= 1);
+  }
+  if (kind === 'wave') return Number(source.period) > 0;
+  return true;
+}
+
+// Local parameter coverage only. The owning layer still requires native geometry and drawing order.
+export function completeOperator(source: Input, part: VisualPart): boolean {
+  const keys = required[part.kind];
+  if (!keys || !keys.every((k) => Object.hasOwn(part, k))) return false;
+  if (Object.hasOwn(source, 'kind') || Object.hasOwn(source, 'spacingReference')) return false;
+  const seen = new Set<string>();
+  for (const key of Object.keys(source)) {
+    if (key === 'type' || key === 'primitiveName') continue;
+    if ((key === 'enable' || key === 'enabled') && source[key] === true) continue;
+    const name = operatorFields[key] ?? key;
+    if (typeof name !== 'string' || seen.has(name) || !Object.hasOwn(part, name)) return false;
+    seen.add(name);
+  }
+  return validOperatorUnits(source, part.kind);
 }
 
 function xy(value: unknown): number[] | undefined {

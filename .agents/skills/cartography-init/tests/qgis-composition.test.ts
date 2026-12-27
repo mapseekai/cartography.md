@@ -70,6 +70,7 @@ it('keeps joins, caps and dash phase independent of stroke width', () => {
   ).toEqual({
     kind: 'stroke',
     offset: '-1px',
+    reference: 'geometry-normal',
     dashOffset: '0.5mm',
     join: 'bevel',
     cap: 'butt',

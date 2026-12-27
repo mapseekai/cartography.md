@@ -1,4 +1,5 @@
 import {
+  completeOperator,
   localArtwork,
   markerFrame,
   visualEffect,
@@ -6,6 +7,7 @@ import {
   visualPlacement,
   visualProperties,
 } from './cim-composition.js';
+import { artworkPaint, projectMarker, reconcileSpacing } from './cim-projection.js';
 import type { CoreStyleProps, Dimension, Geometry, ExtractedType, SourceRecord, VisualPart } from '#src/ir';
 
 type CimNode = Record<string, unknown>;
@@ -146,24 +148,46 @@ function readOffset(layer: CimNode, result: CimSymbolStyle): void {
   if (typeof x === 'number') result.style.offset ??= pt(x);
 }
 
+function effectMetadata(effect: CimNode): CimNode {
+  return select(effect, [
+    'type',
+    'enable',
+    'primitiveName',
+    'geometricEffectArrowType',
+    'width',
+    'angleTolerance',
+    'angle',
+    'beginCut',
+    'endCut',
+    'seed',
+    'length',
+    'position',
+    'reverse',
+    'period',
+    'amplitude',
+    'waveform',
+    'fromWidth',
+    'toWidth',
+    'xScaleFactor',
+    'yScaleFactor',
+    'offset',
+    'method',
+    'option',
+    'dashTemplate',
+    'dashPattern',
+    'template',
+    'lineDashEnding',
+    'controlPointEnding',
+    'customEndingOffset',
+    'offsetAlongLine',
+  ]);
+}
+
 function readEffects(value: unknown, base: string, result: CimSymbolStyle, primary = true): VisualPart[] {
   const effects: VisualPart[] = [];
   for (const [i, effect] of nodes(value).entries()) {
     const path = base + '.effects[' + i + ']';
-    const metadata = select(effect, [
-      'type',
-      'enable',
-      'offset',
-      'method',
-      'option',
-      'dashTemplate',
-      'dashPattern',
-      'template',
-      'lineDashEnding',
-      'controlPointEnding',
-      'customEndingOffset',
-      'offsetAlongLine',
-    ]);
+    const metadata = effectMetadata(effect);
     const record: SourceRecord = { path, kind: 'effect', status: 'preserved', metadata };
     result.records.push(record);
     if (disabled(effect)) {
@@ -179,24 +203,43 @@ function readEffects(value: unknown, base: string, result: CimSymbolStyle, prima
       continue;
     }
     effects.push(part);
-    if (part.pattern === 'solid') {
+    metadata.order = i;
+    metadata.scope = base ? 'layer' : 'symbol';
+    const complete = completeOperator(effect, part);
+    if (part.pattern === 'solid' && complete) {
       record.reason = 'No dash intervals. Continuous stroke with original ending and phase settings.';
       continue;
     }
-    const pattern = numbers(effect.dashTemplate ?? effect.dashPattern ?? effect.template);
-    if (primary && part.kind === 'dash' && pattern.length && pattern.every((n) => n > 0) && !result.style.dash) {
-      result.style.dash = pattern.map(pt);
-      if (!effect.lineDashEnding && !effect.offsetAlongLine && !effect.controlPointEnding) continue;
+    if (primary && part.kind === 'dash' && !result.style.dash) {
+      const pattern = numbers(effect.dashTemplate ?? effect.dashPattern ?? effect.template);
+      if (pattern.length && pattern.every((n) => n > 0)) result.style.dash = pattern.map(pt);
     }
-    record.status = 'approximated';
-    record.reason = 'Confirm effect geometry, phase and direction in native drawing order';
+    record.status = complete ? 'preserved' : 'approximated';
+    record.reason = complete
+      ? 'Ordered effect parameters retained. Rendering belongs to the parent geometry.'
+      : 'Confirm incomplete effect parameters, phase and direction in native drawing order';
   }
   return effects;
 }
 
+function hasActiveEffects(layer: CimNode): boolean {
+  return nodes(layer.effects).some((effect) => !disabled(effect));
+}
+
+function canProject(layer: CimNode): boolean {
+  return !hasActiveEffects(layer) && (layer.scaleX ?? 1) === 1 && (layer.scaleY ?? 1) === 1;
+}
+
 function hasStrokeModifiers(layer: CimNode): boolean {
-  return Boolean(nodes(layer.effects).some(effect => !disabled(effect)) ||
-    layer.offsetX || layer.xoffset || layer.xOffset || layer.offsetY || layer.yoffset || layer.yOffset);
+  return Boolean(
+    hasActiveEffects(layer) ||
+      layer.offsetX ||
+      layer.xoffset ||
+      layer.xOffset ||
+      layer.offsetY ||
+      layer.yoffset ||
+      layer.yOffset,
+  );
 }
 
 function readStroke(result: CimSymbolStyle, color: string | null, width: number | undefined, canCase: boolean): void {
@@ -239,6 +282,25 @@ function readPlacement(placement: CimNode, path: string, result: CimSymbolStyle,
   const properties = select(placement, [
     'type',
     'angleToLine',
+    'primitiveName',
+    'offsetY',
+    'extremityPlacement',
+    'relativeTo',
+    'method',
+    'controlPointPlacement',
+    'startPointOffset',
+    'customEndingOffset',
+    'gridType',
+    'clipping',
+    'randomness',
+    'shiftOddRows',
+    'flipFirst',
+    'placeOnControlPoints',
+    'placeOnRegularVertices',
+    'placeOnEndPoints',
+    'positionArray',
+    'beginPosition',
+    'clipAtBoundary',
     'placePerPart',
     'keepUpright',
     'seed',
@@ -252,11 +314,16 @@ function readPlacement(placement: CimNode, path: string, result: CimSymbolStyle,
   ]);
   const design = !disabled(placement) && visualPlacement(placement);
   if (design) part.placement = design;
+  const complete = design && completeOperator(placement, design);
   result.records.push({
     path: path + '.markerPlacement',
     kind: 'placement',
-    status: design ? 'approximated' : 'externalized',
-    reason: design ? 'Confirm placement against native geometry' : 'Disabled or unsupported marker placement',
+    status: !design ? 'externalized' : complete ? 'preserved' : 'approximated',
+    reason: !design
+      ? 'Disabled or unsupported marker placement'
+      : complete
+        ? 'Placement parameters retained on the owning marker. Check path execution with the parent.'
+        : 'Confirm incomplete placement against native geometry',
     metadata: properties,
   });
   if (!design) return;
@@ -293,6 +360,27 @@ function preservedStroke(layer: CimNode, part: VisualPart): boolean {
     (!('lineStyle3D' in layer) || layer.lineStyle3D === 'Strip') &&
     Object.keys(layer).every((key) => strokeFields.has(key))
   );
+}
+
+function simpleCurve(shape: CimNode): boolean {
+  const curves = shape.curveRings ?? shape.curvePaths;
+  if (!Array.isArray(curves) || Object.keys(shape).length !== 1) return false;
+  return curves.every((path) => {
+    if (!Array.isArray(path) || path.length !== 2) return false;
+    const [first, end] = path;
+    if (!Array.isArray(first) || first.length !== 2 || !isNode(end) || !Array.isArray(end.a)) return false;
+    const [to, center, minor] = end.a;
+    return (
+      end.a.length === 4 &&
+      Array.isArray(to) &&
+      to.length === 2 &&
+      Array.isArray(center) &&
+      center.length === 2 &&
+      minor === 0 &&
+      first[0] === to[0] &&
+      first[1] === to[1]
+    );
+  });
 }
 
 function localCoordinatesOnly(shape: CimNode): boolean {
@@ -349,14 +437,6 @@ function readTypography(sym: CimNode, result: CimSymbolStyle): void {
     if (sym.textCase === 'Lowercase') type.textTransform = 'lowercase';
     result.rawTypography = type;
   } else result.skippedReasons.push('Incomplete CIM font family or point height');
-}
-
-function readArtworkStyle(style: CoreStyleProps, nested: CoreStyleProps): void {
-  if (nested.fillColor) style.fillColor ??= nested.fillColor;
-  if (nested.outlineColor) style.outlineColor ??= nested.outlineColor;
-  if (nested.outlineWidth) style.outlineWidth ??= nested.outlineWidth;
-  if (nested.strokeColor) style.strokeColor ??= nested.strokeColor;
-  if (nested.strokeWidth) style.strokeWidth ??= nested.strokeWidth;
 }
 
 function omitGroundDistances(result: CimSymbolStyle): void {
@@ -434,8 +514,7 @@ class SymbolReader {
     return nested;
   }
 
-  private readText(sym: CimNode, part: VisualPart): void {
-    const result = this.result;
+  private static textProperties(sym: CimNode, part: VisualPart): void {
     visualProperties(sym, part);
     for (const key of ['kerning', 'ligatures', 'extrapolateBaselines', 'drawSoftHyphen'] as const) {
       if (typeof sym[key] === 'boolean') part[key] = sym[key];
@@ -449,11 +528,21 @@ class SymbolReader {
       part.progression = sym.blockProgression.toLowerCase();
     const shadow = cimColorToCss(sym.shadowColor);
     if (shadow) part.shadowColor = shadow;
+    if (sym.verticalGlyphOrientation === 'Right' || sym.verticalGlyphOrientation === 'Upright')
+      part.verticalGlyphs = sym.verticalGlyphOrientation.toLowerCase();
+    if (sym.lineGapType === 'ExtraLeading') part.lineGap = 'extra-leading';
+    if (typeof sym.compatibilityMode === 'boolean') part.compatibilityMode = sym.compatibilityMode;
+  }
+
+  private readText(sym: CimNode, part: VisualPart): void {
+    const result = this.result;
+    SymbolReader.textProperties(sym, part);
     readTypography(sym, result);
     const text = this.nestedSymbol(sym.symbol, '.symbol');
     if (text && text.style.composition) part.layers = text.style.composition;
     const color = paint(text) ?? cimColorToCss(sym.color);
     if (color) result.style.color = color;
+    else if (sym.symbol) part.ink = 'unspecified';
     const outline = this.nestedSymbol(sym.haloSymbol, '.haloSymbol');
     if (outline && outline.style.composition) part.halo = outline.style.composition;
     const halo = paint(outline) ?? cimColorToCss(sym.haloColor);
@@ -471,46 +560,65 @@ class SymbolReader {
     if (nested && nested.style.composition) part.layers = nested.style.composition;
     if (part.kind === 'gradient') readGradient(layer, path, this.result, part);
     const spacing = numberOf(layer.separation);
-    if (spacing && spacing > 0) style.spacing = pt(spacing);
-    if (nested && nested.style.strokeColor) style.color = nested.style.strokeColor;
-    if (nested && nested.style.strokeWidth) style.strokeWidth = nested.style.strokeWidth;
+    if (spacing && spacing > 0) {
+      style.spacing = pt(spacing);
+      part.spacingReference = 'hatch-lines';
+    }
+    if (nested && (!this.primaryStroke || this.result.geometry === 'polygon')) {
+      if (nested.style.strokeColor) style.color = nested.style.strokeColor;
+      if (nested.style.strokeWidth) style.strokeWidth = nested.style.strokeWidth;
+    }
   }
 
-  private readArtwork(layer: CimNode, path: string, part: VisualPart): void {
+  private graphicGeometry(graphic: CimNode, base: string): { local: VisualPart | false | undefined; exact: boolean } {
+    const shape = node(graphic.geometry) ?? {};
+    const local = !disabled(graphic) && localArtwork(shape);
+    const exact = !!local && (localCoordinatesOnly(shape) || simpleCurve(shape));
+    this.result.records.push({
+      path: base + '.geometry',
+      kind: 'marker-geometry',
+      status: exact ? 'preserved' : local ? 'approximated' : 'externalized',
+      reason: exact
+        ? 'Local XY coordinates retained. Check scaling on the marker layer.'
+        : local
+          ? 'Verify local curve or dimensional projection'
+          : 'Disabled or unsupported marker geometry',
+      metadata: { parts: Object.keys(shape) },
+    });
+    return { local, exact };
+  }
+
+  private readArtwork(layer: CimNode, path: string, part: VisualPart, primary: boolean): void {
     const result = this.result;
     const artwork: VisualPart[] = [];
+    const paints: CoreStyleProps[] = [];
+    let complete = canProject(layer);
     for (const [i, graphic] of nodes(layer.markerGraphics).entries()) {
       const base = path + '.markerGraphics[' + i + ']';
-      const shape = node(graphic.geometry) ?? {};
-      const local = !disabled(graphic) && localArtwork(shape);
-      const exact = local && localCoordinatesOnly(shape);
-      result.records.push({
-        path: base + '.geometry',
-        kind: 'marker-geometry',
-        status: exact ? 'preserved' : local ? 'approximated' : 'externalized',
-        reason: exact
-          ? 'Local XY coordinates retained. Check scaling on the marker layer.'
-          : local
-            ? 'Verify local curve or dimensional projection'
-            : 'Disabled or unsupported marker geometry',
-        metadata: { parts: Object.keys(shape) },
-      });
+      const { local, exact } = this.graphicGeometry(graphic, base);
       if (disabled(graphic)) continue;
+      if (!exact) complete = false;
       const nested = this.nestedSymbol(graphic.symbol, base + '.symbol', !!local);
       if (local) {
         if (nested && nested.style.composition) local.layers = nested.style.composition;
         artwork.push(local);
       }
-      if (nested && result.geometry === 'point') readArtworkStyle(result.style, nested.style);
+      if (!nested || nested.skippedReasons.length) complete = false;
+      if (nested) paints.push(nested.style);
     }
     if (artwork.length) part.artwork = artwork;
+    const size = numberOf(layer.size);
+    if (complete && size && size > 0) projectMarker(part, size, primary && result.style);
+    if (primary && result.geometry === 'point')
+      for (const nestedStyle of paints) artworkPaint(result.style, nestedStyle, part);
   }
 
   private readMarker(layer: CimNode, path: string, part: VisualPart, color: string | null): void {
     const { style } = this.result;
     const marker = stringOf(part.glyph);
     const size = numberOf(layer.size);
-    if (!style.symbol) {
+    const primary = !style.symbol;
+    if (primary) {
       style.symbol =
         marker ??
         (layer.type === 'CIMCharacterMarker'
@@ -529,7 +637,7 @@ class SymbolReader {
     if (tint) style.color ??= tint;
     markerFrame(part, node(layer.frame) ?? {}, node(layer.anchorPoint) ?? {});
 
-    this.readArtwork(layer, path, part);
+    this.readArtwork(layer, path, part, primary);
   }
 
   private stroke(layer: CimNode, color: string | null, width: number | undefined): void {
@@ -588,6 +696,9 @@ class SymbolReader {
     const metadata = select(layer, [
       'type',
       'enable',
+      'primitiveName',
+      'dominantSizeAxis3D',
+      'billboardMode3D',
       'visible',
       'width',
       'size',
@@ -649,23 +760,41 @@ class SymbolReader {
       return;
     }
     composition.push(part);
-    if (preservedStroke(layer, part)) {
+    SymbolReader.classifyLayer(
+      layer,
+      part,
+      record,
+      color,
+      before === JSON.stringify(result.style) || result.skippedReasons.length !== reasons,
+    );
+    if (layer.markerPlacement) readPlacement(node(layer.markerPlacement) ?? {}, path, result, part);
+  }
+
+  private static classifyLayer(
+    layer: CimNode,
+    part: VisualPart,
+    record: SourceRecord,
+    color: string | null,
+    incomplete: boolean,
+  ): void {
+    if (part.kind === 'stroke' && layer.width === 0) {
+      record.status = 'approximated';
+      record.reason = 'Zero width preserved. Resolve the native pen before drawing a hairline.';
+      part.zeroWidth = color && color.endsWith(', 0)') ? 'transparent' : 'native';
+    } else if (preservedStroke(layer, part)) {
       record.reason = '2D stroke paint and declared joins retained in composition';
     } else if (part.kind === 'glyph') {
       record.status = 'approximated';
       record.reason = 'Verify glyph and font availability before drawing character markers';
     } else if (part.kind === 'vector') {
       record.status = 'approximated';
-      record.reason = 'Verify local frame, anchor, rotation and proportional scaling of artwork';
-    } else if (
-      needsApproximation(layer) ||
-      before === JSON.stringify(result.style) ||
-      result.skippedReasons.length !== reasons
-    ) {
+      record.reason = part.projection
+        ? 'Local scale and body center retained. Verify anchor, clipping and the simplified paint.'
+        : 'Verify local frame, anchor, rotation and proportional scaling of artwork';
+    } else if (needsApproximation(layer) || incomplete) {
       record.status = 'approximated';
       record.reason = 'Native geometry, drawing order or additional layer properties require the source symbol';
     }
-    if (layer.markerPlacement) readPlacement(node(layer.markerPlacement) ?? {}, path, result, part);
   }
 
   public static parse(sym: CimNode): CimSymbolStyle | null {
@@ -691,6 +820,7 @@ class SymbolReader {
     if (effects.length) composition.push({ kind: 'symbol-effects', effects });
     if (result.style.offset && geometry === 'point' && !consistentOffset(result.style.offset, composition))
       delete result.style.offset;
+    reconcileSpacing(result.style, composition);
     if (sym.useRealWorldSymbolSizes === true) {
       omitGroundDistances(result);
     } else if (composition.length) result.style.composition = composition;

@@ -68,6 +68,9 @@ function extractAnnotations(scope: Scope, node: XmlNode): void {
       type: attr(item, 'type'),
       id: attr(item, 'id'),
       zIndex: attr(item, 'zIndex'),
+      geometry: attrs(item).wkt,
+      bounds: attrs(item).bounds,
+      rotation: attr(item, 'angle'),
       useReferenceScale: attr(item, 'useReferenceScale'),
       referenceScale: attr(item, 'referenceScale'),
     });
@@ -375,6 +378,61 @@ function extractLayers(scope: Scope, root: XmlNode): void {
   extractDocumentAnnotations(scope, root);
 }
 
+function symbolTargets(ir: ExtractedStyle): Map<string, string[]> {
+  const targets = new Map<string, string[]>();
+  const layers = new Map<string, string>();
+  const seen = new Set<string>();
+  const ambiguous = new Set<string>();
+  for (const row of ir.inventory) {
+    const id = row.metadata && row.metadata.id;
+    if (row.kind !== 'maplayer' || typeof id !== 'string') continue;
+    if (seen.has(id)) ambiguous.add(id);
+    seen.add(id);
+  }
+  for (const row of ir.inventory) {
+    const id = row.metadata && row.metadata.id;
+    if (typeof id !== 'string' || !id) continue;
+    if (row.kind === 'maplayer') layers.set(row.path, id);
+    if (row.kind !== 'symbol-layer' || !row.elementIndices || !row.elementIndices.length) continue;
+    const parent = layers.get(row.path.split('/renderer-v2[')[0] ?? '');
+    if (!parent || ambiguous.has(parent)) continue;
+    const key = JSON.stringify([parent, id]);
+    const paths = targets.get(key) ?? [];
+    paths.push(row.path);
+    targets.set(key, paths);
+  }
+  return targets;
+}
+
+function resolveMasks(ir: ExtractedStyle): void {
+  const targets = symbolTargets(ir);
+  for (const row of ir.inventory) {
+    const data = row.metadata;
+    if (
+      row.kind !== 'text-mask' ||
+      !data ||
+      !on(String(data.maskEnabled)) ||
+      !row.elementIndices ||
+      !row.elementIndices.length
+    )
+      continue;
+    if (typeof data.maskedSymbolLayers !== 'string' || !data.maskedSymbolLayers) continue;
+    const ids = data.maskedSymbolLayers.split(';').map((id) => id.trim());
+    const selected: string[] = [];
+    let valid = ids.length % 2 === 0;
+    for (let j = 0; j < ids.length; j += 2) {
+      const paths = targets.get(JSON.stringify([ids[j], ids[j + 1]]));
+      if (!paths || !paths.length) valid = false;
+      else selected.push(...paths);
+    }
+    data.targetPaths = [...new Set(selected)];
+    row.status = valid ? 'approximated' : 'unresolved';
+    row.reason = valid
+      ? 'Apply the cutout only to the referenced symbol-layer paths'
+      : 'One or more mask targets could not be resolved. Do not cut out other layers.';
+  }
+}
+
 export function parseQgis(buffer: Buffer, fileName: string): ExtractedStyle {
   const extracted = desktopStyle('qgis', fileName, buffer);
   const xml = readDesktopDocument(buffer, extracted);
@@ -408,5 +466,6 @@ export function parseQgis(buffer: Buffer, fileName: string): ExtractedStyle {
   const root = first(parsed[key]) ?? {};
   const scope = { ir: extracted, path: key, name: 'Unnamed layer', enabled: true };
   if (key === 'qgis' || key === 'qlr') extractLayers(scope, root);
+  resolveMasks(extracted);
   return extracted;
 }

@@ -108,8 +108,20 @@ export function emitDocument(c: Consolidated, ir: ExtractedStyle, opts: { name: 
     section('Composition & Density', ['> TODO(agent): 说明主体、上下文、留白与密度取舍。']),
     section('Layering & Depth', ['> TODO(agent): 说明概念视觉层级与遮挡原则。']),
     section('Geometry & Symbols', [
-      ...((ir.source.kind === 'stylx' || ir.source.kind === 'lyrx') && c.elements.some(element => element.composition)
-        ? ['组合样式与基础字段择一绘制。标记的 offsetX 沿局部横轴，正值向右，负值向左。offsetY 正值向上，负值向下。点和文字的基础 offset 表示横向偏移。geometry-normal 仅作用于所属几何，按有向路径的原始符号保留法向距离，反向或改变环方向时需核对偏移侧。沿线间距和晕线间距分别以所属图层为准。']
+      ...((ir.source.kind === 'stylx' || ir.source.kind === 'lyrx') && c.elements.some((element) => element.composition)
+        ? [
+            '组合样式与基础字段择一绘制。标记的 offsetX 沿局部横轴，正值向右，负值向左。offsetY 正值向上，负值向下。点和文字的基础 offset 表示横向偏移。geometry-normal 仅作用于所属几何，按有向路径的原始符号保留法向距离，反向或改变环方向时需核对偏移侧。沿线间距和晕线间距分别以所属图层为准。',
+          ]
+        : []),
+      ...((ir.source.kind === 'stylx' || ir.source.kind === 'lyrx') && c.elements.some((element) => element.composition)
+        ? [
+            '局部绘图以原始 frame 和 artwork 为准。projection.scale 将局部坐标转为点，centerDelta 为未旋转、未应用锚点和偏移的主体中心相对框中心的差值。按 scaleArtwork 决定笔宽是否同比缩放。基础字段已换算，不再套用此变换。',
+          ]
+        : []),
+      ...(ir.source.kind === 'qgis' && c.elements.some((element) => element.composition)
+        ? [
+            '基础样式与组合样式择一绘制。面边界 strokeWidth 取整支笔宽。点的 penWidth 表示原始居中画笔，outlineWidth 只取向外厚度。cosmetic 使用设备细线，no 关闭画笔。选择性遮罩只作用于报告中已解析的目标。',
+          ]
         : []),
       '> TODO(agent): 说明符号家族；size 为旋转前主体长边。为非零 offset 定义参照、方向和正负含义，为 spacing 定义间距类型。',
     ]),

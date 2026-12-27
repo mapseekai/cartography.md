@@ -21,9 +21,41 @@ function legacyMeasure(x?: string, y?: string): string | undefined {
   if (x && y) return [x, y, 'mm'].join(',');
 }
 
-function layoutItem(scope: Scope, item: XmlNode, kind: string): void {
+function layoutDetails(item: XmlNode): Record<string, unknown> & { active: boolean } {
   const meta = Object.assign({}, attrs(first(item.ComposerItem) ?? {}), attrs(item));
   const active = !off(meta.visibility) && !on(meta.excludeFromExports) && !off(meta.visible);
+  const extent = first(item.Extent) ?? first(item.extent);
+  return {
+    type: meta.type,
+    position: meta.position ?? legacyMeasure(meta.x, meta.y),
+    positionOnPage: meta.positionOnPage ?? legacyMeasure(meta.pagex, meta.pagey),
+    extent: extent && attrs(extent),
+    mapRotation: meta.mapRotation,
+    scale: meta.scale,
+    horizontalAlign: meta.halign ?? meta.hAlign,
+    verticalAlign: meta.valign ?? meta.vAlign,
+    marginX: meta.marginX,
+    marginY: meta.marginY,
+    frameWidth: meta.outlineWidth ?? meta.frameWidth,
+    frameColor: attrs(first(item.FrameColor) ?? {}),
+    backgroundColor: attrs(first(item.BackgroundColor) ?? {}),
+    size: meta.size ?? legacyMeasure(meta.width, meta.height),
+    page: meta.page,
+    referencePoint: meta.referencePoint ?? meta.positionMode,
+    opacity: meta.opacity,
+    frame: meta.frame,
+    background: meta.background,
+    group: meta.groupUuid,
+    rotation: meta.itemRotation,
+    z: meta.zValue,
+    active,
+    blendMode: meta.blendMode,
+  };
+}
+
+function layoutItem(scope: Scope, item: XmlNode, kind: string): void {
+  const details = layoutDetails(item);
+  const { active } = details;
   const start = scope.ir.elements.length;
   const textStyle = first(item['text-style']) ?? composerText(item);
   if (textStyle && active) extractText(Object.assign({}, scope, { path: scope.path + '/text-style' }), textStyle, item);
@@ -58,21 +90,7 @@ function layoutItem(scope: Scope, item: XmlNode, kind: string): void {
     kind,
     indices.length ? 'approximated' : 'externalized',
     '页面坐标、分组、文字内容与绘制顺序保留在原生布局中',
-    {
-      type: meta.type,
-      position: meta.position ?? legacyMeasure(meta.x, meta.y),
-      size: meta.size ?? legacyMeasure(meta.width, meta.height),
-      page: meta.page,
-      referencePoint: meta.referencePoint ?? meta.positionMode,
-      opacity: meta.opacity,
-      frame: meta.frame,
-      background: meta.background,
-      group: meta.groupUuid,
-      rotation: meta.itemRotation,
-      z: meta.zValue,
-      active,
-      blendMode: meta.blendMode,
-    },
+    details,
   );
   row.elementIndices = indices;
 }

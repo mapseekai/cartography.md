@@ -139,6 +139,13 @@ function paint(scope: Scope, props: Map<string, string>): Paint {
   return { style, setColor, measure };
 }
 
+const penPatterns = new Map([
+  ['dash', [4, 2]],
+  ['dot', [1, 2]],
+  ['dash dot', [4, 2, 1, 2]],
+  ['dash dot dot', [4, 2, 1, 2, 1, 2]],
+]);
+
 function linePaint(scope: Scope, props: Map<string, string>): CoreStyleProps {
   const { style, setColor, measure } = paint(scope, props);
   if (props.get('line_style') === 'no') return {};
@@ -155,7 +162,18 @@ function linePaint(scope: Scope, props: Map<string, string>): CoreStyleProps {
   const dash = lineDash(scope, props);
   if (dash) style.dash = dash;
   else if (['dash', 'dot', 'dash dot', 'dash dot dot'].includes(props.get('line_style') ?? '')) {
-    style.pattern = props.get('line_style') + ' stroke';
+    const preset = props.get('line_style') ?? '';
+    style.pattern = preset + ' stroke';
+    const width = style.strokeWidth;
+    const factors = penPatterns.get(preset);
+    if (
+      width &&
+      width.value > 0 &&
+      factors &&
+      !on(props.get('use_custom_dash')) &&
+      factors.every((factor) => Number.isFinite(factor * width.value))
+    )
+      style.dash = factors.map((factor) => ({ value: width.value * factor, unit: width.unit }));
   }
   return style;
 }
@@ -169,7 +187,10 @@ function shapePaint(scope: Scope, type: string, props: Map<string, string>): Cor
       type === 'SimpleFill' ? 'strokeColor' : 'outlineColor',
       props.get('outline_color') ?? props.get('color_border'),
     );
-    measure('outlineWidth', props.has('outline_width') ? 'outline_width' : 'width_border');
+    measure(
+      type === 'SimpleFill' ? 'strokeWidth' : 'outlineWidth',
+      props.has('outline_width') ? 'outline_width' : 'width_border',
+    );
   }
   if (type !== 'SimpleFill') {
     measure('size', 'size');
@@ -206,6 +227,16 @@ function visual(scope: Scope, type: string, props: Map<string, string>): CoreSty
 
 function casedLine(base: CoreStyleProps, top: CoreStyleProps): CoreStyleProps | undefined {
   if (!base.strokeColor || base.dash || base.pattern) return;
+  if (
+    [base, top].some(
+      (s) =>
+        s.composition &&
+        s.composition.some(
+          (p) => (typeof p.offset === 'string' && !/^0(?:pt|mm|px|cm|in)$/.test(p.offset)) || p.effects || p.inside,
+        ),
+    )
+  )
+    return;
   if ((base.offset && base.offset.value) || (top.offset && top.offset.value)) return;
   const outer = base.strokeWidth;
   const inner = top.strokeWidth;
@@ -234,6 +265,10 @@ function combine(parts: CoreStyleProps[], geometry: Geometry): CoreStyleProps {
     Object.assign(style, part);
   }
   if (names.length) style.pattern = names.join(' + ');
+  const intervals = new Set(
+    parts.flatMap((p) => (p.spacing ? [[p.pattern, p.spacing.value, p.spacing.unit].join('/')] : [])),
+  );
+  if (intervals.size > 1) delete style.spacing;
   return style;
 }
 
@@ -278,8 +313,8 @@ function completeFill(layer: XmlNode, props: Map<string, string>, style: CoreSty
     !!style.fillColor &&
     props.get('outline_style') === 'solid' &&
     !!style.strokeColor &&
-    !!style.outlineWidth &&
-    style.outlineWidth.value > 0 &&
+    !!style.strokeWidth &&
+    style.strokeWidth.value > 0 &&
     ['bevel', 'round', 'miter'].includes(props.get('joinstyle') ?? '') &&
     props.get('offset') === '0,0' &&
     units.has(props.get('offset_unit') ?? 'MM')
@@ -320,7 +355,13 @@ function recordLayer(
       : 'QGIS ' + type + ' — native placement, joins, effects and drawing order require source review',
     metadata,
   );
-  if (simpleLine && row.status === 'approximated' && style.strokeColor && style.strokeWidth) {
+  if (
+    simpleLine &&
+    row.status === 'approximated' &&
+    style.strokeColor &&
+    style.strokeWidth &&
+    style.strokeWidth.value > 0
+  ) {
     row.status = 'preserved';
     row.reason = 'Solid stroke color and width';
   }
@@ -385,6 +426,8 @@ function layerStyle(
     row.elementIndices = [scope.ir.elements.length];
     if (inner.length) style.composition = inner;
     style.composition = [visualPart(type, props, style, layer)];
+    if (type === 'SimpleMarker' && props.get('outline_style') === 'solid' && style.outlineWidth)
+      style.outlineWidth = { value: style.outlineWidth.value / 2, unit: style.outlineWidth.unit };
   }
   if (type === 'GeometryGenerator' && props.get('geometryModifier')) {
     scope.ir.bindings.push({
@@ -478,7 +521,7 @@ export function extractSymbol(scope: Scope, symbol: XmlNode): void {
 
 function textPaint(scope: Scope, props: Map<string, string>, buffer: XmlNode | undefined): CoreStyleProps {
   const style: CoreStyleProps = {};
-  const ink = color(props.get('textColor'));
+  const ink = color(props.get('textColor') ?? props.get('text-color'));
   if (ink) style.color = ink;
   const alpha = opacity(Object.assign({}, scope, { path: scope.path + '/@textOpacity' }), props.get('textOpacity'));
   if (typeof alpha !== 'undefined') style.opacity = alpha;
@@ -496,6 +539,18 @@ function textPaint(scope: Scope, props: Map<string, string>, buffer: XmlNode | u
   return style;
 }
 
+function fontFace(props: Map<string, string>, rawTypography: ExtractedType): void {
+  if (on(props.get('fontItalic')) || on(props.get('forcedItalic'))) rawTypography.fontStyle = 'italic';
+  const weight = numeric(props.get('fontWeight'));
+  const named = props.get('namedStyle') ?? '';
+  if (on(props.get('forcedBold')) || /\bbold\b/i.test(named)) rawTypography.fontWeight = 'bold';
+  else if (typeof weight === 'number' && Number.isInteger(weight)) {
+    if (weight >= 100 && weight <= 900 && weight % 100 === 0) rawTypography.fontWeight = weight;
+    else if (weight === 75) rawTypography.fontWeight = 'bold';
+  }
+  if (/\bitalic\b/i.test(named)) rawTypography.fontStyle = 'italic';
+}
+
 function labelTypography(scope: Scope, props: Map<string, string>): ExtractedType | undefined {
   const font = props.get('fontFamily') ?? props.get('font-family');
   const size = length(
@@ -510,9 +565,25 @@ function labelTypography(scope: Scope, props: Map<string, string>): ExtractedTyp
       nameHint: scope.name,
       usedBy: [scope.name],
     };
-    if (on(props.get('fontItalic')) || on(props.get('forcedItalic'))) rawTypography.fontStyle = 'italic';
-    if (on(props.get('forcedBold')) || props.get('namedStyle') === 'Bold') rawTypography.fontWeight = 'bold';
+    fontFace(props, rawTypography);
     return rawTypography;
+  }
+}
+
+function labelMask(detail: VisualPart, mask: XmlNode | undefined): void {
+  if (on(attr(mask, 'maskEnabled'))) {
+    const width = numeric(attr(mask, 'maskSize'));
+    const unit = units.get(attr(mask, 'maskSizeUnits') ?? 'MM');
+    const alpha = numeric(attr(mask, 'maskOpacity'));
+    if (unit && typeof width === 'number' && width >= 0) {
+      const cutout: VisualPart = { kind: 'mask', width: width + unit };
+      if (attr(mask, 'maskedSymbolLayers')) cutout.scope = 'selected-layers';
+      const join = attr(mask, 'maskJoinStyle');
+      if (join === '0' || join === '64' || join === '128')
+        cutout.join = join === '128' ? 'round' : join === '64' ? 'bevel' : 'miter';
+      if (typeof alpha === 'number' && alpha >= 0 && alpha <= 1) cutout.opacity = alpha;
+      detail.mask = cutout;
+    }
   }
 }
 
@@ -522,16 +593,7 @@ function labelEffects(
   buffer: XmlNode | undefined,
   props: Map<string, string>,
 ): void {
-  if (on(attr(mask, 'maskEnabled'))) {
-    const width = numeric(attr(mask, 'maskSize'));
-    const unit = units.get(attr(mask, 'maskSizeUnits') ?? 'MM');
-    const alpha = numeric(attr(mask, 'maskOpacity'));
-    if (unit && typeof width === 'number' && width >= 0) {
-      const cutout: VisualPart = { kind: 'mask', width: width + unit };
-      if (typeof alpha === 'number' && alpha >= 0 && alpha <= 1) cutout.opacity = alpha;
-      detail.mask = cutout;
-    }
-  }
+  labelMask(detail, mask);
   if (buffer && !off(attr(buffer, 'bufferDraw') ?? props.get('bufferDraw'))) {
     const alpha = numeric(attr(buffer, 'bufferOpacity'));
     if (typeof alpha === 'number' && alpha >= 0 && alpha <= 1) detail.haloOpacity = alpha;
@@ -540,8 +602,17 @@ function labelEffects(
   }
 }
 
-function labelDetails(node: XmlNode, buffer: XmlNode | undefined, props: Map<string, string>): VisualPart[] {
+function labelDetails(
+  node: XmlNode,
+  settings: XmlNode,
+  buffer: XmlNode | undefined,
+  props: Map<string, string>,
+): VisualPart[] {
   const detail: VisualPart = { kind: 'text' };
+  for (const key of ['fontWordSpacing', 'fontLetterSpacing', 'fontStretch', 'multilineHeight'] as const) {
+    const value = numeric(props.get(key));
+    if (typeof value === 'number') detail[key] = value;
+  }
   for (const [key, property] of [
     ['fontKerning', 'kerning'],
     ['fontUnderline', 'underline'],
@@ -555,7 +626,7 @@ function labelDetails(node: XmlNode, buffer: XmlNode | undefined, props: Map<str
   const height = numeric(props.get('multilineHeight'));
   if (props.get('multilineHeightUnit') === 'Percentage' && typeof height === 'number' && height > 0)
     detail.lineHeight = height;
-  labelEffects(detail, first(node['text-mask']), buffer, props);
+  labelEffects(detail, first(node['text-mask']) ?? first(settings['text-mask']), buffer, props);
   return Object.keys(detail).length > 1 ? [detail] : [];
 }
 
@@ -564,7 +635,7 @@ export function extractText(scope: Scope, node: XmlNode, settings: XmlNode): voi
   const rawTypography = labelTypography(scope, props);
   const buffer = first(node['text-buffer']) ?? first(settings['text-buffer']);
   const style = textPaint(scope, props, buffer);
-  const details = labelDetails(node, buffer, props);
+  const details = labelDetails(node, settings, buffer, props);
   if (details.length) style.composition = details;
   const start = scope.ir.elements.length;
   if (rawTypography) emit(scope, { name: scope.name, geometry: 'label', style, rawTypography, scaleHints: [] });

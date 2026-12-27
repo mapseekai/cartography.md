@@ -49,6 +49,8 @@ function walkRules(
     const isElse = (data.filter ?? '').toUpperCase() === 'ELSE' || on(data.else);
     const condition: Record<string, unknown> = Object.fromEntries(Object.entries(data));
     condition.ancestors = ancestors;
+    condition.order = index;
+    condition.match = 'all-matching-siblings';
     condition.else = isElse;
     condition.enabled = target.enabled;
     if (isElse) condition.siblings = siblings;
@@ -120,7 +122,15 @@ function extractClassification(
     const condition: Record<string, unknown> = Object.fromEntries(Object.entries(data));
     condition.attr = field;
     condition.enabled = target.enabled;
-    if (!isRange) condition.values = classValues;
+    condition.order = index;
+    if (isRange) {
+      condition.match = 'first-inclusive-range';
+      condition.minimum = numeric(data.lower);
+      condition.maximum = numeric(data.upper);
+    } else {
+      condition.values = classValues;
+      condition.valueTypes = nodes(entry.value).map((v) => attr(v, 'type') ?? data.type ?? 'unknown');
+    }
     const row = record(
       target,
       tag,
@@ -135,12 +145,14 @@ function extractClassification(
       ? (field ?? '?') + ' [' + (data.lower ?? '?') + ', ' + (data.upper ?? '?') + ']'
       : (field ?? '?') + ' IN ' + JSON.stringify(classValues);
     bind(target, 'field-ref', expression, row.elementIndices, condition);
-    if (!field || (isRange && (typeof data.lower === 'undefined' || typeof data.upper === 'undefined'))) {
+    const lower = numeric(data.lower);
+    const upper = numeric(data.upper);
+    if (!field || (isRange && (typeof lower !== 'number' || typeof upper !== 'number' || lower > upper))) {
       record(
         Object.assign({}, target, { path: target.path + '/classification' }),
         'classification',
         'unresolved',
-        'Missing classification field or range limit',
+        'Missing classification field or invalid range limits',
       );
     }
   }
@@ -397,6 +409,8 @@ export function extractLabeling(scope: Scope, labeling: XmlNode): void {
       const before = scope.ir.elements.length;
       for (const [i, style] of nodes(setting['text-style']).entries()) {
         const textScope = Object.assign({}, entry, { path: entry.path + '/text-style[' + i + ']' });
+        const firstRecord = scope.ir.inventory.length;
+        const firstLabel = scope.ir.elements.length;
         extractText(textScope, style, setting);
         external(
           textScope,
@@ -404,12 +418,17 @@ export function extractLabeling(scope: Scope, labeling: XmlNode): void {
           ['text-mask', 'background', 'shadow', 'substitutions'],
           'Native label effects and masks',
         );
+        for (const effect of scope.ir.inventory.slice(firstRecord)) {
+          if (effect.kind === 'text-mask') effect.elementIndices = since(scope, firstLabel);
+        }
       }
+      const settingStart = scope.ir.inventory.length;
       external(
         entry,
         setting,
         [
           'placement',
+          'text-mask',
           'rendering',
           'callout',
           'obstacleSettings',
@@ -421,6 +440,10 @@ export function extractLabeling(scope: Scope, labeling: XmlNode): void {
         ],
         'Native positioning, collision, priority or callout settings',
       );
+      for (const effect of scope.ir.inventory.slice(settingStart)) {
+        if (effect.kind === 'text-mask' && (!effect.elementIndices || !effect.elementIndices.length))
+          effect.elementIndices = since(scope, before);
+      }
       overrides(entry, first(setting.data_defined_properties) ?? {}, since(scope, before));
     }
   }
@@ -490,6 +513,32 @@ function extractRasterStops(scope: Scope, renderer: XmlNode, alpha: number | und
   return stops.length;
 }
 
+function transfer(
+  row: SourceRecord,
+  renderer: XmlNode,
+  minimum: number,
+  maximum: number,
+  reverse: boolean,
+  clip: boolean,
+): void {
+  const band = numeric(attr(renderer, 'grayBand'));
+  const alphaBand = numeric(attr(renderer, 'alphaBand'));
+  if (!row.metadata || !band || !Number.isSafeInteger(band) || band < 1) return;
+  const ramp: Record<string, unknown> = {
+    band,
+    minimum,
+    maximum,
+    method: 'linear',
+    low: reverse ? 255 : 0,
+    high: reverse ? 0 : 255,
+    outside: clip ? 'transparent' : 'clamp',
+    noData: 'source-mask',
+  };
+  if (alphaBand && Number.isSafeInteger(alphaBand) && alphaBand > 0) ramp.alphaBand = alphaBand;
+  row.metadata.transfer = ramp;
+  row.reason = 'Band and transfer function in report. Apply source NoData, transparency and layer opacity.';
+}
+
 export function raster(scope: Scope, renderer: XmlNode): void {
   const type = attr(renderer, 'type') ?? 'unknown';
   const alpha = opacity(Object.assign({}, scope, { path: scope.path + '/@opacity' }), attr(renderer, 'opacity'));
@@ -517,6 +566,7 @@ export function raster(scope: Scope, renderer: XmlNode): void {
         maximum > minimum &&
         (algorithm === 'StretchToMinimumMaximum' || algorithm === 'StretchAndClipToMinimumMaximum')
       ) {
+        transfer(row, renderer, minimum, maximum, reverse, algorithm === 'StretchAndClipToMinimumMaximum');
         style.composition = [
           {
             kind: 'gradient',

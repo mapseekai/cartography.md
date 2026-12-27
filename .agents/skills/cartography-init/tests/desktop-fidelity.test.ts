@@ -72,7 +72,7 @@ it('isolates marker ink and width from the enclosing area in either paint order'
   }
   const point = read('CIMPointSymbol', marker);
   expect(point.style).toMatchObject({ fillColor: '#000000', outlineWidth: { value: 0.6 } });
-  expect(point.records.find((row) => row.kind === 'marker-geometry')).toMatchObject({ status: 'approximated' });
+  expect(point.records.find((row) => row.kind === 'marker-geometry')).toMatchObject({ status: 'preserved' });
 });
 
 it('does not synthesize a filled area, main stroke or casing from a marker', () => {
@@ -282,7 +282,9 @@ function parse(extra: string): ReturnType<typeof parseQgis> {
 
 it('keeps the fill join in composition and leaves unknown options for review', () => {
   const known = parse('');
-  expect(required(known.elements[0]).style.composition).toMatchObject([{ join: 'bevel', outlineWidth: '0.26mm' }]);
+  expect(required(known.elements[0]).style.composition).toMatchObject([
+    { join: 'bevel', strokeWidth: '0.26mm', strokeAlignment: 'center' },
+  ]);
   expect(known.inventory.find((row) => row.kind === 'symbol-layer')).toMatchObject({ status: 'preserved' });
   expect(
     parse('<prop k="geometryModifier" v="unknown"/>').inventory.find((row) => row.kind === 'symbol-layer'),

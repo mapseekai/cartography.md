@@ -1,0 +1,4 @@
+R04. tileCandidates stays sorted for direct callers. sampleTiles will schedule by ordinal within each zoom, then zoom. Merely gating stableStop still spends short budgets on the first zoom. Keep one set of zooms lacking a non-empty observation in sampleTiles, guard stability with it, and expose coverage through unresolved items for profiles. Keep retry priority and cap batch width at the earliest possible stop so no requests are silently discarded.
+R12. Reuse these gaps for empty-only zooms, retaining decoded and empty statistics. Checking source evidence after merge loses feature counts.
+R11. Attach a TileJSON source after extraction of any supported tuple, zoom, template or valid layer. A generator-level test alone would leave fake declarations in mixed runs.
+R14. Check legacy special keys at legacy positions, use expression arity and properties for get/has. Skip only the outer key, still recurse through object expressions.

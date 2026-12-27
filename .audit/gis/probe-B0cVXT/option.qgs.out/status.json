@@ -1,0 +1,13 @@
+{
+  "code": 1,
+  "check": null,
+  "valid": null,
+  "files": [
+    false,
+    false,
+    false
+  ],
+  "errors": [
+    "生成的 CARTOGRAPHY.md 未通过 lint:\nschema: MapElement must contain at least one core style property."
+  ]
+}

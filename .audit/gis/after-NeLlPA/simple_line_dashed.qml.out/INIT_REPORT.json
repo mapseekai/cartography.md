@@ -1,0 +1,188 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "simple_line_dashed.qml",
+    "sha256": "7c803e26e45ace6381963fc7b02e8569c2eb0b65aa0e67c8664dc6fee6a8c345",
+    "file": "simple_line_dashed.qml"
+  },
+  "inventory": [
+    {
+      "path": "qgis",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "Standalone style",
+        "type": "style",
+        "enabled": true,
+        "minScale": "1",
+        "maxScale": "1e+08",
+        "scaleBased": "0"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "forceraster": "0",
+        "symbollevels": "0",
+        "type": "singleSymbol"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleLine — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ]
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/sizescale[0]",
+      "kind": "sizescale",
+      "status": "externalized",
+      "reason": "Native renderer options and source templates",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/labeling[0]",
+      "kind": "labeling",
+      "status": "unresolved",
+      "reason": "Labeling without convertible text settings",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "errors": []
+  },
+  "skipped": [],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Extracted 1 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 12,
+    "bindings": 0,
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0
+  }
+}

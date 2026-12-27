@@ -1,0 +1,68 @@
+# 初始化报告
+
+- 来源：qgis / test-project-print_layout_with_group-qgis_330.qgz
+- 文件：test-project-print_layout_with_group-qgis_330.qgz
+
+## validation
+passed
+
+## inventory
+原生内容请按路径在原文件中核对。近似、外部保留及未支持项均不代表视觉等价。
+- archive/Test_PrintLayout-WithGroup.qgs · archive-member · externalized · 样式入口
+- archive/gyiIaM_styles.db · archive-member · externalized · 辅助数据或资源保留在源归档中
+- qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0]/symbol[0] · symbol · approximated · layout-1-pagecollection-1-layoutitem-1 · Ordered QGIS symbol layers reduced to visual properties
+- qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0]/symbol[0]/layer[0] · symbol-layer · approximated · layout-1-pagecollection-1-layoutitem-1 · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0] · LayoutItem · approximated · layout-1-pagecollection-1-layoutitem-1 · 页面坐标、分组、文字内容与绘制顺序保留在原生布局中
+- qgis/Layouts/Layout[0]/PageCollection[0] · layout · externalized · layout-1-pagecollection-1-layoutitem-1 · 布局、图例和纸张设置保留在原工程
+- qgis/Layouts/Layout[0]/LayoutItem[0] · LayoutItem · externalized · 页面坐标、分组、文字内容与绘制顺序保留在原生布局中
+- qgis/Layouts/Layout[0]/LayoutItem[1]/text-style · text-style · approximated · layout-1-layoutitem-2 · Native text shaping and placement require review
+- qgis/Layouts/Layout[0]/LayoutItem[1]/text-style/text-buffer · text-buffer · externalized · layout-1-layoutitem-2 · Buffer units and enabled state tracked independently from font size
+- qgis/Layouts/Layout[0]/LayoutItem[1] · LayoutItem · approximated · layout-1-layoutitem-2 · 页面坐标、分组、文字内容与绘制顺序保留在原生布局中
+- qgis/Layouts/Layout[0]/LayoutItem[2]/symbol[0] · symbol · approximated · layout-1-layoutitem-3 · Ordered QGIS symbol layers reduced to visual properties
+- qgis/Layouts/Layout[0]/LayoutItem[2]/symbol[0]/layer[0] · symbol-layer · approximated · layout-1-layoutitem-3 · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/Layouts/Layout[0]/LayoutItem[2] · LayoutItem · approximated · layout-1-layoutitem-3 · 页面坐标、分组、文字内容与绘制顺序保留在原生布局中
+- qgis/Layouts/Layout[0] · layout · externalized · layout-1-pagecollection-1-layoutitem-1, layout-1-layoutitem-2, layout-1-layoutitem-3 · 布局、图例和纸张设置保留在原工程
+- qgis/visibility-presets/visibility-preset[0] · map-theme · externalized · 主题中的图层显隐和样式选择保留在原工程
+- qgis/visibility-presets/visibility-preset[1] · map-theme · externalized · 主题中的图层显隐和样式选择保留在原工程
+- qgis/mapcanvas[0] · mapcanvas · externalized · 保留工程视图、坐标系和绘制配置
+- qgis/ProjectViewSettings[0] · ProjectViewSettings · externalized · 保留工程视图、坐标系和绘制配置
+- qgis/projectCrs[0] · projectCrs · externalized · 保留工程视图、坐标系和绘制配置
+- qgis/ElevationProperties[0] · ElevationProperties · externalized · 保留工程视图、坐标系和绘制配置
+- qgis/layer-tree-group[0] · layer-tree-group · externalized · Layer tree and visibility
+- qgis/main-annotation-layer/items/item[0] · annotation · approximated · unnamed-layer-annotation-1 · Native annotation placement and content
+- qgis/main-annotation-layer/items/item[0]/symbol[0] · symbol · approximated · unnamed-layer-annotation-1 · Ordered QGIS symbol layers reduced to visual properties
+- qgis/main-annotation-layer/items/item[0]/symbol[0]/layer[0] · symbol-layer · approximated · unnamed-layer-annotation-1 · QGIS SimpleLine — native placement, joins, effects and drawing order require source review
+
+## skipped
+- 无
+
+## statistics
+- Elements: 4; colors: 5; skipped: 0
+
+## scaleHints
+- 无
+
+## notes
+- Shared-value candidate: opacities.layout-1-pagecollection-1-layoutitem-1-opacity and opacities.layout-1-layoutitem-2-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.layout-1-layoutitem-2-color and colors.layout-1-layoutitem-3-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: opacities.layout-1-pagecollection-1-layoutitem-1-opacity and opacities.layout-1-layoutitem-3-opacity; confirm design semantics before merging.
+- Shared-value candidate: opacities.layout-1-pagecollection-1-layoutitem-1-opacity and opacities.unnamed-layer-annotation-1-opacity; confirm design semantics before merging.
+- Extracted 4 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics.
+
+## datasources
+- 无
+
+## bindings
+- 无
+
+## unresolved
+- target tile source url/type: 桌面样式不含瓦片源定义,转换需另行供给
+- crs/tiling: 坐标参考与切片方案未定
+- glyphs: 字体供给未定
+- sprites: 符号精灵图供给未定
+
+## 下一步：Agent 补写清单
+- 补写未决项：target tile source url/type
+- 补写未决项：crs/tiling
+- 补写未决项：glyphs
+- 补写未决项：sprites

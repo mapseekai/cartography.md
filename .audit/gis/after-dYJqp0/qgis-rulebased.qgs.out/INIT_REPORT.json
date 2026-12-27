@@ -1,0 +1,265 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "qgis-rulebased.qgs",
+    "sha256": "802146b66a57b76cb989c1bcc9a4ca98c50bc8f665b5cb4f910f34be0103d767",
+    "file": "qgis-rulebased.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "roads",
+        "id": "l1",
+        "type": "vector",
+        "enabled": true,
+        "visible": true
+      },
+      "symbolRefs": [
+        "element-1",
+        "element-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "type": "RuleBased"
+      },
+      "symbolRefs": [
+        "element-1",
+        "element-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "element-1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]",
+      "kind": "symbol-definition",
+      "status": "preserved",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "1",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "element-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[0]",
+      "kind": "rule",
+      "status": "externalized",
+      "reason": "Rule condition, siblings and scales",
+      "metadata": {
+        "filter": "\"highway\" = 'primary'",
+        "symbol": "0",
+        "label": "主干道",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "symbolRefs": [
+        "element-1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "element-1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "reason": "Solid stroke color and width",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": true,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "element-1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/Option[1]",
+      "kind": "override",
+      "status": "externalized",
+      "reason": "Data-defined property",
+      "metadata": {
+        "property": "width",
+        "active": true
+      },
+      "symbolRefs": [
+        "element-1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[1]",
+      "kind": "rule",
+      "status": "externalized",
+      "reason": "Rule condition, siblings and scales",
+      "metadata": {
+        "filter": "\"highway\" = 'residential'",
+        "symbol": "1",
+        "label": "居住区道路",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "symbolRefs": [
+        "element-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]",
+      "kind": "symbol",
+      "status": "preserved",
+      "reason": "Single active visual layer",
+      "metadata": {
+        "type": "line",
+        "name": "1"
+      },
+      "symbolRefs": [
+        "element-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "reason": "Solid stroke color and width",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": true,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "element-2"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:l1",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "主干道",
+      "kind": "field-override",
+      "expression": "\"lanes\" * 0.8",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/Option[1]",
+        "property": "width"
+      },
+      "family": "roads",
+      "symbolRef": "element-1"
+    },
+    {
+      "source": "qgis",
+      "layer": "主干道",
+      "kind": "filter",
+      "expression": "\"highway\" = 'primary'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[0]",
+        "filter": "\"highway\" = 'primary'",
+        "symbol": "0",
+        "label": "主干道",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "family": "roads",
+      "symbolRef": "element-1"
+    },
+    {
+      "source": "qgis",
+      "layer": "居住区道路",
+      "kind": "filter",
+      "expression": "\"highway\" = 'residential'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[1]",
+        "filter": "\"highway\" = 'residential'",
+        "symbol": "1",
+        "label": "居住区道路",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "family": "roads",
+      "symbolRef": "element-2"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 11,
+    "bindings": 3,
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

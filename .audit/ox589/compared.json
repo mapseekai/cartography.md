@@ -1,0 +1,566 @@
+[
+  {
+    "sample": "Fire_Stations.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "c5305c258831fe42148895be8e0b5b91faae79f9184b7e250a9646f9b40e8b0c",
+    "after": "c5305c258831fe42148895be8e0b5b91faae79f9184b7e250a9646f9b40e8b0c"
+  },
+  {
+    "sample": "Fire_Stations.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "0b79d464061468483c8b394437e6ade9bdfe7a378e313c54ef185b3fb72312f9",
+    "after": "0b79d464061468483c8b394437e6ade9bdfe7a378e313c54ef185b3fb72312f9"
+  },
+  {
+    "sample": "Fire_Stations.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "d0d8a344a944ae925485b62286cebf0fc83912dcf6ca440a320b90f9c65afdb6",
+    "after": "d0d8a344a944ae925485b62286cebf0fc83912dcf6ca440a320b90f9c65afdb6"
+  },
+  {
+    "sample": "FlowLines.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "371e28eda8614906a69bf92e1ff54a37a0dcb079f5582958cd39498c63714aa7",
+    "after": "371e28eda8614906a69bf92e1ff54a37a0dcb079f5582958cd39498c63714aa7"
+  },
+  {
+    "sample": "FlowLines.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "e9caf56f49e5f9b66e0e89bd6a0ac09185cfd7d2dd8c1539818224f5e5b84660",
+    "after": "e9caf56f49e5f9b66e0e89bd6a0ac09185cfd7d2dd8c1539818224f5e5b84660"
+  },
+  {
+    "sample": "FlowLines.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "633930cd6d9ba741de9bb5bbf9e229217a3e4db3dbab913be70b867882f73fb4",
+    "after": "633930cd6d9ba741de9bb5bbf9e229217a3e4db3dbab913be70b867882f73fb4"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Lines.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "8ce1fe1c9eab7e560c50fcf1d2e39d8203a19d7336f3358580cb8a6b37cc851c",
+    "after": "8ce1fe1c9eab7e560c50fcf1d2e39d8203a19d7336f3358580cb8a6b37cc851c"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Lines.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "c7ad8d2c7af75f9ee5be2918821f1a34411aed7aed1472ef0d49e244b59f164a",
+    "after": "c7ad8d2c7af75f9ee5be2918821f1a34411aed7aed1472ef0d49e244b59f164a"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Lines.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "92df91bd188be1ad7a53103a8c79f031918d480731da8cd7ec74b89152b31c3e",
+    "after": "92df91bd188be1ad7a53103a8c79f031918d480731da8cd7ec74b89152b31c3e"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Points.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "865785f34bf0d4d8ae1ef89f0edaac19b004a37e98356b28fa20373f4bfe390f",
+    "after": "865785f34bf0d4d8ae1ef89f0edaac19b004a37e98356b28fa20373f4bfe390f"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Points.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "d4f6fc02eb4d5734f9e65862e8cc07351cd4e465cc1c313ebadac5e8962c0dc6",
+    "after": "d4f6fc02eb4d5734f9e65862e8cc07351cd4e465cc1c313ebadac5e8962c0dc6"
+  },
+  {
+    "sample": "Flow_and_Propagation_-_Points.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "60bcac79892263b41c706014ba831b0a183d5dfd26825e55b2bda265ebf446a6",
+    "after": "60bcac79892263b41c706014ba831b0a183d5dfd26825e55b2bda265ebf446a6"
+  },
+  {
+    "sample": "FlowArrows.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "7def3d624e0acbb2b98652f56fd5778e43a2e4df2016aec3d382ce8de83e586c",
+    "after": "7def3d624e0acbb2b98652f56fd5778e43a2e4df2016aec3d382ce8de83e586c"
+  },
+  {
+    "sample": "FlowArrows.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "554a05b34eb547e714f6624a1b3296686c030234bc164152a98621a31a9880ee",
+    "after": "554a05b34eb547e714f6624a1b3296686c030234bc164152a98621a31a9880ee"
+  },
+  {
+    "sample": "FlowArrows.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "151a1c672632d24f6da7bd092e249fd210f04ef35f08057ec9f5c1cec085ad98",
+    "after": "151a1c672632d24f6da7bd092e249fd210f04ef35f08057ec9f5c1cec085ad98"
+  },
+  {
+    "sample": "test_project_values.qgz",
+    "file": "INIT_REPORT.md",
+    "before": "452789e1e01fa1ba4c2505fc80b7841eaa667a4a6f6f66b8a74adc5d562e3e24",
+    "after": "452789e1e01fa1ba4c2505fc80b7841eaa667a4a6f6f66b8a74adc5d562e3e24"
+  },
+  {
+    "sample": "test_project_values.qgz",
+    "file": "INIT_REPORT.json",
+    "before": "51e3a98741448f479bb4821895bfffdd4db70004bc586dd7fb442a55bf727630",
+    "after": "51e3a98741448f479bb4821895bfffdd4db70004bc586dd7fb442a55bf727630"
+  },
+  {
+    "sample": "test_project_values.qgz",
+    "file": "CARTOGRAPHY.md",
+    "before": "4f245641d4749784cc59067c86440948a5ce0078e950857118bc4cdc2aecf007",
+    "after": "4f245641d4749784cc59067c86440948a5ce0078e950857118bc4cdc2aecf007"
+  },
+  {
+    "sample": "test_project_annotation_item.qgz",
+    "file": "INIT_REPORT.md",
+    "before": "a7573725e89bef14f3b7866caff00daa5cdfbb7c96740ea693237d7cbb900cb1",
+    "after": "a7573725e89bef14f3b7866caff00daa5cdfbb7c96740ea693237d7cbb900cb1"
+  },
+  {
+    "sample": "test_project_annotation_item.qgz",
+    "file": "INIT_REPORT.json",
+    "before": "e4ddb023ab03d1f5281277168ddaca96900bea645c1f5e1c29a52572028cb76c",
+    "after": "e4ddb023ab03d1f5281277168ddaca96900bea645c1f5e1c29a52572028cb76c"
+  },
+  {
+    "sample": "test_project_annotation_item.qgz",
+    "file": "CARTOGRAPHY.md",
+    "before": "1045ee9289cc258f1b3e8107029da6f7b4aa0f19351e0b2227fe188c380934b8",
+    "after": "1045ee9289cc258f1b3e8107029da6f7b4aa0f19351e0b2227fe188c380934b8"
+  },
+  {
+    "sample": "selective_masking_fill_symbollayer.qgz",
+    "file": "INIT_REPORT.md",
+    "before": "4666e75db9d02a44acd0207d738af3eaf602d87a0b86cfaf368142fdb9b0dc3f",
+    "after": "4666e75db9d02a44acd0207d738af3eaf602d87a0b86cfaf368142fdb9b0dc3f"
+  },
+  {
+    "sample": "selective_masking_fill_symbollayer.qgz",
+    "file": "INIT_REPORT.json",
+    "before": "32b1823770514e7adabfb6af42e60e02be5de6a014be7b37aed48bf2e2675faa",
+    "after": "32b1823770514e7adabfb6af42e60e02be5de6a014be7b37aed48bf2e2675faa"
+  },
+  {
+    "sample": "selective_masking_fill_symbollayer.qgz",
+    "file": "CARTOGRAPHY.md",
+    "before": "bfbb3b4d86066c6add3308a184f1affb435223ab755b4f1056cd2053114fae3f",
+    "after": "bfbb3b4d86066c6add3308a184f1affb435223ab755b4f1056cd2053114fae3f"
+  },
+  {
+    "sample": "test_project_legend_rule.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "65375689d1b13085e645c9955e2abdd5cab3d288afaa350d6453c061a0d252f2",
+    "after": "65375689d1b13085e645c9955e2abdd5cab3d288afaa350d6453c061a0d252f2"
+  },
+  {
+    "sample": "test_project_legend_rule.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "ca24743a0776a673139ba2c750a9d23e7dd2e0b77cfec3ac5e1e60941481f9b1",
+    "after": "ca24743a0776a673139ba2c750a9d23e7dd2e0b77cfec3ac5e1e60941481f9b1"
+  },
+  {
+    "sample": "test_project_legend_rule.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "f04cbb0cf5568b5247ca419d73c1ab88eee2b44ff9eb7c2ee9f744bf83929156",
+    "after": "f04cbb0cf5568b5247ca419d73c1ab88eee2b44ff9eb7c2ee9f744bf83929156"
+  },
+  {
+    "sample": "test_opacity_project.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "6da59f7aff24637ed2a69805966d45e14eff21761d026feaef6e5261fa481fd8",
+    "after": "6da59f7aff24637ed2a69805966d45e14eff21761d026feaef6e5261fa481fd8"
+  },
+  {
+    "sample": "test_opacity_project.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "0369ea6ab954f962d66e3388996f18f83be9baf98f1e17ffc909af596b962ebd",
+    "after": "0369ea6ab954f962d66e3388996f18f83be9baf98f1e17ffc909af596b962ebd"
+  },
+  {
+    "sample": "test_opacity_project.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "9e68a56d19ed5e5940df8366ff99d96aeeb908ecb7ba652eeda768bafa509e52",
+    "after": "9e68a56d19ed5e5940df8366ff99d96aeeb908ecb7ba652eeda768bafa509e52"
+  },
+  {
+    "sample": "simple_line_dashed.qml",
+    "file": "INIT_REPORT.md",
+    "before": "3ff13e68fdaa1c68ef38fa74b9dfd3e4e70a4efd23741d9f0b0131ba25aca8c8",
+    "after": "3ff13e68fdaa1c68ef38fa74b9dfd3e4e70a4efd23741d9f0b0131ba25aca8c8"
+  },
+  {
+    "sample": "simple_line_dashed.qml",
+    "file": "INIT_REPORT.json",
+    "before": "a5079a2c34178576c248eca4ff71939358804f8b01352f8c10a509c19ab4732b",
+    "after": "a5079a2c34178576c248eca4ff71939358804f8b01352f8c10a509c19ab4732b"
+  },
+  {
+    "sample": "simple_line_dashed.qml",
+    "file": "CARTOGRAPHY.md",
+    "before": "ea1dd82488be999c27e82a2b3eec7ef115675cd20872750262f754afca25e725",
+    "after": "ea1dd82488be999c27e82a2b3eec7ef115675cd20872750262f754afca25e725"
+  },
+  {
+    "sample": "categorized.qml",
+    "file": "INIT_REPORT.md",
+    "before": "550210bc610b2a74cccd6274d1064744e8bab3bfbcc9465956de1e83cff2f553",
+    "after": "550210bc610b2a74cccd6274d1064744e8bab3bfbcc9465956de1e83cff2f553"
+  },
+  {
+    "sample": "categorized.qml",
+    "file": "INIT_REPORT.json",
+    "before": "f9c72cb4865456eac00817358d4cf9a9468f303d2cba42361518659c7d91b468",
+    "after": "f9c72cb4865456eac00817358d4cf9a9468f303d2cba42361518659c7d91b468"
+  },
+  {
+    "sample": "categorized.qml",
+    "file": "CARTOGRAPHY.md",
+    "before": "059b1b72e060ac36977562aedb8e29bcc0635b06654790c5d471585a9aea8d63",
+    "after": "059b1b72e060ac36977562aedb8e29bcc0635b06654790c5d471585a9aea8d63"
+  },
+  {
+    "sample": "template.stylx",
+    "file": "INIT_REPORT.md",
+    "before": "852fb3711d04ccfb4ecef1babf4009bc438aa16d7f06c10e992a7ebca1820409",
+    "after": "852fb3711d04ccfb4ecef1babf4009bc438aa16d7f06c10e992a7ebca1820409"
+  },
+  {
+    "sample": "template.stylx",
+    "file": "INIT_REPORT.json",
+    "before": "ed341a32fbe60ac8f42ac225184c4cc9ea039299ef6184a0eab247fcf0b55705",
+    "after": "ed341a32fbe60ac8f42ac225184c4cc9ea039299ef6184a0eab247fcf0b55705"
+  },
+  {
+    "sample": "template.stylx",
+    "file": "CARTOGRAPHY.md",
+    "before": "fee2e72080bbe7be9d7f1d182d14e2f006fe524bb8e3b6764baf413ca2e31f03",
+    "after": "fee2e72080bbe7be9d7f1d182d14e2f006fe524bb8e3b6764baf413ca2e31f03"
+  },
+  {
+    "sample": "arcgis-min.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "05c30e909c9acf1389d39408a788f58737612122d0c37e74a528b3f3f1c1fead",
+    "after": "05c30e909c9acf1389d39408a788f58737612122d0c37e74a528b3f3f1c1fead"
+  },
+  {
+    "sample": "arcgis-min.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "f0665ee2f0ca43fb6685688bc3e23b819a837682ee0bbb67e53ac911133ad3a9",
+    "after": "f0665ee2f0ca43fb6685688bc3e23b819a837682ee0bbb67e53ac911133ad3a9"
+  },
+  {
+    "sample": "arcgis-min.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "5d0558ba674120c1edca1b5ac78e04ad602f03e1b8b2379bb9a1428b8a6ee099",
+    "after": "5d0558ba674120c1edca1b5ac78e04ad602f03e1b8b2379bb9a1428b8a6ee099"
+  },
+  {
+    "sample": "qgis-min.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "f951263c95375998756ec7ae603ab8a76bc3f4a36b98e0972f0e61944ccd17f1",
+    "after": "f951263c95375998756ec7ae603ab8a76bc3f4a36b98e0972f0e61944ccd17f1"
+  },
+  {
+    "sample": "qgis-min.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "83ef15ed0870bb9c150fc4a0fe4337b35941f9d6bd6877799d0ccb5a2805c485",
+    "after": "83ef15ed0870bb9c150fc4a0fe4337b35941f9d6bd6877799d0ccb5a2805c485"
+  },
+  {
+    "sample": "qgis-min.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "31f667dd2266960acfd2c8a081ac304bd07d6f9601a973bcb1db82000eb56071",
+    "after": "31f667dd2266960acfd2c8a081ac304bd07d6f9601a973bcb1db82000eb56071"
+  },
+  {
+    "sample": "qgis-rulebased.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "d8fd44f7f0901d1a42276d17df8d6e03c5d6691df68d37239c07df8079167bfd",
+    "after": "d8fd44f7f0901d1a42276d17df8d6e03c5d6691df68d37239c07df8079167bfd"
+  },
+  {
+    "sample": "qgis-rulebased.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "92efbe084878b92d1fcfa134067b3136bc46e19fe38c8cfca5dcfe259273511b",
+    "after": "92efbe084878b92d1fcfa134067b3136bc46e19fe38c8cfca5dcfe259273511b"
+  },
+  {
+    "sample": "qgis-rulebased.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "8dae87bdcc86df85492b46829eb11be68c44d6fd0e3dc54862b42c115efdc8c5",
+    "after": "8dae87bdcc86df85492b46829eb11be68c44d6fd0e3dc54862b42c115efdc8c5"
+  },
+  {
+    "sample": "breaks.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "c8ca9b92f80ecac62996a04fbedf9731cd9252def58dbd0feabe6ef2c40e0446",
+    "after": "c8ca9b92f80ecac62996a04fbedf9731cd9252def58dbd0feabe6ef2c40e0446"
+  },
+  {
+    "sample": "breaks.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "3b84dda34cbc99463631ae10c582b0bc5ea0f0306eb429c9527c8a9da937bf73",
+    "after": "3b84dda34cbc99463631ae10c582b0bc5ea0f0306eb429c9527c8a9da937bf73"
+  },
+  {
+    "sample": "breaks.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "6ad82cdf6efbf1c96c81ba79404741b75f46985fce76cf5dd994740e344bc5cd",
+    "after": "6ad82cdf6efbf1c96c81ba79404741b75f46985fce76cf5dd994740e344bc5cd"
+  },
+  {
+    "sample": "classBreaks.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "a924d855a665bcf8c2cb903eb93bc1660866fb77e0b8403c5c3a824b15acc1cc",
+    "after": "a924d855a665bcf8c2cb903eb93bc1660866fb77e0b8403c5c3a824b15acc1cc"
+  },
+  {
+    "sample": "classBreaks.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "d6eebf53fc4e206ad9cbd208717188a46a37845bad2f8ae58ebef041ce9e66d8",
+    "after": "d6eebf53fc4e206ad9cbd208717188a46a37845bad2f8ae58ebef041ce9e66d8"
+  },
+  {
+    "sample": "classBreaks.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "6ad82cdf6efbf1c96c81ba79404741b75f46985fce76cf5dd994740e344bc5cd",
+    "after": "6ad82cdf6efbf1c96c81ba79404741b75f46985fce76cf5dd994740e344bc5cd"
+  },
+  {
+    "sample": "stack.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "d7db27dc9b8b70bd42bb6fcfcc539acb4cee996b2b85319fd401a8cd77620ffc",
+    "after": "d7db27dc9b8b70bd42bb6fcfcc539acb4cee996b2b85319fd401a8cd77620ffc"
+  },
+  {
+    "sample": "stack.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "e6d15379abd4947dc1c255e38c7a0a62f42569eb659cd77b45ada3249138474c",
+    "after": "e6d15379abd4947dc1c255e38c7a0a62f42569eb659cd77b45ada3249138474c"
+  },
+  {
+    "sample": "stack.lyrx",
+    "file": "CARTOGRAPHY.md",
+    "before": "f28d914c2535b4b3e034e2b5c09542bb6a087d782c2c18547b5cd50c2e3ede63",
+    "after": "f28d914c2535b4b3e034e2b5c09542bb6a087d782c2c18547b5cd50c2e3ede63"
+  },
+  {
+    "sample": "heat.lyrx",
+    "file": "INIT_REPORT.md",
+    "before": "ac4e03b45a1282cbb9e352b8bd08956049abd57bc2454287cf91e650de3af144",
+    "after": "ac4e03b45a1282cbb9e352b8bd08956049abd57bc2454287cf91e650de3af144"
+  },
+  {
+    "sample": "heat.lyrx",
+    "file": "INIT_REPORT.json",
+    "before": "9b2c9a26958f03d584a56ea783f28df77b19d701ba3e49a4886dcb384e15d6b4",
+    "after": "9b2c9a26958f03d584a56ea783f28df77b19d701ba3e49a4886dcb384e15d6b4"
+  },
+  {
+    "sample": "true.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "ca8b58e184740a00b86310dc1f178b01cf38a1ffcf5394cadc0f3bed9803d199",
+    "after": "ca8b58e184740a00b86310dc1f178b01cf38a1ffcf5394cadc0f3bed9803d199"
+  },
+  {
+    "sample": "true.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "b0592b763ccbc1851a4b4945d6556c71751230342576c632485b6d62f940f3f1",
+    "after": "b0592b763ccbc1851a4b4945d6556c71751230342576c632485b6d62f940f3f1"
+  },
+  {
+    "sample": "true.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "8dae87bdcc86df85492b46829eb11be68c44d6fd0e3dc54862b42c115efdc8c5",
+    "after": "8dae87bdcc86df85492b46829eb11be68c44d6fd0e3dc54862b42c115efdc8c5"
+  },
+  {
+    "sample": "rule-control.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "44149a12d58da84f4d0804c25a91adb227587fad05243aae775b5995f4391bd5",
+    "after": "44149a12d58da84f4d0804c25a91adb227587fad05243aae775b5995f4391bd5"
+  },
+  {
+    "sample": "rule-control.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "5b88190212d66956c57db6271c128c8d0d519d0f5a88501e26cc2c2baead57c8",
+    "after": "5b88190212d66956c57db6271c128c8d0d519d0f5a88501e26cc2c2baead57c8"
+  },
+  {
+    "sample": "rule-control.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "f04cbb0cf5568b5247ca419d73c1ab88eee2b44ff9eb7c2ee9f744bf83929156",
+    "after": "f04cbb0cf5568b5247ca419d73c1ab88eee2b44ff9eb7c2ee9f744bf83929156"
+  },
+  {
+    "sample": "option.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "0fa49dbf8a800321a7b9759aaa377a8256a4c570ee6fefd6719314b5f908c90f",
+    "after": "0fa49dbf8a800321a7b9759aaa377a8256a4c570ee6fefd6719314b5f908c90f"
+  },
+  {
+    "sample": "option.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "9cc41ae97ee18ac6021c15e7e2ad283ac736923d3efb7d9804981ac26f3cc387",
+    "after": "9cc41ae97ee18ac6021c15e7e2ad283ac736923d3efb7d9804981ac26f3cc387"
+  },
+  {
+    "sample": "option.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "31f667dd2266960acfd2c8a081ac304bd07d6f9601a973bcb1db82000eb56071",
+    "after": "31f667dd2266960acfd2c8a081ac304bd07d6f9601a973bcb1db82000eb56071"
+  },
+  {
+    "sample": "graduated.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "58561f0ba6b609d1bbc158d2d7210c11abbc256756e90b6b7ecf421dd202cf5f",
+    "after": "58561f0ba6b609d1bbc158d2d7210c11abbc256756e90b6b7ecf421dd202cf5f"
+  },
+  {
+    "sample": "graduated.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "aff0f3d3e0f640373e93d4b70238f316e7117b86cfff5f83e392201b61dd9c89",
+    "after": "aff0f3d3e0f640373e93d4b70238f316e7117b86cfff5f83e392201b61dd9c89"
+  },
+  {
+    "sample": "graduated.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "205ffd369784a9b3b99a4e2804a5c919a45cf4a1943b43ff86c2588a33b81eae",
+    "after": "205ffd369784a9b3b99a4e2804a5c919a45cf4a1943b43ff86c2588a33b81eae"
+  },
+  {
+    "sample": "category.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "e66fd1135b2aca45e3b775de48cf0809a5df111d4c18006bd459b59c9c52848a",
+    "after": "e66fd1135b2aca45e3b775de48cf0809a5df111d4c18006bd459b59c9c52848a"
+  },
+  {
+    "sample": "category.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "0719366f5559b9858b1b310ccd81a0e547492299ce0151b8ef89d5dfc2d57b3b",
+    "after": "0719366f5559b9858b1b310ccd81a0e547492299ce0151b8ef89d5dfc2d57b3b"
+  },
+  {
+    "sample": "marker.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "c7ed69b1575158d554fd09d460c55fdc946f86fc9870fd75e98eeb63a3012974",
+    "after": "c7ed69b1575158d554fd09d460c55fdc946f86fc9870fd75e98eeb63a3012974"
+  },
+  {
+    "sample": "marker.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "6534e87ee63371caa48164976e0a8dfbfb430dc31056db0ea8f4ad2e98d71f07",
+    "after": "6534e87ee63371caa48164976e0a8dfbfb430dc31056db0ea8f4ad2e98d71f07"
+  },
+  {
+    "sample": "marker.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "ed5858428ea2d0147c3d58cd4ac69e8c5f568c8b712684228b7569b9a737dcfe",
+    "after": "ed5858428ea2d0147c3d58cd4ac69e8c5f568c8b712684228b7569b9a737dcfe"
+  },
+  {
+    "sample": "dash.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "defed67e82e93a290dc8fd8eac4fddc4d10aa649c70f371cd41506ed11192d85",
+    "after": "defed67e82e93a290dc8fd8eac4fddc4d10aa649c70f371cd41506ed11192d85"
+  },
+  {
+    "sample": "dash.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "c360841db338fdd36c39f36c878a5aabe7d65abb169728545b8ceb4284f4262e",
+    "after": "c360841db338fdd36c39f36c878a5aabe7d65abb169728545b8ceb4284f4262e"
+  },
+  {
+    "sample": "dash.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "fe829d9519f578d75aa22ffa5a9ba854d321bedc6e4197a792d66234c75dbbb5",
+    "after": "fe829d9519f578d75aa22ffa5a9ba854d321bedc6e4197a792d66234c75dbbb5"
+  },
+  {
+    "sample": "label.qgs",
+    "file": "INIT_REPORT.md",
+    "before": "16df8f9509cb35f9367a179dd70511097f41449d2ddd3ea3ec38990c86010ba6",
+    "after": "16df8f9509cb35f9367a179dd70511097f41449d2ddd3ea3ec38990c86010ba6"
+  },
+  {
+    "sample": "label.qgs",
+    "file": "INIT_REPORT.json",
+    "before": "b5e49fa502fc853e49c6816d842eb055ff3d08aad22a2f24800ac28a2b54ef54",
+    "after": "b5e49fa502fc853e49c6816d842eb055ff3d08aad22a2f24800ac28a2b54ef54"
+  },
+  {
+    "sample": "label.qgs",
+    "file": "CARTOGRAPHY.md",
+    "before": "2567505eb3ae3926c56901aa3e9dd8f3724739bed9725d0594fd0f60c41637ec",
+    "after": "2567505eb3ae3926c56901aa3e9dd8f3724739bed9725d0594fd0f60c41637ec"
+  },
+  {
+    "sample": "2x_template_label.qpt",
+    "file": "INIT_REPORT.md",
+    "before": "f3f9ec8ff60f1e17ef2532163d756788d330ecc03d65aa51ab451eb48eba7a77",
+    "after": "f3f9ec8ff60f1e17ef2532163d756788d330ecc03d65aa51ab451eb48eba7a77"
+  },
+  {
+    "sample": "2x_template_label.qpt",
+    "file": "INIT_REPORT.json",
+    "before": "ab87a13bc47eb5e3b1b80d94adb9d49b926e49d7e7a2642f96b5920f0ea441dd",
+    "after": "ab87a13bc47eb5e3b1b80d94adb9d49b926e49d7e7a2642f96b5920f0ea441dd"
+  },
+  {
+    "sample": "2x_template_label.qpt",
+    "file": "CARTOGRAPHY.md",
+    "before": "7cf67ff8fd45cd6323e939278a55dc08d9c7cc0750002ef8c7a2a399a317daf2",
+    "after": "7cf67ff8fd45cd6323e939278a55dc08d9c7cc0750002ef8c7a2a399a317daf2"
+  },
+  {
+    "sample": "2x_template_map.qpt",
+    "file": "INIT_REPORT.md",
+    "before": "d27838fbb371b73df095f4d2a8da5d80ab823d82322864e6d3eb56d12ae31b1f",
+    "after": "d27838fbb371b73df095f4d2a8da5d80ab823d82322864e6d3eb56d12ae31b1f"
+  },
+  {
+    "sample": "2x_template_map.qpt",
+    "file": "INIT_REPORT.json",
+    "before": "f112bd32329743ee7b4f59a5933c2a3fc14538d03ebd5f09b0af1b6f5bb3f3c6",
+    "after": "f112bd32329743ee7b4f59a5933c2a3fc14538d03ebd5f09b0af1b6f5bb3f3c6"
+  },
+  {
+    "sample": "2x_template_map.qpt",
+    "file": "CARTOGRAPHY.md",
+    "before": "a68346c545e0f3b109a6c678537f9ab42b3b9fc72db8bf4ead5fd7da41ecb167",
+    "after": "a68346c545e0f3b109a6c678537f9ab42b3b9fc72db8bf4ead5fd7da41ecb167"
+  },
+  {
+    "sample": "invalid_source.qlr",
+    "file": "INIT_REPORT.md",
+    "before": "1fde76a71ad63357346187c629b078e217b448bd55c875afb0ca4425196cdbcd",
+    "after": "1fde76a71ad63357346187c629b078e217b448bd55c875afb0ca4425196cdbcd"
+  },
+  {
+    "sample": "invalid_source.qlr",
+    "file": "INIT_REPORT.json",
+    "before": "3a3d9b4c889b077311ea804e39b321eb4efdbd885c12787f70c59b3cd7aef288",
+    "after": "3a3d9b4c889b077311ea804e39b321eb4efdbd885c12787f70c59b3cd7aef288"
+  },
+  {
+    "sample": "invalid_source.qlr",
+    "file": "CARTOGRAPHY.md",
+    "before": "b941f31d01315cec5d07553157346e2dc927a01b448366d252aea2824133e2e9",
+    "after": "b941f31d01315cec5d07553157346e2dc927a01b448366d252aea2824133e2e9"
+  },
+  {
+    "sample": "test-project-print_layout_with_group-qgis_330.qgz",
+    "file": "INIT_REPORT.md",
+    "before": "1da7260ac0d2ee9acf405e0ea12adff2cf64fb13954bfa267fbfdf714e49bb1a",
+    "after": "1da7260ac0d2ee9acf405e0ea12adff2cf64fb13954bfa267fbfdf714e49bb1a"
+  },
+  {
+    "sample": "test-project-print_layout_with_group-qgis_330.qgz",
+    "file": "INIT_REPORT.json",
+    "before": "d1daecdbb2060ca72bd4adf14495ec8c319da35a1832a9fd50b8d764ca27870a",
+    "after": "d1daecdbb2060ca72bd4adf14495ec8c319da35a1832a9fd50b8d764ca27870a"
+  },
+  {
+    "sample": "test-project-print_layout_with_group-qgis_330.qgz",
+    "file": "CARTOGRAPHY.md",
+    "before": "46f291d5744f7d53e4a57198896499494290851a93c2571dc31c6b21f6dcfca8",
+    "after": "46f291d5744f7d53e4a57198896499494290851a93c2571dc31c6b21f6dcfca8"
+  }
+]

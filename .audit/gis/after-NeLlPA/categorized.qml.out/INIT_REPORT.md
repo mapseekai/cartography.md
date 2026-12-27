@@ -1,0 +1,274 @@
+# 初始化报告
+
+- 来源：qgis / categorized.qml
+- 文件：categorized.qml
+
+## validation
+passed
+
+## inventory
+原生内容请按路径在原文件中核对。近似、外部保留及未支持项均不代表视觉等价。
+- qgis · maplayer · preserved · antarctica, australia-and-new-zealand, caribbean, central-america, central-asia, eastern-africa, eastern-asia, eastern-europe, melanesia, micronesia, middle-africa, northern-africa, northern-america, northern-europe, polynesia, seven-seas-open-ocean, south-america, south-eastern-asia, southern-africa, southern-asia, southern-europe, western-africa, western-asia, western-europe, standalone-style · Current map layer style
+- qgis/renderer-v2[0] · renderer · approximated · antarctica, australia-and-new-zealand, caribbean, central-america, central-asia, eastern-africa, eastern-asia, eastern-europe, melanesia, micronesia, middle-africa, northern-africa, northern-america, northern-europe, polynesia, seven-seas-open-ocean, south-america, south-eastern-asia, southern-africa, southern-asia, southern-europe, western-africa, western-asia, western-europe, standalone-style · Renderer dispatch and native settings retained outside design
+- qgis/renderer-v2[0]/symbols/symbol[0] · symbol-definition · approximated · antarctica · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[1] · symbol-definition · approximated · australia-and-new-zealand · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[2] · symbol-definition · approximated · middle-africa · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[3] · symbol-definition · approximated · northern-africa · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[4] · symbol-definition · approximated · northern-america · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[5] · symbol-definition · approximated · northern-europe · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[6] · symbol-definition · approximated · polynesia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[7] · symbol-definition · approximated · seven-seas-open-ocean · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[8] · symbol-definition · approximated · south-america · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[9] · symbol-definition · approximated · south-eastern-asia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[10] · symbol-definition · approximated · southern-africa · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[11] · symbol-definition · approximated · southern-asia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[12] · symbol-definition · approximated · caribbean · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[13] · symbol-definition · approximated · southern-europe · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[14] · symbol-definition · approximated · western-africa · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[15] · symbol-definition · approximated · western-asia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[16] · symbol-definition · approximated · western-europe · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[17] · symbol-definition · approximated · standalone-style · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[18] · symbol-definition · approximated · central-america · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[19] · symbol-definition · approximated · central-asia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[20] · symbol-definition · approximated · eastern-africa · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[21] · symbol-definition · approximated · eastern-asia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[22] · symbol-definition · approximated · eastern-europe · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[23] · symbol-definition · approximated · melanesia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/symbols/symbol[24] · symbol-definition · approximated · micronesia · Reference mapped to ordered symbol layers
+- qgis/renderer-v2[0]/categories/category[0] · category · externalized · antarctica · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[0]/use[0] · symbol · approximated · antarctica · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0] · symbol-layer · approximated · antarctica · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[1] · category · externalized · australia-and-new-zealand · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[1]/use[0] · symbol · approximated · australia-and-new-zealand · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[1]/use[0]/layer[0] · symbol-layer · approximated · australia-and-new-zealand · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[2] · category · externalized · caribbean · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[12]/use[0] · symbol · approximated · caribbean · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[12]/use[0]/layer[0] · symbol-layer · approximated · caribbean · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[3] · category · externalized · central-america · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[18]/use[0] · symbol · approximated · central-america · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[18]/use[0]/layer[0] · symbol-layer · approximated · central-america · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[4] · category · externalized · central-asia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[19]/use[0] · symbol · approximated · central-asia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[19]/use[0]/layer[0] · symbol-layer · approximated · central-asia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[5] · category · externalized · eastern-africa · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[20]/use[0] · symbol · approximated · eastern-africa · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[20]/use[0]/layer[0] · symbol-layer · approximated · eastern-africa · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[6] · category · externalized · eastern-asia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[21]/use[0] · symbol · approximated · eastern-asia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[21]/use[0]/layer[0] · symbol-layer · approximated · eastern-asia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[7] · category · externalized · eastern-europe · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[22]/use[0] · symbol · approximated · eastern-europe · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[22]/use[0]/layer[0] · symbol-layer · approximated · eastern-europe · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[8] · category · externalized · melanesia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[23]/use[0] · symbol · approximated · melanesia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[23]/use[0]/layer[0] · symbol-layer · approximated · melanesia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[9] · category · externalized · micronesia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[24]/use[0] · symbol · approximated · micronesia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[24]/use[0]/layer[0] · symbol-layer · approximated · micronesia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[10] · category · externalized · middle-africa · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[2]/use[0] · symbol · approximated · middle-africa · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[2]/use[0]/layer[0] · symbol-layer · approximated · middle-africa · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[11] · category · externalized · northern-africa · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[3]/use[0] · symbol · approximated · northern-africa · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[3]/use[0]/layer[0] · symbol-layer · approximated · northern-africa · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[12] · category · externalized · northern-america · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[4]/use[0] · symbol · approximated · northern-america · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[4]/use[0]/layer[0] · symbol-layer · approximated · northern-america · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[13] · category · externalized · northern-europe · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[5]/use[0] · symbol · approximated · northern-europe · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[5]/use[0]/layer[0] · symbol-layer · approximated · northern-europe · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[14] · category · externalized · polynesia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[6]/use[0] · symbol · approximated · polynesia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[6]/use[0]/layer[0] · symbol-layer · approximated · polynesia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[15] · category · externalized · seven-seas-open-ocean · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[7]/use[0] · symbol · approximated · seven-seas-open-ocean · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[7]/use[0]/layer[0] · symbol-layer · approximated · seven-seas-open-ocean · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[16] · category · externalized · south-america · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[8]/use[0] · symbol · approximated · south-america · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[8]/use[0]/layer[0] · symbol-layer · approximated · south-america · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[17] · category · externalized · south-eastern-asia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[9]/use[0] · symbol · approximated · south-eastern-asia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[9]/use[0]/layer[0] · symbol-layer · approximated · south-eastern-asia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[18] · category · externalized · southern-africa · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[10]/use[0] · symbol · approximated · southern-africa · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[10]/use[0]/layer[0] · symbol-layer · approximated · southern-africa · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[19] · category · externalized · southern-asia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[11]/use[0] · symbol · approximated · southern-asia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[11]/use[0]/layer[0] · symbol-layer · approximated · southern-asia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[20] · category · externalized · southern-europe · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[13]/use[0] · symbol · approximated · southern-europe · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[13]/use[0]/layer[0] · symbol-layer · approximated · southern-europe · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[21] · category · externalized · western-africa · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[14]/use[0] · symbol · approximated · western-africa · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[14]/use[0]/layer[0] · symbol-layer · approximated · western-africa · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[22] · category · externalized · western-asia · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[15]/use[0] · symbol · approximated · western-asia · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[15]/use[0]/layer[0] · symbol-layer · approximated · western-asia · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[23] · category · externalized · western-europe · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[16]/use[0] · symbol · approximated · western-europe · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[16]/use[0]/layer[0] · symbol-layer · approximated · western-europe · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/categories/category[24] · category · externalized · standalone-style · Classification retained with source renderer
+- qgis/renderer-v2[0]/symbols/symbol[17]/use[0] · symbol · approximated · standalone-style · Ordered QGIS symbol layers reduced to visual properties
+- qgis/renderer-v2[0]/symbols/symbol[17]/use[0]/layer[0] · symbol-layer · approximated · standalone-style · QGIS SimpleFill — native placement, joins, effects and drawing order require source review
+- qgis/renderer-v2[0]/source-symbol/symbol[0] · symbol · externalized · Inactive or unreferenced symbol
+- qgis/renderer-v2[0]/source-symbol/symbol[0]/layer[0] · symbol-layer · externalized · Disabled symbol layer
+- qgis/renderer-v2[0]/sizescale[0] · sizescale · externalized · Native renderer options and source templates
+- qgis/renderer-v2[0]/colorramp[0] · colorramp · externalized · Native renderer options and source templates
+- qgis/labeling[0] · labeling · unresolved · Labeling without convertible text settings
+- qgis/blendMode[0] · blendMode · externalized · Native layer settings, drawing options or alternate styles
+- qgis/featureBlendMode[0] · featureBlendMode · externalized · Native layer settings, drawing options or alternate styles
+- qgis/layerGeometryType[0] · layerGeometryType · externalized · Native layer settings, drawing options or alternate styles
+- qgis/customproperties[0] · customproperties · externalized · Native layer settings, drawing options or alternate styles
+- qgis/SingleCategoryDiagramRenderer[0] · SingleCategoryDiagramRenderer · externalized · Native layer settings, drawing options or alternate styles
+- qgis/DiagramLayerSettings[0] · DiagramLayerSettings · externalized · Native layer settings, drawing options or alternate styles
+
+## skipped
+- 无
+
+## statistics
+- Elements: 25; colors: 50; skipped: 0
+
+## scaleHints
+- QGIS minScale=?, maxScale=?
+
+## notes
+- Shared-value candidate: colors.antarctica-strokecolor and colors.australia-and-new-zealand-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.australia-and-new-zealand-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.australia-and-new-zealand-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.caribbean-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.caribbean-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.caribbean-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.central-america-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.central-america-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.central-america-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.central-asia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.central-asia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.central-asia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-africa-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-africa-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-africa-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-asia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-asia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-asia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-europe-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-europe-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-europe-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.melanesia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.melanesia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.melanesia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.micronesia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.micronesia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.micronesia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.middle-africa-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.middle-africa-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.middle-africa-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.northern-africa-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-africa-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.northern-africa-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.northern-america-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-america-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.northern-america-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.northern-europe-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-europe-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.northern-europe-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.polynesia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.polynesia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.polynesia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.seven-seas-open-ocean-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.seven-seas-open-ocean-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.seven-seas-open-ocean-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.south-america-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.south-america-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.south-america-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.south-eastern-asia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.south-eastern-asia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.south-eastern-asia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.southern-africa-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-africa-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.southern-africa-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.southern-asia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-asia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.southern-asia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.southern-europe-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-europe-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.southern-europe-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.western-africa-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.western-africa-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.western-africa-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.western-asia-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.western-asia-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.western-asia-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.western-europe-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.western-europe-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.western-europe-opacity; confirm design semantics before merging.
+- Shared-value candidate: colors.antarctica-strokecolor and colors.standalone-style-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.antarctica-outlinewidth and widths.standalone-style-outlinewidth; confirm design semantics before merging.
+- Shared-value candidate: opacities.antarctica-opacity and opacities.standalone-style-opacity; confirm design semantics before merging.
+- Extracted 25 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics.
+
+## datasources
+- 无
+
+## bindings
+- qgis/Antarctica [field-ref]: subregion IN ["Antarctica"] → antarctica
+- qgis/Australia and New Zealand [field-ref]: subregion IN ["Australia and New Zealand"] → australia-and-new-zealand
+- qgis/Caribbean [field-ref]: subregion IN ["Caribbean"] → caribbean
+- qgis/Central America [field-ref]: subregion IN ["Central America"] → central-america
+- qgis/Central Asia [field-ref]: subregion IN ["Central Asia"] → central-asia
+- qgis/Eastern Africa [field-ref]: subregion IN ["Eastern Africa"] → eastern-africa
+- qgis/Eastern Asia [field-ref]: subregion IN ["Eastern Asia"] → eastern-asia
+- qgis/Eastern Europe [field-ref]: subregion IN ["Eastern Europe"] → eastern-europe
+- qgis/Melanesia [field-ref]: subregion IN ["Melanesia"] → melanesia
+- qgis/Micronesia [field-ref]: subregion IN ["Micronesia"] → micronesia
+- qgis/Middle Africa [field-ref]: subregion IN ["Middle Africa"] → middle-africa
+- qgis/Northern Africa [field-ref]: subregion IN ["Northern Africa"] → northern-africa
+- qgis/Northern America [field-ref]: subregion IN ["Northern America"] → northern-america
+- qgis/Northern Europe [field-ref]: subregion IN ["Northern Europe"] → northern-europe
+- qgis/Polynesia [field-ref]: subregion IN ["Polynesia"] → polynesia
+- qgis/Seven seas (open ocean) [field-ref]: subregion IN ["Seven seas (open ocean)"] → seven-seas-open-ocean
+- qgis/South America [field-ref]: subregion IN ["South America"] → south-america
+- qgis/South-Eastern Asia [field-ref]: subregion IN ["South-Eastern Asia"] → south-eastern-asia
+- qgis/Southern Africa [field-ref]: subregion IN ["Southern Africa"] → southern-africa
+- qgis/Southern Asia [field-ref]: subregion IN ["Southern Asia"] → southern-asia
+- qgis/Southern Europe [field-ref]: subregion IN ["Southern Europe"] → southern-europe
+- qgis/Western Africa [field-ref]: subregion IN ["Western Africa"] → western-africa
+- qgis/Western Asia [field-ref]: subregion IN ["Western Asia"] → western-asia
+- qgis/Western Europe [field-ref]: subregion IN ["Western Europe"] → western-europe
+- qgis/Standalone style [field-ref]: subregion IN [""] → standalone-style
+
+## unresolved
+- target tile source url/type: 桌面样式不含瓦片源定义,转换需另行供给
+- crs/tiling: 坐标参考与切片方案未定
+- glyphs: 字体供给未定
+- sprites: 符号精灵图供给未定
+
+## 下一步：Agent 补写清单
+- 补写 binding 分诊：Antarctica+subregion IN ["Antarctica"]
+- 补写 binding 分诊：Australia and New Zealand+subregion IN ["Australia and New Zealand"]
+- 补写 binding 分诊：Caribbean+subregion IN ["Caribbean"]
+- 补写 binding 分诊：Central America+subregion IN ["Central America"]
+- 补写 binding 分诊：Central Asia+subregion IN ["Central Asia"]
+- 补写 binding 分诊：Eastern Africa+subregion IN ["Eastern Africa"]
+- 补写 binding 分诊：Eastern Asia+subregion IN ["Eastern Asia"]
+- 补写 binding 分诊：Eastern Europe+subregion IN ["Eastern Europe"]
+- 补写 binding 分诊：Melanesia+subregion IN ["Melanesia"]
+- 补写 binding 分诊：Micronesia+subregion IN ["Micronesia"]
+- 补写 binding 分诊：Middle Africa+subregion IN ["Middle Africa"]
+- 补写 binding 分诊：Northern Africa+subregion IN ["Northern Africa"]
+- 补写 binding 分诊：Northern America+subregion IN ["Northern America"]
+- 补写 binding 分诊：Northern Europe+subregion IN ["Northern Europe"]
+- 补写 binding 分诊：Polynesia+subregion IN ["Polynesia"]
+- 补写 binding 分诊：Seven seas (open ocean)+subregion IN ["Seven seas (open ocean)"]
+- 补写 binding 分诊：South America+subregion IN ["South America"]
+- 补写 binding 分诊：South-Eastern Asia+subregion IN ["South-Eastern Asia"]
+- 补写 binding 分诊：Southern Africa+subregion IN ["Southern Africa"]
+- 补写 binding 分诊：Southern Asia+subregion IN ["Southern Asia"]
+- 补写 binding 分诊：Southern Europe+subregion IN ["Southern Europe"]
+- 补写 binding 分诊：Western Africa+subregion IN ["Western Africa"]
+- 补写 binding 分诊：Western Asia+subregion IN ["Western Asia"]
+- 补写 binding 分诊：Western Europe+subregion IN ["Western Europe"]
+- 补写 binding 分诊：Standalone style+subregion IN [""]
+- 补写未决项：target tile source url/type
+- 补写未决项：crs/tiling
+- 补写未决项：glyphs
+- 补写未决项：sprites

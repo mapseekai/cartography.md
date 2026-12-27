@@ -1,0 +1,28 @@
+{
+  "code": 1,
+  "dup": 0,
+  "status": {
+    "preserved": 1,
+    "externalized": 5
+  },
+  "check": 1,
+  "valid": null,
+  "files": [
+    false,
+    true,
+    true
+  ],
+  "records": 6,
+  "bindings": [
+    "kind IN [\"park\"]"
+  ],
+  "elements": 0,
+  "colors": 0,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": [
+    "无法生成 CARTOGRAPHY.md:\n没有可转换的样式，请查看来源清单。",
+    "报告有 3 个待核对项，列出前 20 项\nPark+kind IN [\"park\"]\nvalidation failed\n未生成可用样式"
+  ]
+}

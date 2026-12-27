@@ -1,0 +1,12 @@
+{
+  "type": "CIMLayerDocument",
+  "layerDefinitions": [
+    {
+      "type": "CIMFeatureLayer",
+      "name": "roads",
+      "renderer": {
+        "type": "CIMHeatMapRenderer"
+      }
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+import {
+  localArtwork,
+  markerFrame,
+  visualEffect,
+  visualLayer,
+  visualPlacement,
+  visualProperties,
+} from './cim-composition.js';
+import type { CoreStyleProps, Dimension, Geometry, ExtractedType, SourceRecord, VisualPart } from '#src/ir';
+
+type CimNode = Record<string, unknown>;
+
+export interface CimSymbolStyle {
+  style: CoreStyleProps;
+  geometry: Geometry;
+  skippedReasons: string[];
+  records: SourceRecord[];
+  rawTypography?: ExtractedType;
+}
+
+export function isNode(value: unknown): value is CimNode {
+  return typeof value === 'object' && value !== null && !Array.isArray(value);
+}
+
+export function numberOf(value: unknown): number | undefined {
+  if (typeof value === 'number' && Number.isFinite(value)) return value;
+}
+
+export function stringOf(value: unknown): string | undefined {
+  if (typeof value === 'string' && value.trim()) return value;
+}
+
+export function nodes(value: unknown): CimNode[] {
+  return (Array.isArray(value) ? value : [value]).filter(isNode);
+}
+
+function numbers(value: unknown): number[] {
+  return (Array.isArray(value) ? value : [])
+    .map(numberOf)
+    .filter((item): item is number => typeof item !== 'undefined');
+}
+
+export function node(value: unknown): CimNode | undefined {
+  if (isNode(value)) return value;
+}
+
+export function select(source: CimNode, keys: string[]): CimNode {
+  return Object.fromEntries(keys.filter((key) => typeof source[key] !== 'undefined').map((key) => [key, source[key]]));
+}
+
+export function disabled(item: CimNode): boolean {
+  return [item.enable, item.enabled, item.visible, item.visibility].includes(false);
+}
+
+function hex(red: number, green: number, blue: number): string {
+  return `#${[red, green, blue]
+    .map((channel) =>
+      Math.round(Math.max(0, Math.min(255, channel)))
+        .toString(16)
+        .padStart(2, '0'),
+    )
+    .join('')}`;
+}
+
+function hsvToHex(hue: number, saturation: number, value: number): string {
+  const h = (((hue % 360) + 360) % 360) / 60;
+  const s = saturation / 100;
+  const v = value / 100;
+  const chroma = v * s;
+  const x = chroma * (1 - Math.abs((h % 2) - 1));
+  const [red, green, blue] =
+    h < 1
+      ? [chroma, x, 0]
+      : h < 2
+        ? [x, chroma, 0]
+        : h < 3
+          ? [0, chroma, x]
+          : h < 4
+            ? [0, x, chroma]
+            : h < 5
+              ? [x, 0, chroma]
+              : [chroma, 0, x];
+  const match = v - chroma;
+  return hex((red + match) * 255, (green + match) * 255, (blue + match) * 255);
+}
+
+function arrayColor(values: number[]): string | null {
+  const [r, g, b, a = 255] = values;
+  if (typeof r !== 'number' || typeof g !== 'number' || typeof b !== 'number') return null;
+  return a === 255 ? hex(r, g, b) : `rgba(${r}, ${g}, ${b}, ${Math.round((a / 255) * 1000000) / 1000000})`;
+}
+
+export function cimColorToCss(color: unknown): string | null {
+  if (Array.isArray(color)) return arrayColor(numbers(color));
+  if (!isNode(color)) return null;
+  const values = numbers(color.values);
+  const [first, second, third, fourth] = values;
+  if (typeof first !== 'number') return null;
+  let rgb: string;
+  let channelCount = 3;
+  if (color.type === 'CIMGrayColor') {
+    rgb = hex(first, first, first);
+    channelCount = 1;
+  } else if (typeof second !== 'number' || typeof third !== 'number') return null;
+  else if (color.type === 'CIMRGBColor') rgb = hex(first, second, third);
+  else if (color.type === 'CIMHSVColor') rgb = hsvToHex(first, second, third);
+  else if (color.type === 'CIMCMYKColor' && typeof fourth === 'number') {
+    const channel = (v: number): number => 255 * (1 - v / 100) * (1 - fourth / 100);
+    rgb = hex(channel(first), channel(second), channel(third));
+    channelCount = 4;
+  } else return null;
+  const last = values.at(-1) ?? 100;
+  const alpha = values.length > channelCount ? Math.max(0, Math.min(100, last)) / 100 : 1;
+  if (alpha === 1) return rgb;
+  const channels = [1, 3, 5].map((index) => Number.parseInt(rgb.slice(index, index + 2), 16));
+  return `rgba(${channels.join(', ')}, ${alpha})`;
+}
+
+function pt(value: number): Dimension {
+  return { value, unit: 'pt' };
+}
+
+function geometryFor(type: unknown): Geometry | undefined {
+  switch (type) {
+    case 'CIMLineSymbol':
+      return 'line';
+    case 'CIMPolygonSymbol':
+      return 'polygon';
+    case 'CIMPointSymbol':
+      return 'point';
+    case 'CIMTextSymbol':
+      return 'label';
+    default:
+      return;
+  }
+}
+
+function paint(symbol: CimSymbolStyle | null): string | undefined {
+  if (!symbol) return;
+  const { style } = symbol;
+  return style.fillColor ?? style.color ?? style.strokeColor;
+}
+
+function readOffset(layer: CimNode, result: CimSymbolStyle): void {
+  const x = numberOf(layer.offsetX ?? layer.xoffset ?? layer.xOffset);
+  if (typeof x === 'number') result.style.offset ??= pt(x);
+}
+
+function readEffects(value: unknown, base: string, result: CimSymbolStyle): VisualPart[] {
+  const effects: VisualPart[] = [];
+  for (const [i, effect] of nodes(value).entries()) {
+    const path = base + '.effects[' + i + ']';
+    const metadata = select(effect, [
+      'type',
+      'enable',
+      'offset',
+      'method',
+      'option',
+      'dashTemplate',
+      'dashPattern',
+      'template',
+      'lineDashEnding',
+      'offsetAlongLine',
+    ]);
+    const record: SourceRecord = { path, kind: 'effect', status: 'preserved', metadata };
+    result.records.push(record);
+    if (disabled(effect)) {
+      record.status = 'externalized';
+      record.reason = 'Disabled geometric effect';
+      continue;
+    }
+    const part = visualEffect(effect);
+    if (!part) {
+      record.status = 'unsupported';
+      record.reason = 'Unsupported CIM geometric effect: ' + (stringOf(effect.type) ?? 'unknown');
+      result.skippedReasons.push(record.reason);
+      continue;
+    }
+    effects.push(part);
+    const pattern = numbers(effect.dashTemplate ?? effect.dashPattern ?? effect.template);
+    if (part.kind === 'dash' && pattern.length && pattern.every((n) => n > 0) && !result.style.dash) {
+      result.style.dash = pattern.map(pt);
+      if (!effect.lineDashEnding && !effect.offsetAlongLine && !effect.controlPointEnding) continue;
+    }
+    const offset = numberOf(effect.offset);
+    if (part.kind === 'offset' && typeof offset === 'number') result.style.offset ??= pt(offset);
+    record.status = 'approximated';
+    record.reason =
+      part.pattern === 'default'
+        ? 'Native default dash lengths require source confirmation'
+        : 'Confirm effect geometry, phase and direction in native drawing order';
+  }
+  return effects;
+}
+
+function hasStrokeModifiers(layer: CimNode, style: CoreStyleProps): boolean {
+  return Boolean(layer.effects || layer.offsetX || layer.xoffset || style.offset || style.dash);
+}
+
+function readStroke(layer: CimNode, result: CimSymbolStyle, color: string | null, width: number | undefined): void {
+  const { style, geometry } = result;
+  if (geometry === 'polygon') {
+    if (style.outlineColor || style.outlineWidth) return;
+    if (color) style.outlineColor = color;
+    if (typeof width === 'number' && width >= 0) style.outlineWidth = pt(width);
+    return;
+  }
+  if (!style.strokeWidth && !style.strokeColor) {
+    if (color) style.strokeColor = color;
+    if (typeof width === 'number' && width >= 0) style.strokeWidth = pt(width);
+    return;
+  }
+  if (!style.strokeWidth || style.casingWidth || typeof width !== 'number' || width <= style.strokeWidth.value) return;
+  if (hasStrokeModifiers(layer, style)) return;
+  style.casingWidth = pt((width - style.strokeWidth.value) / 2);
+  if (color) style.casingColor = color;
+}
+
+function readGradient(layer: CimNode, path: string, result: CimSymbolStyle, part: VisualPart): void {
+  const ramp = node(layer.colorRamp) ?? {};
+  const ramps = nodes(ramp.colorRamps);
+  const colors = (ramps.length ? ramps : [ramp])
+    .flatMap((stop) => [stop.fromColor, stop.toColor])
+    .map(cimColorToCss)
+    .filter((c) => c !== null);
+  if (colors.length) part.colors = colors;
+  result.records.push({
+    path: path + '.colorRamp',
+    kind: 'gradient',
+    status: colors.length >= 2 ? 'approximated' : 'unsupported',
+    reason: 'Confirm color interpolation and native ramp intervals',
+  });
+  if (colors.length < 2) result.skippedReasons.push('Incomplete CIM gradient stops');
+}
+
+function readPlacement(placement: CimNode, path: string, result: CimSymbolStyle, part: VisualPart): void {
+  const properties = select(placement, [
+    'type',
+    'angleToLine',
+    'endings',
+    'offset',
+    'offsetAlongLine',
+    'placementTemplate',
+    'position',
+    'stepX',
+    'stepY',
+  ]);
+  const design = !disabled(placement) && visualPlacement(placement);
+  if (design) part.placement = design;
+  result.records.push({
+    path: path + '.markerPlacement',
+    kind: 'placement',
+    status: design ? 'approximated' : 'externalized',
+    reason: design ? 'Confirm placement against native geometry' : 'Disabled or unsupported marker placement',
+    metadata: properties,
+  });
+  if (!design) return;
+  const steps = numbers(placement.placementTemplate);
+  if (steps.length === 1 && steps[0] && steps[0] > 0) result.style.spacing ??= pt(steps[0]);
+}
+
+function needsApproximation(layer: CimNode): boolean {
+  const layerType = typeof layer.type === 'string' ? layer.type : '';
+  return (
+    [
+      'CIMMaterialSymbolLayer',
+      'CIMHatchFill',
+      'CIMGradientFill',
+      'CIMPictureMarker',
+      'CIMPictureFill',
+      'CIMVectorMarker',
+      'CIMCharacterMarker',
+    ].includes(layerType) ||
+    typeof layer.characterIndex !== 'undefined' ||
+    Boolean(
+      layer.capStyle ||
+        layer.joinStyle ||
+        layer.rotation ||
+        layer.markerPlacement ||
+        layer.effects ||
+        layer.markerGraphics ||
+        layer.offsetY ||
+        layer.yoffset ||
+        layer.url,
+    )
+  );
+}
+
+function readTypography(sym: CimNode, result: CimSymbolStyle): void {
+  const family = stringOf(sym.fontFamilyName);
+  const size = numberOf(sym.height ?? sym.size);
+  const face = stringOf(sym.fontStyleName) ?? '';
+  if (family && size && size > 0) {
+    const type: ExtractedType = { fontFamily: [family], fontSize: pt(size), usedBy: [] };
+    if (/bold/i.test(face)) type.fontWeight = 'bold';
+    if (/italic/i.test(face)) type.fontStyle = 'italic';
+    if (/oblique/i.test(face)) type.fontStyle = 'oblique';
+    if (sym.textCase === 'Uppercase') type.textTransform = 'uppercase';
+    if (sym.textCase === 'Lowercase') type.textTransform = 'lowercase';
+    result.rawTypography = type;
+  } else result.skippedReasons.push('Incomplete CIM font family or point height');
+}
+
+function readArtworkStyle(style: CoreStyleProps, nested: CoreStyleProps): void {
+  if (nested.fillColor) style.fillColor ??= nested.fillColor;
+  if (nested.outlineColor) style.outlineColor ??= nested.outlineColor;
+  if (nested.outlineWidth) style.outlineWidth ??= nested.outlineWidth;
+  if (nested.strokeColor) style.strokeColor ??= nested.strokeColor;
+  if (nested.strokeWidth) style.strokeWidth ??= nested.strokeWidth;
+}
+
+function omitGroundDistances(result: CimSymbolStyle): void {
+  const { color, fillColor, strokeColor, outlineColor, haloColor, casingColor, symbol, pattern } = result.style;
+  result.style = Object.fromEntries(
+    Object.entries({ color, fillColor, strokeColor, outlineColor, haloColor, casingColor, symbol, pattern }).filter(
+      ([, v]) => typeof v !== 'undefined',
+    ),
+  );
+  delete result.rawTypography;
+  result.records.push({
+    path: '.useRealWorldSymbolSizes',
+    kind: 'dimensions',
+    status: 'unresolved',
+    reason: 'Ground distances require the source map units and reference scale before conversion to page lengths.',
+  });
+}
+
+class SymbolReader {
+  private readonly result: CimSymbolStyle;
+
+  private constructor(geometry: Geometry) {
+    this.result = { geometry, style: {}, records: [], skippedReasons: [] };
+  }
+
+  private nestedSymbol(value: unknown, path: string): CimSymbolStyle | null {
+    const result = this.result;
+    const ref = node(value);
+    if (!ref) return null;
+    const child = node(ref.symbol);
+    const symbol = child && !geometryFor(ref.type) ? child : ref;
+    const nested = SymbolReader.parse(symbol);
+    const base = symbol === ref ? path : path + '.symbol';
+    result.records.push({
+      path: base,
+      kind: 'symbol',
+      status: nested ? 'approximated' : 'unsupported',
+      reason: 'Native sub-symbol is retained in its parent coordinate space',
+      metadata: { type: symbol.type },
+    });
+    if (!nested) return null;
+    for (const record of nested.records) result.records.push(Object.assign({}, record, { path: base + record.path }));
+    result.skippedReasons.push(...nested.skippedReasons);
+    return nested;
+  }
+
+  private readText(sym: CimNode, part: VisualPart): void {
+    const result = this.result;
+    visualProperties(sym, part);
+    readTypography(sym, result);
+    const text = this.nestedSymbol(sym.symbol, '.symbol');
+    if (text && text.style.composition) part.layers = text.style.composition;
+    const color = paint(text) ?? cimColorToCss(sym.color);
+    if (color) result.style.color = color;
+    const outline = this.nestedSymbol(sym.haloSymbol, '.haloSymbol');
+    if (outline && outline.style.composition) part.halo = outline.style.composition;
+    const halo = paint(outline) ?? cimColorToCss(sym.haloColor);
+    if (halo) result.style.haloColor = halo;
+    const width = numberOf(sym.haloSize);
+    if (typeof width === 'number' && width >= 0) result.style.haloWidth = pt(width);
+    readOffset(sym, result);
+  }
+
+  private readFill(layer: CimNode, path: string, part: VisualPart): void {
+    const { style } = this.result;
+    style.pattern ??=
+      layer.type === 'CIMHatchFill' ? 'hatch' : layer.type === 'CIMGradientFill' ? 'gradient' : 'picture-fill';
+    const nested = this.nestedSymbol(layer.lineSymbol, path + '.lineSymbol');
+    if (nested && nested.style.composition) part.layers = nested.style.composition;
+    if (part.kind === 'gradient') readGradient(layer, path, this.result, part);
+    const spacing = numberOf(layer.separation);
+    if (spacing && spacing > 0) style.spacing = pt(spacing);
+    if (nested && nested.style.strokeColor) style.color = nested.style.strokeColor;
+    if (nested && nested.style.strokeWidth) style.strokeWidth = nested.style.strokeWidth;
+  }
+
+  private readArtwork(layer: CimNode, path: string, part: VisualPart): void {
+    const result = this.result;
+    const artwork: VisualPart[] = [];
+    for (const [i, graphic] of nodes(layer.markerGraphics).entries()) {
+      const base = path + '.markerGraphics[' + i + ']';
+      const shape = node(graphic.geometry) ?? {};
+      const local = !disabled(graphic) && localArtwork(shape);
+      result.records.push({
+        path: base + '.geometry',
+        kind: 'marker-geometry',
+        status: local ? 'approximated' : 'externalized',
+        reason: local ? 'Check marker frame scaling' : 'Disabled or unsupported marker geometry',
+        metadata: { parts: Object.keys(shape) },
+      });
+      if (disabled(graphic)) continue;
+      const nested = this.nestedSymbol(graphic.symbol, base + '.symbol');
+      if (local) {
+        if (nested && nested.style.composition) local.layers = nested.style.composition;
+        artwork.push(local);
+      }
+      if (nested) readArtworkStyle(result.style, nested.style);
+    }
+    if (artwork.length) part.artwork = artwork;
+  }
+
+  private readMarker(layer: CimNode, path: string, part: VisualPart, color: string | null): void {
+    const { style } = this.result;
+    const marker = stringOf(part.glyph);
+    const size = numberOf(layer.size);
+    if (!style.symbol) {
+      style.symbol =
+        marker ??
+        (layer.type === 'CIMCharacterMarker'
+          ? 'character-marker'
+          : layer.type === 'CIMPictureMarker'
+            ? 'picture-marker'
+            : 'vector-marker');
+      if (size && size > 0) style.size = pt(size);
+      if (color) style.color = color;
+    }
+    const inner = this.nestedSymbol(layer.symbol, path + '.symbol');
+    if (inner && inner.style.composition) part.layers = inner.style.composition;
+    const tintColor = cimColorToCss(layer.tintColor);
+    if (tintColor) part.tint = tintColor;
+    const tint = paint(inner) ?? tintColor;
+    if (tint) style.color ??= tint;
+    markerFrame(part, node(layer.frame) ?? {}, node(layer.anchorPoint) ?? {});
+
+    this.readArtwork(layer, path, part);
+  }
+
+  private readLayer(layer: CimNode, path: string, part: VisualPart, color: string | null): boolean {
+    const result = this.result;
+    const { style } = result;
+    const width = numberOf(layer.width);
+    if (color) part.color = color;
+    else if (layer.color) result.skippedReasons.push('Unsupported CIM color');
+    switch (layer.type) {
+      case 'CIMMaterialSymbolLayer':
+        if (!color) return false;
+        style.color = color;
+        break;
+      case 'CIMSolidStroke':
+        readStroke(layer, result, color, width);
+        break;
+      case 'CIMSolidFill':
+        if (color && !style.fillColor) style.fillColor = color;
+        break;
+      case 'CIMHatchFill':
+      case 'CIMGradientFill':
+      case 'CIMPictureFill':
+        this.readFill(layer, path, part);
+        break;
+      case 'CIMCharacterMarker':
+      case 'CIMVectorMarker':
+      case 'CIMPictureMarker':
+        this.readMarker(layer, path, part, color);
+        break;
+      case 'CIMHaloFill':
+        if (color) style.haloColor = color;
+        if (typeof width === 'number' && width >= 0) style.haloWidth = pt(width);
+        break;
+      default:
+        return false;
+    }
+    readOffset(layer, result);
+    const effects = readEffects(layer.effects, path, result);
+    if (effects.length) part.effects = effects;
+    return true;
+  }
+
+  private readSymbolLayer(layer: CimNode, path: string, composition: VisualPart[]): void {
+    const result = this.result;
+    const metadata = select(layer, [
+      'type',
+      'enable',
+      'visible',
+      'width',
+      'size',
+      'capStyle',
+      'joinStyle',
+      'miterLimit',
+      'rotation',
+      'angle',
+      'characterIndex',
+      'fontFamilyName',
+      'fontStyleName',
+      'offsetX',
+      'offsetY',
+      'xoffset',
+      'yoffset',
+      'angleAlignment',
+      'anchorPoint',
+      'anchorPointUnits',
+      'frame',
+      'separation',
+      'markerPlacement',
+      'markerSize',
+      'materialMode',
+      'colorLocked',
+    ]);
+    const record: SourceRecord = { path, kind: 'symbol-layer', status: 'preserved', metadata };
+    const color = cimColorToCss(layer.color);
+    if (color) metadata.color = color;
+    if (layer.type === 'CIMPictureMarker' || layer.type === 'CIMPictureFill') {
+      result.records.push({
+        path: path + '.resource',
+        kind: 'image-resource',
+        status: 'externalized',
+        reason: 'Native picture reference or embedded image',
+        metadata: { embedded: !!layer.picture || !!layer.imageData || (stringOf(layer.url) ?? '').startsWith('data:') },
+      });
+    }
+    result.records.push(record);
+    if (disabled(layer)) {
+      record.status = 'externalized';
+      record.reason = 'Disabled symbol layer';
+      return;
+    }
+    const reasons = result.skippedReasons.length;
+    const before = JSON.stringify(result.style);
+    const part = visualLayer(layer);
+    const mapped = part && this.readLayer(layer, path, part, color);
+    if (mapped) composition.push(part);
+    if (!mapped) {
+      record.status = 'unsupported';
+      record.reason = 'Unsupported CIM symbol layer: ' + (stringOf(layer.type) ?? 'unknown');
+      result.skippedReasons.push(record.reason);
+    } else if (
+      needsApproximation(layer) ||
+      before === JSON.stringify(result.style) ||
+      result.skippedReasons.length !== reasons
+    ) {
+      record.status = 'approximated';
+      record.reason = 'Native geometry, drawing order or additional layer properties require the source symbol';
+    }
+    if (part && layer.markerPlacement) readPlacement(node(layer.markerPlacement) ?? {}, path, result, part);
+  }
+
+  public static parse(sym: CimNode): CimSymbolStyle | null {
+    const geometry = sym.type === 'CIMMeshSymbol' && nodes(sym.symbolLayers).length ? 'mixed' : geometryFor(sym.type);
+    if (!geometry) return null;
+    const reader = new SymbolReader(geometry);
+    const result = reader.result;
+    const composition: VisualPart[] = [];
+    if (geometry === 'label') {
+      const text: VisualPart = { kind: 'text' };
+      reader.readText(sym, text);
+      if (Object.keys(text).length > 1) composition.push(text);
+    } else {
+      const properties: VisualPart = { kind: 'symbol' };
+      visualProperties(sym, properties);
+      if (Object.keys(properties).length > 1) composition.push(properties);
+    }
+    for (const [i, layer] of nodes(sym.symbolLayers).entries()) {
+      const path = '.symbolLayers[' + i + ']';
+      reader.readSymbolLayer(layer, path, composition);
+    }
+    const effects = readEffects(sym.effects, '', result);
+    if (effects.length) composition.push({ kind: 'symbol-effects', effects });
+    if (sym.useRealWorldSymbolSizes === true) {
+      omitGroundDistances(result);
+    } else if (composition.length) result.style.composition = composition;
+    for (const key of [
+      'callout',
+      'symbol3DProperties',
+      'scaleDependentSizeVariation',
+      'shadowSymbol',
+      'animation',
+      'billboardMode3D',
+    ]) {
+      if (sym[key])
+        result.records.push({ path: '.' + key, kind: key, status: 'externalized', reason: 'Native CIM ' + key });
+    }
+    return result;
+  }
+}
+
+export function cimSymbolToStyle(sym: CimNode): CimSymbolStyle | null {
+  return SymbolReader.parse(sym);
+}

@@ -1,0 +1,252 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "Flow_and_Propagation_-_Lines.lyrx",
+    "file": "Flow_and_Propagation_-_Lines.lyrx"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "Flow and Propagation - Lines",
+      "identity": "DATABASE=C:\\Projects\\Default.gdb",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "<Null>,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "null-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "<Null>,Indeterminate",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "null-indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "<Null>,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "null-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "1,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "1-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "1,Indeterminate",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "1-indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "1,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "1-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "2,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "2-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "2,Indeterminate",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "2-indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "2,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "2-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "3,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "3-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "3,Indeterminate",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "3-indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "3,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "3-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "4,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "4-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "4,Indeterminate",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "4-indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "4,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "4-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "5,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "5-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "5,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "5-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "6,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "6-with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "7,Against Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "7-against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "7,With Digitized Direcction",
+      "family": "Flow and Propagation - Lines",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "7-with-digitized-direcction"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.null-indeterminate-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.null-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.null-indeterminate-strokecolor and colors.null-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.null-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.1-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-indeterminate-size and sizes.1-indeterminate-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.1-against-digitized-direcction-strokecolor and colors.1-indeterminate-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-indeterminate-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.1-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.1-against-digitized-direcction-strokecolor and colors.1-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.2-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-indeterminate-size and sizes.2-indeterminate-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.2-against-digitized-direcction-strokecolor and colors.2-indeterminate-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-indeterminate-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.2-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.2-against-digitized-direcction-strokecolor and colors.2-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.3-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-indeterminate-size and sizes.3-indeterminate-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.3-against-digitized-direcction-strokecolor and colors.3-indeterminate-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-indeterminate-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.3-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.3-against-digitized-direcction-strokecolor and colors.3-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.4-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-indeterminate-size and sizes.4-indeterminate-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.4-against-digitized-direcction-strokecolor and colors.4-indeterminate-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-indeterminate-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.4-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.4-against-digitized-direcction-strokecolor and colors.4-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.5-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.5-against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.5-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.5-against-digitized-direcction-strokecolor and colors.5-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.5-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.6-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.6-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.7-against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.7-with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.7-against-digitized-direcction-strokecolor and colors.7-with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.7-against-digitized-direcction-strokewidth and widths.7-with-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Extracted 20 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 20,
+    "colors": 20,
+    "skipped": 0
+  }
+}

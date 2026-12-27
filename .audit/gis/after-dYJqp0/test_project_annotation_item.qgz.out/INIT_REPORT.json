@@ -1,0 +1,860 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "test_project_annotation_item.qgz",
+    "sha256": "ba87181001f31bfefe27f88417ce40d65403dc085d46e3d791bb6e9642db4dbf",
+    "file": "test_project_annotation_item.qgz"
+  },
+  "inventory": [
+    {
+      "kind": "archive-member",
+      "path": "archive/test_project_annotation_item.qgs",
+      "status": "externalized",
+      "reason": "样式入口",
+      "metadata": {
+        "bytes": 80169
+      }
+    },
+    {
+      "kind": "archive-member",
+      "path": "archive/test_project_annotation_item.qgd",
+      "status": "externalized",
+      "reason": "辅助数据或资源保留在源归档中",
+      "metadata": {
+        "bytes": 0
+      }
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0]/symbol[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "type": "fill",
+        "name": "",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": [
+        "layout-1-pagecollection-1-layoutitem-1"
+      ]
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "miter"
+      },
+      "symbolRefs": [
+        "layout-1-pagecollection-1-layoutitem-1"
+      ]
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/PageCollection[0]/LayoutItem[0]",
+      "kind": "LayoutItem",
+      "status": "approximated",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "type": "65638",
+        "position": "0,0,mm",
+        "size": "297,210,mm",
+        "rotation": "0",
+        "z": "0",
+        "active": true,
+        "blendMode": "0"
+      },
+      "symbolRefs": [
+        "layout-1-pagecollection-1-layoutitem-1"
+      ]
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/PageCollection[0]",
+      "kind": "layout",
+      "status": "externalized",
+      "reason": "布局、图例和纸张设置保留在原工程",
+      "symbolRefs": [
+        "layout-1-pagecollection-1-layoutitem-1"
+      ]
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]/ComposerMapGrid[0]/lineStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "type": "line",
+        "name": "",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]/ComposerMapGrid[0]/lineStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "align_dash_pattern",
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "dash_pattern_offset",
+          "dash_pattern_offset_map_unit_scale",
+          "dash_pattern_offset_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "ring_filter",
+          "trim_distance_end",
+          "trim_distance_end_map_unit_scale",
+          "trim_distance_end_unit",
+          "trim_distance_start",
+          "trim_distance_start_map_unit_scale",
+          "trim_distance_start_unit",
+          "tweak_dash_pattern_on_corners",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ],
+        "join": "bevel",
+        "cap": "square"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]/ComposerMapGrid[0]/markerStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "type": "marker",
+        "name": "",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]/ComposerMapGrid[0]/markerStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]/ComposerMapGrid[0]",
+      "kind": "grid",
+      "status": "externalized",
+      "reason": "地图格网参数和注记保留在原布局中",
+      "metadata": {
+        "unit": "0",
+        "rotatedTicksMinimumAngle": "0",
+        "topAnnotationDirection": "0",
+        "intervalY": "0",
+        "minimumIntervalWidth": "50",
+        "rotatedAnnotationsLengthMode": "0",
+        "rotatedAnnotationsMinimumAngle": "0",
+        "frameAnnotationDistance": "1",
+        "gridFramePenThickness": "0.5",
+        "frameFillColor2": "0,0,0,255",
+        "rightAnnotationPosition": "1",
+        "gridFrameMargin": "0",
+        "rotatedAnnotationsEnabled": "0",
+        "leftAnnotationDirection": "0",
+        "blendMode": "0",
+        "leftAnnotationPosition": "1",
+        "position": "3",
+        "uuid": "{191c228f-5515-4994-a681-8a1590641aba}",
+        "name": "Grid 1",
+        "show": "0",
+        "bottomAnnotationDirection": "0",
+        "showAnnotation": "0",
+        "gridFrameSideFlags": "15",
+        "offsetY": "0",
+        "bottomAnnotationDisplay": "0",
+        "rightAnnotationDisplay": "0",
+        "leftFrameDivisions": "0",
+        "rotatedAnnotationsMarginToCorner": "0",
+        "gridFrameStyle": "0",
+        "bottomFrameDivisions": "0",
+        "topFrameDivisions": "0",
+        "maximumIntervalWidth": "100",
+        "crossLength": "3",
+        "intervalX": "0",
+        "topAnnotationDisplay": "0",
+        "rightFrameDivisions": "0",
+        "bottomAnnotationPosition": "1",
+        "rotatedTicksEnabled": "0",
+        "leftAnnotationDisplay": "0",
+        "rightAnnotationDirection": "0",
+        "annotationExpression": "",
+        "gridFramePenColor": "0,0,0,255",
+        "gridFrameWidth": "2",
+        "offsetX": "0",
+        "frameFillColor1": "255,255,255,255",
+        "annotationPrecision": "3",
+        "annotationFormat": "0",
+        "rotatedTicksMarginToCorner": "0",
+        "topAnnotationPosition": "1",
+        "gridStyle": "0",
+        "rotatedTicksLengthMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[0]",
+      "kind": "LayoutItem",
+      "status": "externalized",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "type": "65639",
+        "position": "126,143,mm",
+        "size": "61,26,mm",
+        "rotation": "0",
+        "z": "2",
+        "active": true,
+        "blendMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]/ComposerMapGrid[0]/lineStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "type": "line",
+        "name": "",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]/ComposerMapGrid[0]/lineStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "align_dash_pattern",
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "dash_pattern_offset",
+          "dash_pattern_offset_map_unit_scale",
+          "dash_pattern_offset_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "ring_filter",
+          "trim_distance_end",
+          "trim_distance_end_map_unit_scale",
+          "trim_distance_end_unit",
+          "trim_distance_start",
+          "trim_distance_start_map_unit_scale",
+          "trim_distance_start_unit",
+          "tweak_dash_pattern_on_corners",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ],
+        "join": "bevel",
+        "cap": "square"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]/ComposerMapGrid[0]/markerStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "type": "marker",
+        "name": "",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]/ComposerMapGrid[0]/markerStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]/ComposerMapGrid[0]",
+      "kind": "grid",
+      "status": "externalized",
+      "reason": "地图格网参数和注记保留在原布局中",
+      "metadata": {
+        "unit": "0",
+        "rotatedTicksMinimumAngle": "0",
+        "topAnnotationDirection": "0",
+        "intervalY": "0",
+        "minimumIntervalWidth": "50",
+        "rotatedAnnotationsLengthMode": "0",
+        "rotatedAnnotationsMinimumAngle": "0",
+        "frameAnnotationDistance": "1",
+        "gridFramePenThickness": "0.5",
+        "frameFillColor2": "0,0,0,255",
+        "rightAnnotationPosition": "1",
+        "gridFrameMargin": "0",
+        "rotatedAnnotationsEnabled": "0",
+        "leftAnnotationDirection": "0",
+        "blendMode": "0",
+        "leftAnnotationPosition": "1",
+        "position": "3",
+        "uuid": "{c6f3ac77-e2b7-4f1b-a3bd-deb05672a94f}",
+        "name": "Grid 1",
+        "show": "0",
+        "bottomAnnotationDirection": "0",
+        "showAnnotation": "0",
+        "gridFrameSideFlags": "15",
+        "offsetY": "0",
+        "bottomAnnotationDisplay": "0",
+        "rightAnnotationDisplay": "0",
+        "leftFrameDivisions": "0",
+        "rotatedAnnotationsMarginToCorner": "0",
+        "gridFrameStyle": "0",
+        "bottomFrameDivisions": "0",
+        "topFrameDivisions": "0",
+        "maximumIntervalWidth": "100",
+        "crossLength": "3",
+        "intervalX": "0",
+        "topAnnotationDisplay": "0",
+        "rightFrameDivisions": "0",
+        "bottomAnnotationPosition": "1",
+        "rotatedTicksEnabled": "0",
+        "leftAnnotationDisplay": "0",
+        "rightAnnotationDirection": "0",
+        "annotationExpression": "",
+        "gridFramePenColor": "0,0,0,255",
+        "gridFrameWidth": "2",
+        "offsetX": "0",
+        "frameFillColor1": "255,255,255,255",
+        "annotationPrecision": "3",
+        "annotationFormat": "0",
+        "rotatedTicksMarginToCorner": "0",
+        "topAnnotationPosition": "1",
+        "gridStyle": "0",
+        "rotatedTicksLengthMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]/LayoutItem[1]",
+      "kind": "LayoutItem",
+      "status": "externalized",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "type": "65639",
+        "position": "98.7716,20.1872,mm",
+        "size": "87,103,mm",
+        "rotation": "0",
+        "z": "1",
+        "active": true,
+        "blendMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Layouts/Layout[0]",
+      "kind": "layout",
+      "status": "externalized",
+      "reason": "布局、图例和纸张设置保留在原工程",
+      "symbolRefs": [
+        "layout-1-pagecollection-1-layoutitem-1"
+      ]
+    },
+    {
+      "path": "qgis/mapcanvas[0]",
+      "kind": "mapcanvas",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "units",
+          "extent",
+          "rotation",
+          "destinationsrs",
+          "rendermaptile",
+          "expressionContextScope",
+          "#text",
+          "@_name",
+          "@_annotationsVisible"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/ProjectViewSettings[0]",
+      "kind": "ProjectViewSettings",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "Scales",
+          "DefaultViewExtent",
+          "#text",
+          "@_UseProjectScales"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectCrs[0]",
+      "kind": "projectCrs",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "spatialrefsys",
+          "#text"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layerorder[0]",
+      "kind": "layerorder",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "layer",
+          "#text"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]",
+      "kind": "layer-tree-group",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "visible": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[0]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "db_3196cf75_1cc8_43eb_a797_c0903b8b677c",
+        "name": "points",
+        "checked": "Qt::Checked",
+        "visible": true
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "points",
+        "id": "db_3196cf75_1cc8_43eb_a797_c0903b8b677c",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": true,
+        "visible": true,
+        "minScale": "100000000",
+        "maxScale": "-4.656612873077393e-10",
+        "scaleBased": "0",
+        "labelsEnabled": "0"
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "type": "singleSymbol",
+        "enableorderby": "0",
+        "forceraster": "0",
+        "symbollevels": "0"
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "type": "marker",
+        "name": "0",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "points"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/effect",
+      "kind": "effect",
+      "status": "externalized",
+      "reason": "Native paint effect",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/effect[0]",
+      "kind": "effect",
+      "status": "externalized",
+      "reason": "Native renderer options and source templates",
+      "metadata": {
+        "type": "effectStack",
+        "enabled": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/temporal[0]",
+      "kind": "temporal",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {
+        "mode": "0",
+        "enabled": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {
+        "priority": "0",
+        "zIndex": "0",
+        "dist": "0",
+        "placement": "0",
+        "obstacle": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {
+        "type": "default-vector"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Annotations/TextAnnotationItem[0]",
+      "kind": "annotation",
+      "status": "externalized",
+      "reason": "Native annotation document, frame and map anchor retained in project",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Annotations/TextAnnotationItem[0]/fillSymbol/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "type": "fill",
+        "name": "fill symbol",
+        "clip_to_extent": "1",
+        "force_rhr": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/Annotations/TextAnnotationItem[0]/fillSymbol/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "miter"
+      },
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "points",
+      "identity": "ogr:db_3196cf75_1cc8_43eb_a797_c0903b8b677c",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: opacities.layout-1-pagecollection-1-layoutitem-1-opacity and opacities.points-opacity; confirm design semantics before merging.",
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 45,
+    "bindings": 0,
+    "elements": 2,
+    "colors": 3,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

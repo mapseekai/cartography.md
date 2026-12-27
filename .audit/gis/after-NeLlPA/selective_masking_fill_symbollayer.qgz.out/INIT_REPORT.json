@@ -1,0 +1,1807 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "selective_masking_fill_symbollayer.qgz",
+    "sha256": "50dda64ffd0f2ba487bf23a6f618b6b8373c543ab7c3c6af6d510af19fd08a9d",
+    "file": "selective_masking_fill_symbollayer.qgz"
+  },
+  "inventory": [
+    {
+      "kind": "archive-member",
+      "path": "archive/selective_masking_fill_symbollayer.qgs",
+      "status": "externalized",
+      "reason": "样式入口",
+      "metadata": {
+        "bytes": 351809
+      }
+    },
+    {
+      "kind": "archive-member",
+      "path": "archive/gsTdJB_styles.db",
+      "status": "externalized",
+      "reason": "辅助数据或资源保留在源归档中",
+      "metadata": {
+        "bytes": 94208
+      }
+    },
+    {
+      "path": "qgis/mapcanvas[0]",
+      "kind": "mapcanvas",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "units",
+          "extent",
+          "rotation",
+          "destinationsrs",
+          "rendermaptile",
+          "expressionContextScope",
+          "@_name",
+          "@_annotationsVisible"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/ProjectViewSettings[0]",
+      "kind": "ProjectViewSettings",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "Scales",
+          "DefaultViewExtent",
+          "@_UseProjectScales",
+          "@_rotation"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectCrs[0]",
+      "kind": "projectCrs",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "spatialrefsys"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layerorder[0]",
+      "kind": "layerorder",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "layer"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/ElevationProperties[0]",
+      "kind": "ElevationProperties",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "terrainProvider"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/transformContext[0]",
+      "kind": "transformContext",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "srcDest"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]",
+      "kind": "layer-tree-group",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "visible": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[0]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "New_scratch_layer_65868838_153a_469d_9c7e_1d4e94eaeb9d",
+        "name": "line_pattern_fill",
+        "checked": "Qt::Checked",
+        "visible": true
+      },
+      "symbolRefs": [
+        "line_pattern_fill",
+        "line_pattern_fill-2"
+      ]
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[1]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "test_layer_38187120_7748_4765_a662_89f50434bb06",
+        "name": "point_pattern_fill",
+        "checked": "Qt::Unchecked",
+        "visible": false
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[2]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "point_pattern_670793b8_46cf_45b8_93db_5b7bc6e986b9",
+        "name": "centroid_fill",
+        "checked": "Qt::Unchecked",
+        "visible": false
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[3]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "centroid_fill_ec814bd7_0bbf_4715_8fa2_049c8af800af",
+        "name": "random_generator_fill",
+        "checked": "Qt::Unchecked",
+        "visible": false
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "line_pattern_fill",
+        "id": "New_scratch_layer_65868838_153a_469d_9c7e_1d4e94eaeb9d",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": true,
+        "minScale": "100000000",
+        "maxScale": "0",
+        "scaleBased": "0",
+        "labelsEnabled": "1"
+      },
+      "symbolRefs": [
+        "line_pattern_fill",
+        "line_pattern_fill-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "enableorderby": "0",
+        "symbollevels": "0",
+        "type": "singleSymbol",
+        "forceraster": "0",
+        "referencescale": "-1"
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "0",
+        "type": "fill",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS LinePatternFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "LinePatternFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "clip_mode",
+          "color",
+          "coordinate_reference",
+          "distance",
+          "distance_map_unit_scale",
+          "distance_unit",
+          "line_width",
+          "line_width_map_unit_scale",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_width_map_unit_scale",
+          "outline_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "@0@0",
+        "type": "line",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleLine — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "align_dash_pattern",
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "dash_pattern_offset",
+          "dash_pattern_offset_map_unit_scale",
+          "dash_pattern_offset_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "ring_filter",
+          "trim_distance_end",
+          "trim_distance_end_map_unit_scale",
+          "trim_distance_end_unit",
+          "trim_distance_start",
+          "trim_distance_start_map_unit_scale",
+          "trim_distance_start_unit",
+          "tweak_dash_pattern_on_corners",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ]
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS LinePatternFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "LinePatternFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "clip_mode",
+          "color",
+          "coordinate_reference",
+          "distance",
+          "distance_map_unit_scale",
+          "distance_unit",
+          "line_width",
+          "line_width_map_unit_scale",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_width_map_unit_scale",
+          "outline_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]/symbol[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "@0@1",
+        "type": "line",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleLine — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "align_dash_pattern",
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "dash_pattern_offset",
+          "dash_pattern_offset_map_unit_scale",
+          "dash_pattern_offset_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "ring_filter",
+          "trim_distance_end",
+          "trim_distance_end_map_unit_scale",
+          "trim_distance_end_unit",
+          "trim_distance_start",
+          "trim_distance_start_map_unit_scale",
+          "trim_distance_start_unit",
+          "tweak_dash_pattern_on_corners",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ]
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[2]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ]
+      },
+      "symbolRefs": [
+        "line_pattern_fill"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]",
+      "kind": "labeling",
+      "status": "approximated",
+      "reason": "Label rules, native placement and collision behavior need review",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": [
+        "line_pattern_fill-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]",
+      "kind": "text-style",
+      "status": "approximated",
+      "reason": "Native text shaping and placement require review",
+      "metadata": {
+        "fontSize": "9",
+        "fontWordSpacing": "0",
+        "fontSizeUnit": "Point",
+        "fontItalic": "0",
+        "blendMode": "0",
+        "forcedItalic": "0",
+        "fontLetterSpacing": "0",
+        "fieldName": "'TESTING MASKING'",
+        "capitalization": "0",
+        "textOrientation": "horizontal",
+        "fontWeight": "50",
+        "allowHtml": "0",
+        "fontFamily": "Fira Sans",
+        "forcedBold": "0",
+        "textColor": "0,0,0,255",
+        "fontSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "fontStrikeout": "0",
+        "multilineHeight": "1",
+        "fontKerning": "1",
+        "isExpression": "1",
+        "textOpacity": "1",
+        "useSubstitutions": "0",
+        "fontUnderline": "0",
+        "namedStyle": "Regular",
+        "legendString": "Aa",
+        "previewBkgrdColor": "255,255,255,255",
+        "multilineHeightUnit": "Percentage"
+      },
+      "symbolRefs": [
+        "line_pattern_fill-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]/text-buffer",
+      "kind": "text-buffer",
+      "status": "externalized",
+      "reason": "Buffer units and enabled state tracked independently from font size",
+      "metadata": {
+        "bufferDraw": "0",
+        "bufferSize": "1",
+        "bufferNoFill": "1",
+        "bufferJoinStyle": "128",
+        "bufferColor": "255,255,255,255",
+        "bufferSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "bufferOpacity": "1",
+        "bufferSizeUnits": "MM",
+        "bufferBlendMode": "0"
+      },
+      "symbolRefs": [
+        "line_pattern_fill-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]/text-mask[0]",
+      "kind": "text-mask",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]/background[0]",
+      "kind": "background",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]/shadow[0]",
+      "kind": "shadow",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/placement[0]",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/rendering[0]",
+      "kind": "rendering",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/callout[0]",
+      "kind": "callout",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-format[0]",
+      "kind": "text-format",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/elevation[0]",
+      "kind": "elevation",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/temporal[0]",
+      "kind": "temporal",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]",
+      "kind": "maplayer",
+      "status": "externalized",
+      "reason": "Layer or containing group is disabled",
+      "metadata": {
+        "name": "random_generator_fill",
+        "id": "centroid_fill_ec814bd7_0bbf_4715_8fa2_049c8af800af",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": false,
+        "minScale": "100000000",
+        "maxScale": "0",
+        "scaleBased": "0",
+        "labelsEnabled": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "externalized",
+      "reason": "Inactive renderer",
+      "metadata": {
+        "enableorderby": "0",
+        "symbollevels": "0",
+        "type": "singleSymbol",
+        "forceraster": "0",
+        "referencescale": "-1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "externalized",
+      "reason": "Referenced only by disabled items",
+      "metadata": {
+        "name": "0",
+        "type": "fill"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "0",
+        "type": "fill",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "RandomMarkerFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "clip_points",
+          "count_method",
+          "density_area",
+          "density_area_unit",
+          "density_area_unit_scale",
+          "point_count",
+          "seed"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "@0@0",
+        "type": "marker",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]",
+      "kind": "labeling",
+      "status": "externalized",
+      "reason": "Disabled labels",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]",
+      "kind": "text-style",
+      "status": "externalized",
+      "reason": "Disabled labeling",
+      "metadata": {
+        "fontSize": "9",
+        "fontWordSpacing": "0",
+        "fontSizeUnit": "Point",
+        "fontItalic": "0",
+        "blendMode": "0",
+        "forcedItalic": "0",
+        "fontLetterSpacing": "0",
+        "fieldName": "'TESTING MASKING'",
+        "capitalization": "0",
+        "textOrientation": "horizontal",
+        "fontWeight": "50",
+        "allowHtml": "0",
+        "fontFamily": "Fira Sans",
+        "forcedBold": "0",
+        "textColor": "0,0,0,255",
+        "fontSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "fontStrikeout": "0",
+        "multilineHeight": "1",
+        "fontKerning": "1",
+        "isExpression": "1",
+        "textOpacity": "1",
+        "useSubstitutions": "0",
+        "fontUnderline": "0",
+        "namedStyle": "Regular",
+        "legendString": "Aa",
+        "previewBkgrdColor": "255,255,255,255",
+        "multilineHeightUnit": "Percentage"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]/text-buffer",
+      "kind": "text-buffer",
+      "status": "externalized",
+      "reason": "Buffer units and enabled state tracked independently from font size",
+      "metadata": {
+        "bufferDraw": "0",
+        "bufferSize": "1",
+        "bufferNoFill": "1",
+        "bufferJoinStyle": "128",
+        "bufferColor": "255,255,255,255",
+        "bufferSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "bufferOpacity": "1",
+        "bufferSizeUnits": "MM",
+        "bufferBlendMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]/text-mask[0]",
+      "kind": "text-mask",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]/background[0]",
+      "kind": "background",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]/shadow[0]",
+      "kind": "shadow",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/placement[0]",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/rendering[0]",
+      "kind": "rendering",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/callout[0]",
+      "kind": "callout",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-format[0]",
+      "kind": "text-format",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/elevation[0]",
+      "kind": "elevation",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/temporal[0]",
+      "kind": "temporal",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[1]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]",
+      "kind": "maplayer",
+      "status": "externalized",
+      "reason": "Layer or containing group is disabled",
+      "metadata": {
+        "name": "centroid_fill",
+        "id": "point_pattern_670793b8_46cf_45b8_93db_5b7bc6e986b9",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": false,
+        "minScale": "100000000",
+        "maxScale": "0",
+        "scaleBased": "0",
+        "labelsEnabled": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "externalized",
+      "reason": "Inactive renderer",
+      "metadata": {
+        "enableorderby": "0",
+        "symbollevels": "0",
+        "type": "singleSymbol",
+        "forceraster": "0",
+        "referencescale": "-1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "externalized",
+      "reason": "Referenced only by disabled items",
+      "metadata": {
+        "name": "0",
+        "type": "fill"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "0",
+        "type": "fill",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "CentroidFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "clip_on_current_part_only",
+          "clip_points",
+          "point_on_all_parts",
+          "point_on_surface"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "@0@0",
+        "type": "marker",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]",
+      "kind": "labeling",
+      "status": "externalized",
+      "reason": "Disabled labels",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]",
+      "kind": "text-style",
+      "status": "externalized",
+      "reason": "Disabled labeling",
+      "metadata": {
+        "fontSize": "9",
+        "fontWordSpacing": "0",
+        "fontSizeUnit": "Point",
+        "fontItalic": "0",
+        "blendMode": "0",
+        "forcedItalic": "0",
+        "fontLetterSpacing": "0",
+        "fieldName": "'TESTING MASKING'",
+        "capitalization": "0",
+        "textOrientation": "horizontal",
+        "fontWeight": "50",
+        "allowHtml": "0",
+        "fontFamily": "Fira Sans",
+        "forcedBold": "0",
+        "textColor": "0,0,0,255",
+        "fontSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "fontStrikeout": "0",
+        "multilineHeight": "1",
+        "fontKerning": "1",
+        "isExpression": "1",
+        "textOpacity": "1",
+        "useSubstitutions": "0",
+        "fontUnderline": "0",
+        "namedStyle": "Regular",
+        "legendString": "Aa",
+        "previewBkgrdColor": "255,255,255,255",
+        "multilineHeightUnit": "Percentage"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]/text-buffer",
+      "kind": "text-buffer",
+      "status": "externalized",
+      "reason": "Buffer units and enabled state tracked independently from font size",
+      "metadata": {
+        "bufferDraw": "0",
+        "bufferSize": "1",
+        "bufferNoFill": "1",
+        "bufferJoinStyle": "128",
+        "bufferColor": "255,255,255,255",
+        "bufferSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "bufferOpacity": "1",
+        "bufferSizeUnits": "MM",
+        "bufferBlendMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]/text-mask[0]",
+      "kind": "text-mask",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]/background[0]",
+      "kind": "background",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]/shadow[0]",
+      "kind": "shadow",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/placement[0]",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/rendering[0]",
+      "kind": "rendering",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/callout[0]",
+      "kind": "callout",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-format[0]",
+      "kind": "text-format",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/elevation[0]",
+      "kind": "elevation",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/temporal[0]",
+      "kind": "temporal",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[2]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]",
+      "kind": "maplayer",
+      "status": "externalized",
+      "reason": "Layer or containing group is disabled",
+      "metadata": {
+        "name": "point_pattern_fill",
+        "id": "test_layer_38187120_7748_4765_a662_89f50434bb06",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": false,
+        "minScale": "100000000",
+        "maxScale": "0",
+        "scaleBased": "0",
+        "labelsEnabled": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "externalized",
+      "reason": "Inactive renderer",
+      "metadata": {
+        "enableorderby": "0",
+        "symbollevels": "0",
+        "type": "singleSymbol",
+        "forceraster": "0",
+        "referencescale": "-1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "externalized",
+      "reason": "Referenced only by disabled items",
+      "metadata": {
+        "name": "0",
+        "type": "fill"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "0",
+        "type": "fill",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "PointPatternFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "clip_mode",
+          "coordinate_reference",
+          "displacement_x",
+          "displacement_x_map_unit_scale",
+          "displacement_x_unit",
+          "displacement_y",
+          "displacement_y_map_unit_scale",
+          "displacement_y_unit",
+          "distance_x",
+          "distance_x_map_unit_scale",
+          "distance_x_unit",
+          "distance_y",
+          "distance_y_map_unit_scale",
+          "distance_y_unit",
+          "offset_x",
+          "offset_x_map_unit_scale",
+          "offset_x_unit",
+          "offset_y",
+          "offset_y_map_unit_scale",
+          "offset_y_unit",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "random_deviation_x",
+          "random_deviation_x_map_unit_scale",
+          "random_deviation_x_unit",
+          "random_deviation_y",
+          "random_deviation_y_map_unit_scale",
+          "random_deviation_y_unit",
+          "seed"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "force_rhr": "0",
+        "name": "@0@0",
+        "type": "marker",
+        "clip_to_extent": "1",
+        "is_animated": "0",
+        "frame_rate": "10",
+        "alpha": "1"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "angle",
+          "cap_style",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[1]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]",
+      "kind": "labeling",
+      "status": "externalized",
+      "reason": "Disabled labels",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]",
+      "kind": "text-style",
+      "status": "externalized",
+      "reason": "Disabled labeling",
+      "metadata": {
+        "fontSize": "9",
+        "fontWordSpacing": "0",
+        "fontSizeUnit": "Point",
+        "fontItalic": "0",
+        "blendMode": "0",
+        "forcedItalic": "0",
+        "fontLetterSpacing": "0",
+        "fieldName": "'TESTING MASKING'",
+        "capitalization": "0",
+        "textOrientation": "horizontal",
+        "fontWeight": "50",
+        "allowHtml": "0",
+        "fontFamily": "Fira Sans",
+        "forcedBold": "0",
+        "textColor": "0,0,0,255",
+        "fontSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "fontStrikeout": "0",
+        "multilineHeight": "1",
+        "fontKerning": "1",
+        "isExpression": "1",
+        "textOpacity": "1",
+        "useSubstitutions": "0",
+        "fontUnderline": "0",
+        "namedStyle": "Regular",
+        "legendString": "Aa",
+        "previewBkgrdColor": "255,255,255,255",
+        "multilineHeightUnit": "Percentage"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]/text-buffer",
+      "kind": "text-buffer",
+      "status": "externalized",
+      "reason": "Buffer units and enabled state tracked independently from font size",
+      "metadata": {
+        "bufferDraw": "0",
+        "bufferSize": "1",
+        "bufferNoFill": "1",
+        "bufferJoinStyle": "128",
+        "bufferColor": "255,255,255,255",
+        "bufferSizeMapUnitScale": "3x:0,0,0,0,0,0",
+        "bufferOpacity": "1",
+        "bufferSizeUnits": "MM",
+        "bufferBlendMode": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]/text-mask[0]",
+      "kind": "text-mask",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]/background[0]",
+      "kind": "background",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]/shadow[0]",
+      "kind": "shadow",
+      "status": "externalized",
+      "reason": "Native label effects and masks",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/placement[0]",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/rendering[0]",
+      "kind": "rendering",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/callout[0]",
+      "kind": "callout",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-format[0]",
+      "kind": "text-format",
+      "status": "externalized",
+      "reason": "Native positioning, collision, priority or callout settings",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/elevation[0]",
+      "kind": "elevation",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/temporal[0]",
+      "kind": "temporal",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[3]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "errors": []
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "line_pattern_fill",
+      "identity": "ogr:New_scratch_layer_65868838_153a_469d_9c7e_1d4e94eaeb9d",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "random_generator_fill",
+      "identity": "ogr:centroid_fill_ec814bd7_0bbf_4715_8fa2_049c8af800af",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "centroid_fill",
+      "identity": "ogr:point_pattern_670793b8_46cf_45b8_93db_5b7bc6e986b9",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "point_pattern_fill",
+      "identity": "ogr:test_layer_38187120_7748_4765_a662_89f50434bb06",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "line_pattern_fill",
+      "kind": "field-ref",
+      "expression": "'TESTING MASKING'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]",
+        "isExpression": true
+      },
+      "symbolRef": "line_pattern_fill-2"
+    },
+    {
+      "source": "qgis",
+      "layer": "random_generator_fill",
+      "kind": "field-ref",
+      "expression": "'TESTING MASKING'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[1]/labeling[0]/settings[0]/text-style[0]",
+        "isExpression": true
+      }
+    },
+    {
+      "source": "qgis",
+      "layer": "centroid_fill",
+      "kind": "field-ref",
+      "expression": "'TESTING MASKING'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[2]/labeling[0]/settings[0]/text-style[0]",
+        "isExpression": true
+      }
+    },
+    {
+      "source": "qgis",
+      "layer": "point_pattern_fill",
+      "kind": "field-ref",
+      "expression": "'TESTING MASKING'",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[3]/labeling[0]/settings[0]/text-style[0]",
+        "isExpression": true
+      }
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.line_pattern_fill-strokecolor and colors.line_pattern_fill-2-color; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.line_pattern_fill-opacity and opacities.line_pattern_fill-2-opacity; confirm design semantics before merging.",
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 132,
+    "bindings": 4,
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0
+  }
+}

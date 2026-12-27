@@ -1,0 +1,156 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "category.qgs",
+    "sha256": "444a5c2cb9cecd27aa0ed41e2d58756e929198bfd419e192d8f32a6d82b0e4ec",
+    "file": "category.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "roads",
+        "id": "l1",
+        "type": "vector",
+        "enabled": true,
+        "visible": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "externalized",
+      "reason": "No active renderer elements, see class and symbol decisions",
+      "metadata": {
+        "type": "categorizedSymbol",
+        "attr": "kind"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "externalized",
+      "reason": "Referenced only by disabled items",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/categories/category[0]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Disabled class",
+      "metadata": {
+        "value": "park",
+        "label": "Park",
+        "render": "false",
+        "symbol": "0",
+        "attr": "kind",
+        "enabled": false,
+        "values": [
+          "park"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": false,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:l1",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "Park",
+      "kind": "field-ref",
+      "expression": "kind IN [\"park\"]",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/categories/category[0]",
+        "value": "park",
+        "label": "Park",
+        "render": "false",
+        "symbol": "0",
+        "attr": "kind",
+        "enabled": false,
+        "values": [
+          "park"
+        ]
+      },
+      "family": "roads"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 0 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 6,
+    "bindings": 1,
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "failed",
+    "errors": [
+      "没有可转换的样式，请查看来源清单。"
+    ]
+  }
+}

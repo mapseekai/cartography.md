@@ -1,0 +1,25 @@
+{
+  "code": 1,
+  "dup": 0,
+  "status": {
+    "preserved": 1,
+    "externalized": 5
+  },
+  "check": 1,
+  "valid": null,
+  "files": [
+    false,
+    true,
+    true
+  ],
+  "records": 6,
+  "bindings": [
+    "kind IN [\"park\"]"
+  ],
+  "elements": 0,
+  "colors": 0,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

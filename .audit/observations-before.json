@@ -1,0 +1,198 @@
+[
+  {
+    "id": "R01",
+    "problem": true,
+    "observed": {
+      "repeated": {
+        "added": [],
+        "removed": [],
+        "modified": []
+      },
+      "empty": {
+        "added": [],
+        "removed": [],
+        "modified": []
+      }
+    }
+  },
+  {
+    "id": "R02",
+    "problem": true,
+    "observed": {
+      "sections": [],
+      "valid": true,
+      "omittedConflictValid": true
+    }
+  },
+  {
+    "id": "R03",
+    "problem": true,
+    "observed": {
+      "symbols": [
+        "unnamed-rule",
+        "unnamed-rule-2"
+      ],
+      "bindings": [
+        {
+          "source": "sld",
+          "layer": "Unnamed rule",
+          "kind": "filter",
+          "expression": "PropertyIsEqualTo(PropertyName(kind) Literal(river))",
+          "symbolRef": "unnamed-rule-2"
+        },
+        {
+          "source": "sld",
+          "layer": "Unnamed rule",
+          "kind": "filter",
+          "expression": "PropertyIsEqualTo(PropertyName(kind) Literal(road))",
+          "symbolRef": "unnamed-rule-2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R04",
+    "problem": true,
+    "observed": {
+      "injected": {
+        "layers": [
+          "land"
+        ],
+        "requested": 12,
+        "decoded": 9,
+        "stopReason": "structure-stable",
+        "unresolved": []
+      },
+      "local": {
+        "available": 18,
+        "layers": [
+          "land"
+        ],
+        "requested": 9,
+        "decoded": 9,
+        "stopReason": "structure-stable",
+        "observedZooms": [
+          4
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "id": "R05",
+    "problem": true,
+    "observed": {
+      "blockQuoteValid": false,
+      "codeSpanValid": false
+    }
+  },
+  {
+    "id": "R06",
+    "problem": true,
+    "observed": {
+      "omittedValid": false,
+      "duplicateValid": true,
+      "invisibleValid": true
+    }
+  },
+  {
+    "id": "R07",
+    "problem": true,
+    "observed": {
+      "blockValid": true,
+      "flowValid": false,
+      "endMarkerValid": true
+    }
+  },
+  {
+    "id": "R08",
+    "problem": true,
+    "observed": {
+      "valid": true,
+      "marker": "red"
+    }
+  },
+  {
+    "id": "R09",
+    "problem": true,
+    "observed": {
+      "accepted": [
+        "rgb(1 2 3 4)",
+        "rgb(1, 2 3)"
+      ]
+    }
+  },
+  {
+    "id": "R10",
+    "problem": true,
+    "observed": {
+      "stdin": {
+        "status": 0,
+        "replacement": true
+      },
+      "disk": {
+        "status": 0,
+        "replacement": true
+      }
+    }
+  },
+  {
+    "id": "R11",
+    "problem": true,
+    "observed": {
+      "sourceNames": [
+        "default"
+      ]
+    }
+  },
+  {
+    "id": "R12",
+    "problem": true,
+    "observed": {
+      "sampling": {
+        "requested": 1,
+        "decoded": 1,
+        "empty": 1,
+        "failed": 0,
+        "bytes": 0,
+        "coordinates": [
+          {
+            "z": 0,
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "stopReason": "candidates-exhausted"
+      },
+      "unresolved": []
+    }
+  },
+  {
+    "id": "R13",
+    "problem": true,
+    "observed": [
+      {
+        "fact": "zoom 100 时 1px,zoom 5000 时 4px"
+      },
+      {
+        "fact": "zoom 100 时 1px,zoom 5000 时 4px"
+      }
+    ]
+  },
+  {
+    "id": "R14",
+    "problem": true,
+    "observed": [
+      "$type",
+      "color",
+      "radius"
+    ]
+  },
+  {
+    "id": "R15",
+    "problem": true,
+    "observed": [
+      "typography.body"
+    ]
+  }
+]

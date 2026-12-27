@@ -1,0 +1,116 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "Flow_and_Propagation_-_Points.lyrx",
+    "file": "Flow_and_Propagation_-_Points.lyrx"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "Flow and Propagation - Points",
+      "identity": "DATABASE=C:\\Projects\\Default.gdb",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "0",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "0"
+    },
+    {
+      "source": "lyrx",
+      "layer": "1",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "1"
+    },
+    {
+      "source": "lyrx",
+      "layer": "2",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "2"
+    },
+    {
+      "source": "lyrx",
+      "layer": "3",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "3"
+    },
+    {
+      "source": "lyrx",
+      "layer": "4",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "4"
+    },
+    {
+      "source": "lyrx",
+      "layer": "5",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "5"
+    },
+    {
+      "source": "lyrx",
+      "layer": "6",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "6"
+    },
+    {
+      "source": "lyrx",
+      "layer": "7",
+      "family": "Flow and Propagation - Points",
+      "kind": "field-ref",
+      "expression": "PropagatedValue = [object Object]",
+      "symbolRef": "7"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: sizes.0-size and sizes.1-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.2-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.3-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.4-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.5-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.6-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.0-size and sizes.7-size; confirm design semantics before merging.",
+    "Extracted 8 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 8,
+    "colors": 0,
+    "skipped": 0
+  }
+}

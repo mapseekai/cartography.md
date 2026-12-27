@@ -1,0 +1,35 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "externalized": 16,
+    "preserved": 9,
+    "approximated": 22
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 47,
+  "bindings": [
+    "[\"SubnetworkFlow\"] = [\"With Digitized Direcction\"]",
+    "[\"SubnetworkFlow\"] = [\"Against Digitized Direcction\"]",
+    "SubnetworkFlow = Indeterminate",
+    "All other values",
+    "$feature.ExportName",
+    "ExportName='Pressure Zone 3000'",
+    "ExportName='Pressure Zone 3000'",
+    "ExportName='Pressure Zone 3000'",
+    "ExportName='Pressure Zone 3000'",
+    "ExportName='Pressure Zone 3000'"
+  ],
+  "elements": 5,
+  "colors": 9,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

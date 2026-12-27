@@ -1,0 +1,15 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="min" version="3.34.0">
+  <projectlayers>
+    <maplayer type="vector" id="l1">
+      <layername>roads</layername>
+      <provider>ogr</provider>
+      <datasource>/data/roads.shp</datasource>
+      <renderer-v2 type="singleSymbol">
+        <symbols><symbol type="line" name="0">
+          <layer class="SimpleLine"><Option type="Map"><Option name="line_color" type="QString" value="221,136,68,255"/><Option name="line_width" type="QString" value="0.26"/><Option name="line_width_unit" type="QString" value="MM"/></Option></layer>
+        </symbol></symbols>
+      </renderer-v2>
+    </maplayer>
+  </projectlayers>
+</qgis>

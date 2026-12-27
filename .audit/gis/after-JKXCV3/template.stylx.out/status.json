@@ -1,0 +1,15 @@
+{
+  "code": 2,
+  "dup": 0,
+  "status": {},
+  "check": null,
+  "valid": null,
+  "files": [
+    false,
+    false,
+    false
+  ],
+  "errors": [
+    "Maximum call stack size exceeded"
+  ]
+}

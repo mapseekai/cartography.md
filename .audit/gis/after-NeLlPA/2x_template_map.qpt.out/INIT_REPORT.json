@@ -1,0 +1,65 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "2x_template_map.qpt",
+    "sha256": "9fa8de5f5dce70bedfda50526ec4d302fb0e64dd7e1fc5b973178ec14057d933",
+    "file": "2x_template_map.qpt"
+  },
+  "inventory": [
+    {
+      "path": "Composer/Composition/ComposerMap[0]",
+      "kind": "ComposerMap",
+      "status": "externalized",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "active": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "Composer/Composition",
+      "kind": "layout",
+      "status": "externalized",
+      "reason": "布局、图例和纸张设置保留在原工程",
+      "symbolRefs": []
+    }
+  ],
+  "validation": {
+    "status": "failed",
+    "errors": [
+      "没有可转换的样式，请查看来源清单。"
+    ]
+  },
+  "skipped": [],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Extracted 0 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 2,
+    "bindings": 0,
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0
+  }
+}

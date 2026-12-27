@@ -1,0 +1,25 @@
+{
+  "code": 1,
+  "dup": 0,
+  "status": {
+    "externalized": 2
+  },
+  "check": 1,
+  "valid": null,
+  "files": [
+    false,
+    true,
+    true
+  ],
+  "records": 2,
+  "bindings": [],
+  "elements": 0,
+  "colors": 0,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": [
+    "无法生成 CARTOGRAPHY.md:\n没有可转换的样式，请查看来源清单。",
+    "报告检查未通过:\nvalidation failed\n未生成可用样式"
+  ]
+}

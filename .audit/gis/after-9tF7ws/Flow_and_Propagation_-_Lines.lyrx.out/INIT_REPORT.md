@@ -1,0 +1,436 @@
+# 初始化报告
+
+- 来源：lyrx / Flow_and_Propagation_-_Lines.lyrx
+- 文件：Flow_and_Propagation_-_Lines.lyrx
+
+## validation
+passed
+
+## inventory
+原生内容请按路径在原文件中核对。近似、外部保留及未支持项均不代表视觉等价。
+- layerDefinitions[0] · layer · preserved · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1
+- layerDefinitions[0].renderer · renderer · preserved · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values
+- layerDefinitions[0].renderer.groups[0] · group · preserved · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[0] · unique-value-class · preserved · null-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol · symbol · approximated · null-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · null-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · null-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · null-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · null-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · null-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[1] · unique-value-class · preserved · null-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol · symbol · approximated · null-indeterminate · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · null-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · null-indeterminate · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · null-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · null-indeterminate · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · null-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[2] · unique-value-class · preserved · null-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol · symbol · approximated · null-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · null-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · null-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · null-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · null-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · null-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[3] · unique-value-class · preserved · 1-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol · symbol · approximated · 1-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 1-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 1-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 1-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 1-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 1-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[4] · unique-value-class · preserved · 1-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol · symbol · approximated · 1-indeterminate · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 1-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 1-indeterminate · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 1-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 1-indeterminate · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 1-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[5] · unique-value-class · preserved · 1-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol · symbol · approximated · 1-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 1-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 1-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 1-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 1-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 1-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[6] · unique-value-class · preserved · 2-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol · symbol · approximated · 2-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 2-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 2-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 2-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 2-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 2-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[7] · unique-value-class · preserved · 2-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol · symbol · approximated · 2-indeterminate · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 2-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 2-indeterminate · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 2-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 2-indeterminate · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 2-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[8] · unique-value-class · preserved · 2-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol · symbol · approximated · 2-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 2-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 2-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 2-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 2-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 2-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[9] · unique-value-class · preserved · 3-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol · symbol · approximated · 3-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 3-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 3-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 3-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 3-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 3-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[10] · unique-value-class · preserved · 3-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol · symbol · approximated · 3-indeterminate · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 3-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 3-indeterminate · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 3-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 3-indeterminate · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 3-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[11] · unique-value-class · preserved · 3-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol · symbol · approximated · 3-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 3-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 3-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 3-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 3-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 3-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[12] · unique-value-class · preserved · 4-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol · symbol · approximated · 4-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 4-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 4-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 4-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 4-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 4-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[13] · unique-value-class · preserved · 4-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol · symbol · approximated · 4-indeterminate · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 4-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 4-indeterminate · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 4-indeterminate
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 4-indeterminate · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 4-indeterminate · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[14] · unique-value-class · preserved · 4-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol · symbol · approximated · 4-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 4-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 4-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 4-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 4-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 4-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[15] · unique-value-class · preserved · 5-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol · symbol · approximated · 5-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 5-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 5-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 5-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 5-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 5-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[16] · unique-value-class · preserved · 5-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol · symbol · approximated · 5-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 5-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 5-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 5-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 5-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 5-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[17] · unique-value-class · preserved · 6-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol · symbol · approximated · 6-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 6-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 6-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 6-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 6-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 6-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[18] · unique-value-class · preserved · 7-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol · symbol · approximated · 7-against-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 7-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 7-against-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 7-against-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 7-against-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 7-against-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[19] · unique-value-class · preserved · 7-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol · symbol · approximated · 7-with-digitized-direcction · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0] · symbol-layer · approximated · 7-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0].symbol · symbol · approximated · 7-with-digitized-direcction · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0] · symbol-layer · preserved · 7-with-digitized-direcction
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0].markerPlacement · placement · approximated · 7-with-digitized-direcction · Confirm placement against native geometry
+- layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[1] · symbol-layer · approximated · 7-with-digitized-direcction · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.defaultSymbol.symbol · symbol · approximated · all-other-values · Native symbol details and composition retained in source
+- layerDefinitions[0].renderer.defaultSymbol.symbol.symbolLayers[0] · symbol-layer · approximated · all-other-values · Native geometry, drawing order or additional layer properties require the source symbol
+- layerDefinitions[0].renderer.colorRamp · colorRamp · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values · Native CIM colorRamp
+- layerDefinitions[0].labelClasses[0] · label-class · externalized · class-1 · Native label placement, priority and expression
+- layerDefinitions[0].labelClasses[0].textSymbol.symbol · symbol · approximated · class-1 · Native symbol details and composition retained in source
+- layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol · symbol · approximated · class-1 · Native sub-symbol is retained in its parent coordinate space
+- layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol.symbolLayers[0] · symbol-layer · preserved · class-1
+- layerDefinitions[0].labelClasses[0].textSymbol.symbol.billboardMode3D · billboardMode3D · externalized · class-1 · Native CIM billboardMode3D
+- layerDefinitions[0].labelClasses[0].maplexLabelPlacementProperties · maplexLabelPlacementProperties · externalized · class-1 · Native CIM maplexLabelPlacementProperties
+- layerDefinitions[0].labelClasses[0].standardLabelPlacementProperties · standardLabelPlacementProperties · externalized · class-1 · Native CIM standardLabelPlacementProperties
+- layerDefinitions[0].labelClasses[0].priority · priority · externalized · class-1 · Native CIM priority
+- layerDefinitions[0].layer3DProperties · layer3DProperties · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1 · Native CIM layer3DProperties
+- layerDefinitions[0].layerElevation · layerElevation · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1 · Native CIM layerElevation
+- layerDefinitions[0].featureBlendingMode · featureBlendingMode · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1 · Native CIM featureBlendingMode
+- layerDefinitions[0].labelVisibility · labelVisibility · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1 · Native CIM labelVisibility
+- layerDefinitions[0].visibility · visibility · externalized · null-against-digitized-direcction, null-indeterminate, null-with-digitized-direcction, 1-against-digitized-direcction, 1-indeterminate, 1-with-digitized-direcction, 2-against-digitized-direcction, 2-indeterminate, 2-with-digitized-direcction, 3-against-digitized-direcction, 3-indeterminate, 3-with-digitized-direcction, 4-against-digitized-direcction, 4-indeterminate, 4-with-digitized-direcction, 5-against-digitized-direcction, 5-with-digitized-direcction, 6-with-digitized-direcction, 7-against-digitized-direcction, 7-with-digitized-direcction, all-other-values, class-1 · Native CIM visibility
+- layers · document-property · externalized · Native document references and order
+
+## skipped
+- 无
+
+## statistics
+- Elements: 22; colors: 42; skipped: 0
+
+## scaleHints
+- 无
+
+## notes
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.null-indeterminate-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.null-indeterminate-spacing; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.null-indeterminate-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.null-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.null-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.null-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.null-indeterminate-strokecolor and colors.null-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.null-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.1-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.1-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.1-against-digitized-direcction-color and colors.1-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-against-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-indeterminate-size and sizes.1-indeterminate-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.1-indeterminate-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.1-indeterminate-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.1-against-digitized-direcction-color and colors.1-indeterminate-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-indeterminate-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.1-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.1-against-digitized-direcction-color and colors.1-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.1-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.1-against-digitized-direcction-color and colors.1-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.1-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.2-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.2-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.2-against-digitized-direcction-color and colors.2-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-against-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-indeterminate-size and sizes.2-indeterminate-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.2-indeterminate-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.2-indeterminate-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.2-against-digitized-direcction-color and colors.2-indeterminate-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-indeterminate-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.2-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.2-against-digitized-direcction-color and colors.2-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.2-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.2-against-digitized-direcction-color and colors.2-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.2-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.3-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.3-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.3-against-digitized-direcction-color and colors.3-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-against-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-indeterminate-size and sizes.3-indeterminate-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.3-indeterminate-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.3-indeterminate-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.3-against-digitized-direcction-color and colors.3-indeterminate-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-indeterminate-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.3-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.3-against-digitized-direcction-color and colors.3-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.3-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.3-against-digitized-direcction-color and colors.3-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.3-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.4-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.4-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.4-against-digitized-direcction-color and colors.4-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-against-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-indeterminate-size and sizes.4-indeterminate-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.4-indeterminate-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.4-indeterminate-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.4-against-digitized-direcction-color and colors.4-indeterminate-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-indeterminate-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.4-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.4-against-digitized-direcction-color and colors.4-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.4-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.4-against-digitized-direcction-color and colors.4-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.4-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.5-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.5-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.5-against-digitized-direcction-color and colors.5-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.5-against-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.5-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.5-against-digitized-direcction-color and colors.5-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.5-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.5-against-digitized-direcction-color and colors.5-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.5-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.6-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.6-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.6-with-digitized-direcction-color and colors.6-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.null-against-digitized-direcction-strokewidth and widths.6-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.7-against-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.7-against-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.7-against-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.7-against-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: sizes.null-against-digitized-direcction-size and sizes.7-with-digitized-direcction-size; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.7-with-digitized-direcction-color; confirm design semantics before merging.
+- Shared-value candidate: spacing.null-against-digitized-direcction-spacing and spacing.7-with-digitized-direcction-spacing; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.7-with-digitized-direcction-strokecolor; confirm design semantics before merging.
+- Shared-value candidate: widths.7-against-digitized-direcction-strokewidth and widths.7-with-digitized-direcction-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: widths.7-against-digitized-direcction-strokewidth and widths.all-other-values-strokewidth; confirm design semantics before merging.
+- Shared-value candidate: colors.null-against-digitized-direcction-color and colors.class-1-color; confirm design semantics before merging.
+- Shared-value candidate: widths.7-against-digitized-direcction-strokewidth and widths.class-1-halowidth; confirm design semantics before merging.
+- Extracted 22 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics.
+
+## datasources
+- lyrx/Flow and Propagation - Lines: layerDefinitions[0].featureTable.dataConnection (CIMStandardDataConnection)
+
+## bindings
+- lyrx/<Null>,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["<Null>","Against Digitized Direcction"] → null-against-digitized-direcction
+- lyrx/<Null>,Indeterminate [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["<Null>","Indeterminate"] → null-indeterminate
+- lyrx/<Null>,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["<Null>","With Digitized Direcction"] → null-with-digitized-direcction
+- lyrx/1,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["1","Against Digitized Direcction"] → 1-against-digitized-direcction
+- lyrx/1,Indeterminate [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["1","Indeterminate"] → 1-indeterminate
+- lyrx/1,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["1","With Digitized Direcction"] → 1-with-digitized-direcction
+- lyrx/2,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["2","Against Digitized Direcction"] → 2-against-digitized-direcction
+- lyrx/2,Indeterminate [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["2","Indeterminate"] → 2-indeterminate
+- lyrx/2,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["2","With Digitized Direcction"] → 2-with-digitized-direcction
+- lyrx/3,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["3","Against Digitized Direcction"] → 3-against-digitized-direcction
+- lyrx/3,Indeterminate [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["3","Indeterminate"] → 3-indeterminate
+- lyrx/3,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["3","With Digitized Direcction"] → 3-with-digitized-direcction
+- lyrx/4,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["4","Against Digitized Direcction"] → 4-against-digitized-direcction
+- lyrx/4,Indeterminate [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["4","Indeterminate"] → 4-indeterminate
+- lyrx/4,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["4","With Digitized Direcction"] → 4-with-digitized-direcction
+- lyrx/5,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["5","Against Digitized Direcction"] → 5-against-digitized-direcction
+- lyrx/5,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["5","With Digitized Direcction"] → 5-with-digitized-direcction
+- lyrx/6,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["6","With Digitized Direcction"] → 6-with-digitized-direcction
+- lyrx/7,Against Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["7","Against Digitized Direcction"] → 7-against-digitized-direcction
+- lyrx/7,With Digitized Direcction [field-ref]: ["PropagatedValue","SubnetworkFlow"] = ["7","With Digitized Direcction"] → 7-with-digitized-direcction
+- lyrx/<all other values> [field-ref]: All other values → all-other-values
+- lyrx/Class 1 [field-ref]: $feature.PropagatedValue → class-1
+
+## unresolved
+- target tile source url/type: 如需使用瓦片，请另行确认目标数据源
+- crs/tiling: 核对目标坐标参考与切片方案
+- glyphs: 核对目标字体供给
+- sprites: 核对目标图标资源
+
+## 下一步：Agent 补写清单
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[3].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[4].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[5].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[6].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[7].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[8].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[9].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[10].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[11].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[12].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[13].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[14].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[15].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[16].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[17].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[18].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0].symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[0].markerPlacement (approximated)
+- 核对来源：layerDefinitions[0].renderer.groups[0].classes[19].symbol.symbol.symbolLayers[1] (approximated)
+- 核对来源：layerDefinitions[0].renderer.defaultSymbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].renderer.defaultSymbol.symbol.symbolLayers[0] (approximated)
+- 核对来源：layerDefinitions[0].labelClasses[0].textSymbol.symbol (approximated)
+- 核对来源：layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol (approximated)
+- 补写 binding 分诊：<Null>,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["<Null>","Against Digitized Direcction"]
+- 补写 binding 分诊：<Null>,Indeterminate+["PropagatedValue","SubnetworkFlow"] = ["<Null>","Indeterminate"]
+- 补写 binding 分诊：<Null>,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["<Null>","With Digitized Direcction"]
+- 补写 binding 分诊：1,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["1","Against Digitized Direcction"]
+- 补写 binding 分诊：1,Indeterminate+["PropagatedValue","SubnetworkFlow"] = ["1","Indeterminate"]
+- 补写 binding 分诊：1,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["1","With Digitized Direcction"]
+- 补写 binding 分诊：2,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["2","Against Digitized Direcction"]
+- 补写 binding 分诊：2,Indeterminate+["PropagatedValue","SubnetworkFlow"] = ["2","Indeterminate"]
+- 补写 binding 分诊：2,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["2","With Digitized Direcction"]
+- 补写 binding 分诊：3,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["3","Against Digitized Direcction"]
+- 补写 binding 分诊：3,Indeterminate+["PropagatedValue","SubnetworkFlow"] = ["3","Indeterminate"]
+- 补写 binding 分诊：3,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["3","With Digitized Direcction"]
+- 补写 binding 分诊：4,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["4","Against Digitized Direcction"]
+- 补写 binding 分诊：4,Indeterminate+["PropagatedValue","SubnetworkFlow"] = ["4","Indeterminate"]
+- 补写 binding 分诊：4,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["4","With Digitized Direcction"]
+- 补写 binding 分诊：5,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["5","Against Digitized Direcction"]
+- 补写 binding 分诊：5,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["5","With Digitized Direcction"]
+- 补写 binding 分诊：6,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["6","With Digitized Direcction"]
+- 补写 binding 分诊：7,Against Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["7","Against Digitized Direcction"]
+- 补写 binding 分诊：7,With Digitized Direcction+["PropagatedValue","SubnetworkFlow"] = ["7","With Digitized Direcction"]
+- 补写 binding 分诊：<all other values>+All other values
+- 补写 binding 分诊：Class 1+$feature.PropagatedValue
+- 补写未决项：target tile source url/type
+- 补写未决项：crs/tiling
+- 补写未决项：glyphs
+- 补写未决项：sprites

@@ -1,0 +1,204 @@
+[
+  {
+    "id": "R01",
+    "problem": false,
+    "observed": {
+      "repeated": {
+        "added": [],
+        "removed": [],
+        "modified": [
+          "Custom"
+        ]
+      },
+      "empty": {
+        "added": [],
+        "removed": [],
+        "modified": [
+          "$.custom"
+        ]
+      }
+    }
+  },
+  {
+    "id": "R02",
+    "problem": false,
+    "observed": {
+      "sections": [
+        "Overview",
+        "Overview"
+      ],
+      "valid": false,
+      "omittedConflictValid": false
+    }
+  },
+  {
+    "id": "R03",
+    "problem": false,
+    "observed": {
+      "symbols": [
+        "unnamed-rule",
+        "unnamed-rule-2"
+      ],
+      "bindings": [
+        {
+          "source": "sld",
+          "layer": "Unnamed rule",
+          "kind": "filter",
+          "expression": "PropertyIsEqualTo(PropertyName(kind) Literal(river))",
+          "symbolRef": "unnamed-rule"
+        },
+        {
+          "source": "sld",
+          "layer": "Unnamed rule",
+          "kind": "filter",
+          "expression": "PropertyIsEqualTo(PropertyName(kind) Literal(road))",
+          "symbolRef": "unnamed-rule-2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "R04",
+    "problem": false,
+    "observed": {
+      "injected": {
+        "layers": [
+          "land",
+          "poi"
+        ],
+        "requested": 10,
+        "decoded": 10,
+        "stopReason": "structure-stable",
+        "unresolved": []
+      },
+      "local": {
+        "available": 18,
+        "layers": [
+          "land",
+          "poi"
+        ],
+        "requested": 10,
+        "decoded": 10,
+        "stopReason": "structure-stable",
+        "observedZooms": [
+          4,
+          12
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "id": "R05",
+    "problem": false,
+    "observed": {
+      "blockQuoteValid": true,
+      "codeSpanValid": true
+    }
+  },
+  {
+    "id": "R06",
+    "problem": false,
+    "observed": {
+      "omittedValid": true,
+      "duplicateValid": false,
+      "invisibleValid": false
+    }
+  },
+  {
+    "id": "R07",
+    "problem": false,
+    "observed": {
+      "blockValid": false,
+      "flowValid": true,
+      "endMarkerValid": false
+    }
+  },
+  {
+    "id": "R08",
+    "problem": false,
+    "observed": {
+      "valid": false,
+      "marker": "{colors.ink}\n"
+    }
+  },
+  {
+    "id": "R09",
+    "problem": false,
+    "observed": {
+      "accepted": []
+    }
+  },
+  {
+    "id": "R10",
+    "problem": false,
+    "observed": {
+      "stdin": {
+        "status": 2,
+        "replacement": false
+      },
+      "disk": {
+        "status": 2,
+        "replacement": false
+      }
+    }
+  },
+  {
+    "id": "R11",
+    "problem": false,
+    "observed": {}
+  },
+  {
+    "id": "R12",
+    "problem": false,
+    "observed": {
+      "sampling": {
+        "requested": 1,
+        "decoded": 1,
+        "empty": 1,
+        "failed": 0,
+        "bytes": 0,
+        "coordinates": [
+          {
+            "z": 0,
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "stopReason": "candidates-exhausted"
+      },
+      "unresolved": [
+        {
+          "code": "zoom-unobserved",
+          "location": "#/tiles/0",
+          "message": "No sampled features were observed at zoom 0.",
+          "evidence": [
+            {
+              "kind": "tile-sampled",
+              "input": "./tiles/{z}/{x}/{y}.pbf",
+              "location": "#/tiles/0",
+              "observedAt": "2026-08-29T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "R13",
+    "problem": false,
+    "observed": []
+  },
+  {
+    "id": "R14",
+    "problem": false,
+    "observed": [
+      "radius"
+    ]
+  },
+  {
+    "id": "R15",
+    "problem": false,
+    "observed": []
+  }
+]

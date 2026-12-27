@@ -1,0 +1,8 @@
+ts	phase	decision	why	evidence	result
+2026-12-27T04:44:37.903800+00:00	scope	先保存原始源文件和诊断。	上轮未提交的导入变更需要保留，告警范围按上一轮命令。	.audit/ox589/base.json, src/, tests/	原配置 229 个规则，39 文件，30 个文件共 589 条警告。GitNexus 落后 2 个提交且未收录适配器。
+2026-12-27T04:44:37.906065+00:00	changes	分三个隔离副本处理 6 个适配器，主副本重构符号、发射器、命令行及测试。	保留分类与视觉语义及 runCli 的 Promise 返回。	 .audit/ox589/lead.json, current.json	31 个文件按修改前内容检查后回填，39 个文件零告警、零错误。
+2026-12-27T04:44:37.906068+00:00	timeout	限定子进程集成用例 30 秒、单进程 25 秒，运行错误立即上抛。	先前默认 5 秒超时发生在连续启动 node、pnpm 和 bash 的测试。	 .audit/gis-fix/{check-isolated,final-default,check-retry}.log, .audit/ox589/check1.log	初次默认 pnpm check 240+154+120+8 通过，打包通过。此时工作流测试仍是原先的异步版本。
+2026-12-27T04:44:37.906070+00:00	workflow	覆盖修改的工作流测试，复用每个 YAML 解析结果。	扩展到这次变动的 42 文件，新增范围发现该测试内原有 43 条。	.audit/ox589/{pre-workflow.ts,combined.json,oldscope.json}	同步文件夹夹具与子进程，保持原断言。42 文件 0 条，先前单独检查的 28 文件也为 0。
+2026-12-27T04:45:32.500Z	replay	完整回放 32 个样本并逐个比较文件。	复核 589 条告警修复前后的导入行为。	.audit/ox589/compare.py, compared.json, replay.log, .audit/gis/after-dYJqp0/results.json	32/32 通过。30 份草稿与 64 份报告，94 份均与上轮 after-9tF7ws 逐字节一致。
+2026-12-27T04:48:09.230Z	correction	缩小第 2 行索引结论并补第 5、6 行证据。	独立复核指出旧诊断文件由最终检查覆盖。	04:31:45 UTC GitNexus 未找到 parseLyrx 和 parseQgis，不能推及所有符号。04:39:44 和 04:40:06 工具输出显示 workflows.test.ts 43 条。	.audit/ox589/replay-result.log 记录 verify.py 独立复跑 32/32，compare.py 只负责比较 94 个文件。
+2026-12-27T04:49:44.262Z	final	在工作流测试最终修改后运行默认 pnpm check。	确认无需调用方修改参数或环境。	.audit/ox589/check2.log	退出码 0，240+154+120+8 通过，打包完整。

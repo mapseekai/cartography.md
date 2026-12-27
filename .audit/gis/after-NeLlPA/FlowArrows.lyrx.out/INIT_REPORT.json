@@ -1,0 +1,979 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "FlowArrows.lyrx",
+    "sha256": "2cce2f2da11856e5a224392a298b0f4c53e0aec7e1dd192828accb87e94a2310",
+    "file": "FlowArrows.lyrx"
+  },
+  "inventory": [
+    {
+      "path": "layerDefinitions[0]",
+      "kind": "layer",
+      "status": "externalized",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "FlowArrows",
+        "visibility": false,
+        "scaleSymbols": true,
+        "blendingMode": "Alpha",
+        "featureBlendingMode": "Alpha",
+        "displayFiltersType": "ByScale",
+        "serviceLayerID": -1
+      },
+      "reason": "Layer hidden in source; configured symbols retained for reuse",
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer",
+      "kind": "renderer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMUniqueValueRenderer",
+        "useDefaultSymbol": true,
+        "isDefaultSymbolVisible": true,
+        "defaultLabel": "<all other values>",
+        "fields": [
+          "SubnetworkFlow"
+        ]
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0]",
+      "kind": "group",
+      "status": "preserved",
+      "metadata": {
+        "heading": "CalculatedFlow"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0]",
+      "kind": "unique-value-class",
+      "status": "preserved",
+      "metadata": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[0]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "With Digitized Direcction"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "With Digitized Direcction"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMCharacterMarker",
+        "enable": true,
+        "size": 10,
+        "characterIndex": 68,
+        "fontFamilyName": "ESRI Arrowhead",
+        "fontStyleName": "Regular",
+        "anchorPointUnits": "Relative",
+        "markerPlacement": {
+          "type": "CIMMarkerPlacementAtRatioPositions",
+          "placePerPart": true,
+          "angleToLine": true,
+          "flipFirst": false,
+          "positionArray": [
+            0.5
+          ]
+        }
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 0.5,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 4,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#000000"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[0].markerPlacement",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native marker placement",
+      "metadata": {
+        "type": "CIMMarkerPlacementAtRatioPositions",
+        "angleToLine": true
+      },
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[0].symbol.symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 1,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 10,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "with-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1]",
+      "kind": "unique-value-class",
+      "status": "preserved",
+      "metadata": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[1]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "Against Digitized Direcction"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "Against Digitized Direcction"
+      },
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMCharacterMarker",
+        "enable": true,
+        "size": 10,
+        "rotation": 180,
+        "characterIndex": 68,
+        "fontFamilyName": "ESRI Arrowhead",
+        "fontStyleName": "Regular",
+        "anchorPointUnits": "Relative",
+        "markerPlacement": {
+          "type": "CIMMarkerPlacementAtRatioPositions",
+          "placePerPart": true,
+          "angleToLine": true,
+          "flipFirst": false,
+          "positionArray": [
+            0.5
+          ]
+        }
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 0.5,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 4,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#000000"
+      },
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[0].markerPlacement",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native marker placement",
+      "metadata": {
+        "type": "CIMMarkerPlacementAtRatioPositions",
+        "angleToLine": true
+      },
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[1].symbol.symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 1,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 10,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "against-digitized-direcction"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2]",
+      "kind": "unique-value-class",
+      "status": "preserved",
+      "metadata": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[2]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "Indeterminate"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "Indeterminate"
+      },
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMVectorMarker",
+        "enable": true,
+        "size": 6,
+        "anchorPointUnits": "Relative",
+        "frame": {
+          "xmin": -5,
+          "ymin": -5,
+          "xmax": 5,
+          "ymax": 5
+        },
+        "markerPlacement": {
+          "type": "CIMMarkerPlacementAlongLineSameSize",
+          "placePerPart": true,
+          "angleToLine": true,
+          "endings": "WithHalfGap",
+          "placementTemplate": [
+            60
+          ]
+        }
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerGraphics[0].geometry",
+      "kind": "marker-geometry",
+      "status": "externalized",
+      "reason": "Native marker geometry and frame",
+      "metadata": {
+        "parts": [
+          "curveRings"
+        ]
+      },
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerGraphics[0].symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerGraphics[0].symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 0.5,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 4,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerGraphics[0].symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#cccccc"
+      },
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[0].markerPlacement",
+      "kind": "placement",
+      "status": "externalized",
+      "reason": "Native marker placement",
+      "metadata": {
+        "type": "CIMMarkerPlacementAlongLineSameSize",
+        "angleToLine": true,
+        "endings": "WithHalfGap",
+        "placementTemplate": [
+          60
+        ]
+      },
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.groups[0].classes[2].symbol.symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 2,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 10,
+        "color": "#cccccc"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "indeterminate"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.defaultSymbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "all-other-values"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.defaultSymbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 1,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 10,
+        "color": "#828282"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "all-other-values"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.colorRamp",
+      "kind": "colorRamp",
+      "status": "externalized",
+      "reason": "Native CIM colorRamp",
+      "metadata": {
+        "type": "CIMRandomHSVColorRamp"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0]",
+      "kind": "label-class",
+      "status": "externalized",
+      "metadata": {
+        "name": "Class 1",
+        "visibility": true,
+        "expressionEngine": "Arcade",
+        "featuresToLabel": "AllVisibleFeatures",
+        "priority": -1,
+        "useCodedValue": true,
+        "expression": "$feature.ExportName"
+      },
+      "reason": "Native label placement, priority and expression",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMTextSymbol",
+        "fontFamilyName": "Tahoma",
+        "fontStyleName": "Regular",
+        "height": 10,
+        "haloSize": 1,
+        "horizontalAlignment": "Left",
+        "verticalAlignment": "Bottom",
+        "textCase": "Normal"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#000000"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.billboardMode3D",
+      "kind": "billboardMode3D",
+      "status": "externalized",
+      "reason": "Native CIM billboardMode3D",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].maplexLabelPlacementProperties",
+      "kind": "maplexLabelPlacementProperties",
+      "status": "externalized",
+      "reason": "Native CIM maplexLabelPlacementProperties",
+      "metadata": {
+        "type": "CIMMaplexLabelPlacementProperties",
+        "labelPriority": -1,
+        "linePlacementMethod": "OffsetStraightFromLine",
+        "pointPlacementMethod": "AroundPoint",
+        "polygonPlacementMethod": "CurvedInPolygon",
+        "primaryOffset": 1,
+        "primaryOffsetUnit": "Point",
+        "featureWeight": 0
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].standardLabelPlacementProperties",
+      "kind": "standardLabelPlacementProperties",
+      "status": "externalized",
+      "reason": "Native CIM standardLabelPlacementProperties",
+      "metadata": {
+        "type": "CIMStandardLabelPlacementProperties",
+        "pointPlacementMethod": "AroundPoint",
+        "polygonPlacementMethod": "AlwaysHorizontal",
+        "featureWeight": "None"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].priority",
+      "kind": "priority",
+      "status": "externalized",
+      "reason": "Native CIM priority",
+      "metadata": {},
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].symbolLayerDrawing",
+      "kind": "symbolLayerDrawing",
+      "status": "externalized",
+      "reason": "Native CIM symbolLayerDrawing",
+      "metadata": {
+        "type": "CIMSymbolLayerDrawing"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].layer3DProperties",
+      "kind": "layer3DProperties",
+      "status": "externalized",
+      "reason": "Native CIM layer3DProperties",
+      "metadata": {
+        "type": "CIM3DLayerProperties"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].layerElevation",
+      "kind": "layerElevation",
+      "status": "externalized",
+      "reason": "Native CIM layerElevation",
+      "metadata": {
+        "type": "CIMLayerElevationSurface"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].charts[0]",
+      "kind": "charts",
+      "status": "externalized",
+      "reason": "Native CIM charts",
+      "metadata": {
+        "type": "CIMChart",
+        "name": "Chart 1"
+      },
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].featureBlendingMode",
+      "kind": "featureBlendingMode",
+      "status": "externalized",
+      "reason": "Native CIM featureBlendingMode",
+      "metadata": {},
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].visibility",
+      "kind": "visibility",
+      "status": "externalized",
+      "reason": "Native CIM visibility",
+      "metadata": {},
+      "symbolRefs": [
+        "with-digitized-direcction",
+        "against-digitized-direcction",
+        "indeterminate",
+        "all-other-values",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layers",
+      "kind": "document-property",
+      "status": "externalized",
+      "reason": "Native document references and order"
+    },
+    {
+      "path": "binaryReferences",
+      "kind": "document-property",
+      "status": "externalized",
+      "reason": "Native document references and order"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "errors": []
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "identity": "layerDefinitions[0].featureTable.dataConnection",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "With Digitized Direcction",
+      "kind": "field-ref",
+      "expression": "[\"SubnetworkFlow\"] = [\"With Digitized Direcction\"]",
+      "condition": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[0]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "With Digitized Direcction"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "With Digitized Direcction"
+      },
+      "family": "FlowArrows",
+      "symbolRef": "with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Against Digitized Direcction",
+      "kind": "field-ref",
+      "expression": "[\"SubnetworkFlow\"] = [\"Against Digitized Direcction\"]",
+      "condition": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[1]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "Against Digitized Direcction"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "Against Digitized Direcction"
+      },
+      "family": "FlowArrows",
+      "symbolRef": "against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Indeterminate",
+      "kind": "field-ref",
+      "expression": "SubnetworkFlow = Indeterminate",
+      "condition": {
+        "path": "layerDefinitions[0].renderer.groups[0].classes[2]",
+        "fields": [
+          "SubnetworkFlow"
+        ],
+        "tuples": [
+          [
+            "Indeterminate"
+          ]
+        ],
+        "active": true,
+        "groupPath": "layerDefinitions[0].renderer.groups[0]",
+        "heading": "CalculatedFlow",
+        "visible": true,
+        "label": "Indeterminate"
+      },
+      "family": "FlowArrows",
+      "symbolRef": "indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "<all other values>",
+      "kind": "field-ref",
+      "expression": "All other values",
+      "condition": {
+        "path": "layerDefinitions[0].renderer.defaultSymbol",
+        "default": true,
+        "active": true,
+        "type": "CIMUniqueValueRenderer",
+        "useDefaultSymbol": true,
+        "isDefaultSymbolVisible": true,
+        "defaultLabel": "<all other values>",
+        "fields": [
+          "SubnetworkFlow"
+        ]
+      },
+      "family": "FlowArrows",
+      "symbolRef": "all-other-values"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Class 1",
+      "kind": "field-ref",
+      "expression": "$feature.ExportName",
+      "condition": {
+        "path": "layerDefinitions[0].labelClasses[0]",
+        "active": true,
+        "name": "Class 1",
+        "visibility": true,
+        "expressionEngine": "Arcade",
+        "featuresToLabel": "AllVisibleFeatures",
+        "priority": -1,
+        "useCodedValue": true,
+        "expression": "$feature.ExportName"
+      },
+      "family": "FlowArrows",
+      "symbolRef": "class-1"
+    },
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "kind": "filter",
+      "expression": "ExportName='Pressure Zone 3000'",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "kind": "filter",
+      "expression": "ExportName='Pressure Zone 3000'",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "kind": "filter",
+      "expression": "ExportName='Pressure Zone 3000'",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "kind": "filter",
+      "expression": "ExportName='Pressure Zone 3000'",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "all-other-values"
+    },
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "kind": "filter",
+      "expression": "ExportName='Pressure Zone 3000'",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "class-1"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.with-digitized-direcction-color and colors.with-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.with-digitized-direcction-size and sizes.against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.with-digitized-direcction-color and colors.against-digitized-direcction-color; confirm design semantics before merging.",
+    "Shared-value candidate: colors.with-digitized-direcction-color and colors.against-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.with-digitized-direcction-strokewidth and widths.against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: colors.with-digitized-direcction-color and colors.indeterminate-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.indeterminate-fillcolor and colors.indeterminate-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.with-digitized-direcction-strokewidth and widths.all-other-values-strokewidth; confirm design semantics before merging.",
+    "Shared-value candidate: colors.with-digitized-direcction-color and colors.class-1-color; confirm design semantics before merging.",
+    "Shared-value candidate: widths.with-digitized-direcction-strokewidth and widths.class-1-halowidth; confirm design semantics before merging.",
+    "Extracted 5 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 47,
+    "bindings": 10,
+    "elements": 5,
+    "colors": 9,
+    "skipped": 0
+  }
+}

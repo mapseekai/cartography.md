@@ -1,0 +1,579 @@
+{
+  "sha": "df5f40b3dcd9f7f7aac2b5e3273ac17e4da509c8",
+  "url": "https://api.github.com/repos/Esri/cim-spec/git/trees/df5f40b3dcd9f7f7aac2b5e3273ac17e4da509c8",
+  "tree": [
+    {
+      "path": "License.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d12730a9773c1c39832f2ddff55b5276618caa4f",
+      "size": 1322,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/d12730a9773c1c39832f2ddff55b5276618caa4f"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dac1fa4b65b97f3c429e3067fee7ae7c22336eb",
+      "size": 3962,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/9dac1fa4b65b97f3c429e3067fee7ae7c22336eb"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e1758bfeacc9ec34c614c44aa74932ed587f5b6",
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/trees/7e1758bfeacc9ec34c614c44aa74932ed587f5b6"
+    },
+    {
+      "path": "docs/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "dc63d0e5d2cc7e88ce1207148918b9f983d799bb",
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/trees/dc63d0e5d2cc7e88ce1207148918b9f983d799bb"
+    },
+    {
+      "path": "docs/images/campground.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06db5c39ee9cd3ed5eb19efda2227ec34645af09",
+      "size": 4363,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/06db5c39ee9cd3ed5eb19efda2227ec34645af09"
+    },
+    {
+      "path": "docs/images/highwayShield.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0aba39e33ecd4a71c3d15394b9f58a73ce004ea",
+      "size": 4081,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/f0aba39e33ecd4a71c3d15394b9f58a73ce004ea"
+    },
+    {
+      "path": "docs/images/pin.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cfa1c149d2b6552e3b442529297965c36467ea11",
+      "size": 3053,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/cfa1c149d2b6552e3b442529297965c36467ea11"
+    },
+    {
+      "path": "docs/v2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c673f28a602b66efa817f4c3279de704f2ff81dc",
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/trees/c673f28a602b66efa817f4c3279de704f2ff81dc"
+    },
+    {
+      "path": "docs/v2/CIMBusinessAnalyst.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "299c85be2d43556bdc3f7370d8f380877c976202",
+      "size": 10854,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/299c85be2d43556bdc3f7370d8f380877c976202"
+    },
+    {
+      "path": "docs/v2/CIMCharts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ef619f88b3c62415e3b660a35298d86462fb06a3",
+      "size": 66169,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/ef619f88b3c62415e3b660a35298d86462fb06a3"
+    },
+    {
+      "path": "docs/v2/CIMColor.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b924af6508cabf7a7d116df109b0342eb61f0fd2",
+      "size": 14566,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/b924af6508cabf7a7d116df109b0342eb61f0fd2"
+    },
+    {
+      "path": "docs/v2/CIMDataEngineeringView.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58e6c304764a9189b0d8da436d3917440fb7de64",
+      "size": 5455,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/58e6c304764a9189b0d8da436d3917440fb7de64"
+    },
+    {
+      "path": "docs/v2/CIMDocument.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7979926eba71bdcdc5ff9d423cde469be4a34e83",
+      "size": 32168,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/7979926eba71bdcdc5ff9d423cde469be4a34e83"
+    },
+    {
+      "path": "docs/v2/CIMEnumerations.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2d5f111e7f9dbe79419311d429553a80b4f93ba6",
+      "size": 8639,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/2d5f111e7f9dbe79419311d429553a80b4f93ba6"
+    },
+    {
+      "path": "docs/v2/CIMGALayer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e5a0d886cf97787e4fcc323810fa25dc1688e77",
+      "size": 8079,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/1e5a0d886cf97787e4fcc323810fa25dc1688e77"
+    },
+    {
+      "path": "docs/v2/CIMGraphics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be34bf98b178a2f6e088d5df7259f0ef82cd7e1c",
+      "size": 16711,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/be34bf98b178a2f6e088d5df7259f0ef82cd7e1c"
+    },
+    {
+      "path": "docs/v2/CIMImageLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d4bf302c02c11362c036131b721ab8c2a4705b3",
+      "size": 99874,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/8d4bf302c02c11362c036131b721ab8c2a4705b3"
+    },
+    {
+      "path": "docs/v2/CIMKnowledgeGraph.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00ded0c2c63b8ed0a81840a62f3eeeb7309c3a3f",
+      "size": 9287,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/00ded0c2c63b8ed0a81840a62f3eeeb7309c3a3f"
+    },
+    {
+      "path": "docs/v2/CIMLabelPlacement.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9d0de49b317260d7d29dbc56dde8c9bf69569d6",
+      "size": 40987,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/d9d0de49b317260d7d29dbc56dde8c9bf69569d6"
+    },
+    {
+      "path": "docs/v2/CIMLayer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "116de269392c1dc980ddb0a02960d4e904d3aaff",
+      "size": 33544,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/116de269392c1dc980ddb0a02960d4e904d3aaff"
+    },
+    {
+      "path": "docs/v2/CIMLayout.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7880bed9c8cb95a0fa0df517784d42ac057fe15c",
+      "size": 179789,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/7880bed9c8cb95a0fa0df517784d42ac057fe15c"
+    },
+    {
+      "path": "docs/v2/CIMLinkCharts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "65e94233b87672c89c1c46bb9487704a37b642de",
+      "size": 11009,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/65e94233b87672c89c1c46bb9487704a37b642de"
+    },
+    {
+      "path": "docs/v2/CIMMap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97a535929687278138e286444958cf510061d92b",
+      "size": 63624,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/97a535929687278138e286444958cf510061d92b"
+    },
+    {
+      "path": "docs/v2/CIMNetworkDiagrams.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4689bb0f3dd911f2c06db71df7193ad45ce1103",
+      "size": 10258,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/c4689bb0f3dd911f2c06db71df7193ad45ce1103"
+    },
+    {
+      "path": "docs/v2/CIMNetworkLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0883285a0d8a20bf74ba10f85a602f5bc3a679b9",
+      "size": 25872,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/0883285a0d8a20bf74ba10f85a602f5bc3a679b9"
+    },
+    {
+      "path": "docs/v2/CIMNumberFormat.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afdba93980f34a1ec2772ba0f619f880416cbbc7",
+      "size": 10901,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/afdba93980f34a1ec2772ba0f619f880416cbbc7"
+    },
+    {
+      "path": "docs/v2/CIMRenderers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a221000db72ce3e3ee42f4657daa3ccda8395d92",
+      "size": 42196,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/a221000db72ce3e3ee42f4657daa3ccda8395d92"
+    },
+    {
+      "path": "docs/v2/CIMSchematics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2584bec4f3f96c7891453d1a638bbd0d514ba9f",
+      "size": 14521,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/c2584bec4f3f96c7891453d1a638bbd0d514ba9f"
+    },
+    {
+      "path": "docs/v2/CIMServiceLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa881429adde395fbad7561ea9e0020cd7608b08",
+      "size": 64853,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/fa881429adde395fbad7561ea9e0020cd7608b08"
+    },
+    {
+      "path": "docs/v2/CIMSymbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "05d23564fab0fa2ff0833850a058e13d8b1bbc4f",
+      "size": 161744,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/05d23564fab0fa2ff0833850a058e13d8b1bbc4f"
+    },
+    {
+      "path": "docs/v2/CIMTerrainLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "420c8e5c8d04324347f0b628a37a3aa954d3e986",
+      "size": 53499,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/420c8e5c8d04324347f0b628a37a3aa954d3e986"
+    },
+    {
+      "path": "docs/v2/CIMTimelines.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5eb140c2a8a80c90ff61c9a14fb9b7c30518d414",
+      "size": 3425,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/5eb140c2a8a80c90ff61c9a14fb9b7c30518d414"
+    },
+    {
+      "path": "docs/v2/CIMVectorLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1faaa76451db9f4fe653291a34e974065c413774",
+      "size": 133274,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/1faaa76451db9f4fe653291a34e974065c413774"
+    },
+    {
+      "path": "docs/v2/Example-Symbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b50e0bc0a7aefbfcfd940c6bce4b5d49b5aaa7c7",
+      "size": 8023,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/b50e0bc0a7aefbfcfd940c6bce4b5d49b5aaa7c7"
+    },
+    {
+      "path": "docs/v2/ExternalReferences.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "824c2537a7ec0871f2dac0696aa468239503465c",
+      "size": 30503,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/824c2537a7ec0871f2dac0696aa468239503465c"
+    },
+    {
+      "path": "docs/v2/Overview-Symbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92230e76b61f708de75a12334094e13168e17fd4",
+      "size": 5338,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/92230e76b61f708de75a12334094e13168e17fd4"
+    },
+    {
+      "path": "docs/v2/Types.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df11f77c360f5cf223853b3155003fe02798fa2f",
+      "size": 81491,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/df11f77c360f5cf223853b3155003fe02798fa2f"
+    },
+    {
+      "path": "docs/v3",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7e6d275b19f2f9b72ce312184820c0eeaaf7519a",
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/trees/7e6d275b19f2f9b72ce312184820c0eeaaf7519a"
+    },
+    {
+      "path": "docs/v3/CIMBusinessAnalyst.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e31711f9698c422ea39475f21f8094ac50d1f097",
+      "size": 49446,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/e31711f9698c422ea39475f21f8094ac50d1f097"
+    },
+    {
+      "path": "docs/v3/CIMCharts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47b6e6424e7ccd8580b8f7d184f0be539195ff7a",
+      "size": 97585,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/47b6e6424e7ccd8580b8f7d184f0be539195ff7a"
+    },
+    {
+      "path": "docs/v3/CIMColor.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ce9c6332061dd9f70d15f76cdb90ffa907930df9",
+      "size": 18032,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/ce9c6332061dd9f70d15f76cdb90ffa907930df9"
+    },
+    {
+      "path": "docs/v3/CIMCore.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cb188e82f1788f3e03363de78cff2c686f23be2",
+      "size": 272,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/7cb188e82f1788f3e03363de78cff2c686f23be2"
+    },
+    {
+      "path": "docs/v3/CIMDataEngineeringView.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e669aba95f950778cd233e648c3adf8c6839fb5",
+      "size": 5742,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/8e669aba95f950778cd233e648c3adf8c6839fb5"
+    },
+    {
+      "path": "docs/v3/CIMDocument.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a057b0becfe03b2111c03fcf3ae08f27b6cf898d",
+      "size": 38119,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/a057b0becfe03b2111c03fcf3ae08f27b6cf898d"
+    },
+    {
+      "path": "docs/v3/CIMEffects.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "474b7d314179d87e97f857004c34409f7d8ad712",
+      "size": 14928,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/474b7d314179d87e97f857004c34409f7d8ad712"
+    },
+    {
+      "path": "docs/v3/CIMEnumerations.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f4cc81549a99e4ca830ed350a3c5130e931a92c7",
+      "size": 9663,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/f4cc81549a99e4ca830ed350a3c5130e931a92c7"
+    },
+    {
+      "path": "docs/v3/CIMFormInfo.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1bdbd807db32101cefd20e56c066177d08d16742",
+      "size": 29525,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/1bdbd807db32101cefd20e56c066177d08d16742"
+    },
+    {
+      "path": "docs/v3/CIMGALayer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e032e052276e2dee056849d3afd675abbff5e11d",
+      "size": 10006,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/e032e052276e2dee056849d3afd675abbff5e11d"
+    },
+    {
+      "path": "docs/v3/CIMGraphics.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "086982292a9c07578dd3586eab42221096a9dcbb",
+      "size": 17333,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/086982292a9c07578dd3586eab42221096a9dcbb"
+    },
+    {
+      "path": "docs/v3/CIMImageLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f34c4542a8b7f0fcc5d03862bc1a9b459f11ffc3",
+      "size": 123416,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/f34c4542a8b7f0fcc5d03862bc1a9b459f11ffc3"
+    },
+    {
+      "path": "docs/v3/CIMKnowledgeGraph.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7108aac3c67a8e07777d4034c0887909acc5d553",
+      "size": 98750,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/7108aac3c67a8e07777d4034c0887909acc5d553"
+    },
+    {
+      "path": "docs/v3/CIMLabelPlacement.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "914fde9b16c16afb2e5037922b50d75c15fc2aac",
+      "size": 42808,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/914fde9b16c16afb2e5037922b50d75c15fc2aac"
+    },
+    {
+      "path": "docs/v3/CIMLayer.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "712b923be1d247617739e5c8cdc69fd0440c9ee8",
+      "size": 53012,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/712b923be1d247617739e5c8cdc69fd0440c9ee8"
+    },
+    {
+      "path": "docs/v3/CIMLayout.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d9e97489bd595f1b44a192e48f56b81cc34442d",
+      "size": 232427,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/1d9e97489bd595f1b44a192e48f56b81cc34442d"
+    },
+    {
+      "path": "docs/v3/CIMLinkCharts.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db27e83bd97cd4e4329718977965e765ac6320f0",
+      "size": 19642,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/db27e83bd97cd4e4329718977965e765ac6320f0"
+    },
+    {
+      "path": "docs/v3/CIMMap.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4021fe5f424f39485dbc121168d241166484f004",
+      "size": 79371,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/4021fe5f424f39485dbc121168d241166484f004"
+    },
+    {
+      "path": "docs/v3/CIMNetworkDiagrams.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a93dd848e3382a255eb083333f782c33d3f808fe",
+      "size": 8450,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/a93dd848e3382a255eb083333f782c33d3f808fe"
+    },
+    {
+      "path": "docs/v3/CIMNetworkLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48a80b4ad4485278d5b4a08b259fa3e585eddae9",
+      "size": 38890,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/48a80b4ad4485278d5b4a08b259fa3e585eddae9"
+    },
+    {
+      "path": "docs/v3/CIMNumberFormat.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "afdba93980f34a1ec2772ba0f619f880416cbbc7",
+      "size": 10901,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/afdba93980f34a1ec2772ba0f619f880416cbbc7"
+    },
+    {
+      "path": "docs/v3/CIMPopup.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "950fe6113a6585e9c470e602559f2b3eafc668b6",
+      "size": 16368,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/950fe6113a6585e9c470e602559f2b3eafc668b6"
+    },
+    {
+      "path": "docs/v3/CIMPresentation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "646b28fb90750bc9edd4433869beb87c986cec3f",
+      "size": 13814,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/646b28fb90750bc9edd4433869beb87c986cec3f"
+    },
+    {
+      "path": "docs/v3/CIMRenderers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e95722012c595ebb32c6e54e0593d52f5e16beba",
+      "size": 58083,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/e95722012c595ebb32c6e54e0593d52f5e16beba"
+    },
+    {
+      "path": "docs/v3/CIMServiceLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3edfd08fb52a7ed3a78c5d0d3d66c2cfaad203f",
+      "size": 84784,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/b3edfd08fb52a7ed3a78c5d0d3d66c2cfaad203f"
+    },
+    {
+      "path": "docs/v3/CIMSimulation.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "786e3a876efa4b095f4c73c1701a17afa5078f9e",
+      "size": 20039,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/786e3a876efa4b095f4c73c1701a17afa5078f9e"
+    },
+    {
+      "path": "docs/v3/CIMSymbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d68d85ad66bb03e8ceedf5d51890efba528de380",
+      "size": 172594,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/d68d85ad66bb03e8ceedf5d51890efba528de380"
+    },
+    {
+      "path": "docs/v3/CIMTerrainLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3d1a8aa109c38c8d94c65308a8b3841c9db229b",
+      "size": 67531,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/c3d1a8aa109c38c8d94c65308a8b3841c9db229b"
+    },
+    {
+      "path": "docs/v3/CIMTimelines.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77a340b3f5bb8d724ccc4483d0e9c90e1da4b99d",
+      "size": 8688,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/77a340b3f5bb8d724ccc4483d0e9c90e1da4b99d"
+    },
+    {
+      "path": "docs/v3/CIMVectorLayers.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "905aaf6510cc2e0f23d3fa0ce36ed5a37bdaeef7",
+      "size": 211668,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/905aaf6510cc2e0f23d3fa0ce36ed5a37bdaeef7"
+    },
+    {
+      "path": "docs/v3/Example-Symbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c7f3657cefe06c9c2eb3a885a8b5721be583e71",
+      "size": 9563,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/5c7f3657cefe06c9c2eb3a885a8b5721be583e71"
+    },
+    {
+      "path": "docs/v3/ExternalReferences.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fbf07916273102644bfcb1b4e7a34027d497eac",
+      "size": 33107,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/4fbf07916273102644bfcb1b4e7a34027d497eac"
+    },
+    {
+      "path": "docs/v3/Overview-Symbols.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92230e76b61f708de75a12334094e13168e17fd4",
+      "size": 5338,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/92230e76b61f708de75a12334094e13168e17fd4"
+    },
+    {
+      "path": "docs/v3/Types.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c13dbd6f7a2ae368113420d7e4648c3b9678b34",
+      "size": 118395,
+      "url": "https://api.github.com/repos/Esri/cim-spec/git/blobs/4c13dbd6f7a2ae368113420d7e4648c3b9678b34"
+    }
+  ],
+  "truncated": false
+}

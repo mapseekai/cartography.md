@@ -1,0 +1,9 @@
+ts	phase	decision	why	evidence	result
+2026-12-27T02:11:58.965Z	scope	以 v0.4.2 的初始化草稿、两份报告、lint 和报告检查为证据。	一个有证据的静默缺失就能否定全覆盖。没有确定版本和对象全集，不计算覆盖百分比。	.audit/gis/brief.md, .agents/skills/cartography-init/SKILL.md, docs/adapter-contracts.md	区分设计可表达、仅报告、丢失和未核实。只读调研。
+2026-12-27T02:19:42.613Z	trace	分别核对实现、契约和官方格式。	GitNexus 没覆盖技能且索引滞后，使用标签对应源码。	5d62df3, src/adapters/{arcgis,cim,qgis}.ts, docs/spec.md §2, §9, CIMRenderers.md 250/1177, QGIS 3.44 qgsrulebasedrenderer.cpp 1176	两个独立检查均发现问题。QGIS 规则类型、CIM 字段不吻合。
+2026-12-27T02:19:43.773Z	samples	GitHub 连接器取样，目录和大文件用公开 API 与 raw 地址补足，计算 Git blob 核对。	仓库样例较简化。用源文件检查真实序列化，额外试两个未声明的 QML。	.audit/gis/sources.json, .audit/gis/{esripro,qgis,symbols}-tree.json	选取 11 个声明格式样例和 2 个 QML。Esri 模板 2916 行中 2407 个严格 JSON 点线面符号。不作全体推算。
+2026-12-27T02:19:44.180Z	probe	运行实际 runCli 并单独 lint 和 check-report，对照属性变体。	需要区分返回成功、信息损失和失败。	.audit/gis/probe.mjs, .audit/gis/probe-YIsQts/results.json, .audit/gis/first	28 个输入。4 份唯一值样例的 35 条绑定均出现 [object Object]。模板全跳过。规则 0 元素。Option 和复杂 QGZ 报错且没有报告。
+2026-12-27T02:19:45.192Z	test	在沙箱外复跑同一套初始化测试。	第一次沙箱中两个 pnpm 入口测试失败。	rtk proxy pnpm --filter @cartographymd/init-skill test, session 25158 then 55462	沙箱外 12 文件 69 项通过。这些检查不足以证明源语义完整。
+2026-12-27T02:20:18.971Z	rerun	用独立目录再次执行，比较 results.json。	排除残留文件影响。	.audit/gis/probe-B0cVXT/results.json 与 .audit/gis/probe-YIsQts/results.json	两次摘要一致。未启动原生 ArcGIS Pro 或 QGIS，不推断像素一致性。
+2026-12-27T02:24:58.661Z	audit	核对当前线程工具事件、独立复核和源计数，补充前面三行的证据范围。	RuleRenderer 只说具体样例。复查 3.44 代码，第 976 行构造、第 1176 行写入类型，故保留写入行引用。	https://api.qgis.org/api/3.44/qgsrulebasedrenderer_8cpp_source.html#l01176, .agents/skills/cartography-init/src/adapters/{arcgis,cim,qgis}.ts, .audit/gis/check.py	test_project_legend_rule.qgs 原样 0，改名后与仓库 RuleBased 均为 2。独立计数 1108+652+647=2407。28 项结果表与本地引用已核验。
+2026-12-27T02:24:58.815Z	report	本地保存详细矩阵与复现，既有审查页补充实测结论。	限定证据范围，未执行反向加载和渲染。	.audit/gis/coverage.md, https://app.notion.com/p/442509a6384981be90bbf89f762d1a68	Notion 已回读。被审查路径与标签无差异。未修改转换代码。

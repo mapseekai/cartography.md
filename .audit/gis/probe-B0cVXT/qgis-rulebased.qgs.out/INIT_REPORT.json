@@ -1,0 +1,69 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "qgis-rulebased.qgs",
+    "file": "qgis-rulebased.qgs"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:/data/roads.shp",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "主干道",
+      "kind": "field-override",
+      "expression": "\"lanes\" * 0.8",
+      "family": "roads",
+      "symbolRef": "element-1"
+    },
+    {
+      "source": "qgis",
+      "layer": "主干道",
+      "family": "roads",
+      "kind": "filter",
+      "expression": "\"highway\" = 'primary'",
+      "symbolRef": "element-1"
+    },
+    {
+      "source": "qgis",
+      "layer": "居住区道路",
+      "family": "roads",
+      "kind": "filter",
+      "expression": "\"highway\" = 'residential'",
+      "symbolRef": "element-2"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0
+  }
+}

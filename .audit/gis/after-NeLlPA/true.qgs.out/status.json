@@ -1,0 +1,28 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "preserved": 1,
+    "approximated": 7,
+    "externalized": 3
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 11,
+  "bindings": [
+    "\"lanes\" * 0.8",
+    "\"highway\" = 'primary'",
+    "\"highway\" = 'residential'"
+  ],
+  "elements": 2,
+  "colors": 2,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

@@ -1,0 +1,641 @@
+{
+  "@mapseekai/cartography.md": {
+    "id": "@mapseekai/cartography.md@0.4.1",
+    "name": "@mapseekai/cartography.md",
+    "version": "0.4.1",
+    "size": 85110,
+    "unpackedSize": 336910,
+    "shasum": "cb51a9defa555a4bf16801155ade5a55c64a39b7",
+    "integrity": "sha512-Xw+HmESmb0odDPKGIkKfd8J73wb7Nd6+wf3D02asUFc0telvqlSWqhs8rizt57DuvDbACveCu72xQ0g6SDgb7w==",
+    "filename": "mapseekai-cartography.md-0.4.1.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 11340,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 3405,
+        "mode": 420
+      },
+      {
+        "path": "dist/api.d.ts",
+        "size": 495,
+        "mode": 420
+      },
+      {
+        "path": "dist/api.d.ts.map",
+        "size": 455,
+        "mode": 420
+      },
+      {
+        "path": "dist/api.js",
+        "size": 414,
+        "mode": 420
+      },
+      {
+        "path": "dist/api.js.map",
+        "size": 403,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.d.ts",
+        "size": 64,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.d.ts.map",
+        "size": 84,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.js",
+        "size": 5380,
+        "mode": 420
+      },
+      {
+        "path": "dist/cli.js.map",
+        "size": 5546,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/diff.d.ts",
+        "size": 424,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/diff.d.ts.map",
+        "size": 121,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/diff.js",
+        "size": 954,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/diff.js.map",
+        "size": 1099,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/lint.d.ts",
+        "size": 640,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/lint.d.ts.map",
+        "size": 126,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/lint.js",
+        "size": 1625,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/lint.js.map",
+        "size": 1432,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/parse.d.ts",
+        "size": 288,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/parse.d.ts.map",
+        "size": 118,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/parse.js",
+        "size": 1060,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/parse.js.map",
+        "size": 1149,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/rules.d.ts",
+        "size": 137,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/rules.d.ts.map",
+        "size": 111,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/rules.js",
+        "size": 352,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/rules.js.map",
+        "size": 406,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/spec.d.ts",
+        "size": 260,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/spec.d.ts.map",
+        "size": 115,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/spec.js",
+        "size": 1476,
+        "mode": 420
+      },
+      {
+        "path": "dist/commands/spec.js.map",
+        "size": 1417,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/diff.d.ts",
+        "size": 284,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/diff.d.ts.map",
+        "size": 316,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/diff.js",
+        "size": 1962,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/diff.js.map",
+        "size": 2218,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/index.d.ts",
+        "size": 602,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/index.d.ts.map",
+        "size": 568,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/index.js",
+        "size": 2754,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/index.js.map",
+        "size": 3077,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rule-catalog.d.ts",
+        "size": 152,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rule-catalog.d.ts.map",
+        "size": 201,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rule-catalog.js",
+        "size": 4192,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rule-catalog.js.map",
+        "size": 2066,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/boundary.d.ts",
+        "size": 258,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/boundary.d.ts.map",
+        "size": 280,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/boundary.js",
+        "size": 2908,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/boundary.js.map",
+        "size": 2222,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/cartography.d.ts",
+        "size": 501,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/cartography.d.ts.map",
+        "size": 476,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/cartography.js",
+        "size": 11015,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/cartography.js.map",
+        "size": 9588,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/document.d.ts",
+        "size": 550,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/document.d.ts.map",
+        "size": 511,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/document.js",
+        "size": 8382,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/document.js.map",
+        "size": 7293,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/helpers.d.ts",
+        "size": 192,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/helpers.d.ts.map",
+        "size": 232,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/helpers.js",
+        "size": 276,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/helpers.js.map",
+        "size": 401,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/index.d.ts",
+        "size": 131,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/index.d.ts.map",
+        "size": 170,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/index.js",
+        "size": 129,
+        "mode": 420
+      },
+      {
+        "path": "dist/linter/rules/index.js.map",
+        "size": 168,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/index.d.ts",
+        "size": 68,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/index.d.ts.map",
+        "size": 118,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/index.js",
+        "size": 44,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/index.js.map",
+        "size": 95,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/types.d.ts",
+        "size": 2313,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/types.d.ts.map",
+        "size": 2425,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/types.js",
+        "size": 44,
+        "mode": 420
+      },
+      {
+        "path": "dist/model/types.js.map",
+        "size": 95,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/index.d.ts",
+        "size": 205,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/index.d.ts.map",
+        "size": 218,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/index.js",
+        "size": 203,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/index.js.map",
+        "size": 216,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/markdown.d.ts",
+        "size": 1172,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/markdown.d.ts.map",
+        "size": 512,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/markdown.js",
+        "size": 8903,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/markdown.js.map",
+        "size": 8877,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/parse.d.ts",
+        "size": 258,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/parse.d.ts.map",
+        "size": 275,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/parse.js",
+        "size": 9064,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/parse.js.map",
+        "size": 8166,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/sections.d.ts",
+        "size": 972,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/sections.d.ts.map",
+        "size": 449,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/sections.js",
+        "size": 2765,
+        "mode": 420
+      },
+      {
+        "path": "dist/parser/sections.js.map",
+        "size": 2003,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema-json/cartography-front-matter.schema.json",
+        "size": 18254,
+        "mode": 493
+      },
+      {
+        "path": "dist/schema/cartography.d.ts",
+        "size": 11688,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/cartography.d.ts.map",
+        "size": 1480,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/cartography.js",
+        "size": 6822,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/cartography.js.map",
+        "size": 6221,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/index.d.ts",
+        "size": 498,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/index.d.ts.map",
+        "size": 376,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/index.js",
+        "size": 360,
+        "mode": 420
+      },
+      {
+        "path": "dist/schema/index.js.map",
+        "size": 279,
+        "mode": 420
+      },
+      {
+        "path": "dist/spec.d.ts",
+        "size": 165,
+        "mode": 420
+      },
+      {
+        "path": "dist/spec.d.ts.map",
+        "size": 145,
+        "mode": 420
+      },
+      {
+        "path": "dist/spec.js",
+        "size": 771,
+        "mode": 420
+      },
+      {
+        "path": "dist/spec.js.map",
+        "size": 807,
+        "mode": 420
+      },
+      {
+        "path": "dist/spec.md",
+        "size": 97031,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/color.d.ts",
+        "size": 290,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/color.d.ts.map",
+        "size": 328,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/color.js",
+        "size": 840,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/color.js.map",
+        "size": 757,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/findings.d.ts",
+        "size": 254,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/findings.d.ts.map",
+        "size": 283,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/findings.js",
+        "size": 928,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/findings.js.map",
+        "size": 1130,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/index.d.ts",
+        "size": 530,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/index.d.ts.map",
+        "size": 454,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/index.js",
+        "size": 528,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/index.js.map",
+        "size": 452,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/io.d.ts",
+        "size": 473,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/io.d.ts.map",
+        "size": 459,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/io.js",
+        "size": 1867,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/io.js.map",
+        "size": 2153,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/object.d.ts",
+        "size": 2417,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/object.d.ts.map",
+        "size": 2110,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/object.js",
+        "size": 8490,
+        "mode": 420
+      },
+      {
+        "path": "dist/utils/object.js.map",
+        "size": 9940,
+        "mode": 420
+      },
+      {
+        "path": "dist/version.d.ts",
+        "size": 232,
+        "mode": 420
+      },
+      {
+        "path": "dist/version.d.ts.map",
+        "size": 178,
+        "mode": 420
+      },
+      {
+        "path": "dist/version.js",
+        "size": 214,
+        "mode": 420
+      },
+      {
+        "path": "dist/version.js.map",
+        "size": 196,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 2079,
+        "mode": 420
+      }
+    ],
+    "entryCount": 125,
+    "bundled": []
+  }
+}

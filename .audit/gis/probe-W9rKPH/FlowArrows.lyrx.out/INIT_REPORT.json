@@ -1,0 +1,72 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "FlowArrows.lyrx",
+    "file": "FlowArrows.lyrx"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "FlowArrows",
+      "identity": "DATABASE=C:\\Projects\\Default.gdb",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "With Digitized Direcction",
+      "family": "FlowArrows",
+      "kind": "field-ref",
+      "expression": "SubnetworkFlow = [object Object]",
+      "symbolRef": "with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Against Digitized Direcction",
+      "family": "FlowArrows",
+      "kind": "field-ref",
+      "expression": "SubnetworkFlow = [object Object]",
+      "symbolRef": "against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Indeterminate",
+      "family": "FlowArrows",
+      "kind": "field-ref",
+      "expression": "SubnetworkFlow = [object Object]",
+      "symbolRef": "indeterminate"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: sizes.with-digitized-direcction-size and sizes.against-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.with-digitized-direcction-strokecolor and colors.against-digitized-direcction-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.with-digitized-direcction-strokewidth and widths.against-digitized-direcction-strokewidth; confirm design semantics before merging.",
+    "Extracted 3 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 3,
+    "colors": 3,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "2x_template_label.qpt",
+    "sha256": "d727f36e6777f30fa3c8efd72f24f55da901b2e3b591d6af1b90aca4f3dba057",
+    "file": "2x_template_label.qpt"
+  },
+  "inventory": [
+    {
+      "path": "Composer/Composition/ComposerLabel[0]/text-style",
+      "kind": "text-style",
+      "status": "approximated",
+      "reason": "Native text shaping and placement require review",
+      "metadata": {
+        "fontFamily": "QGIS Vera Sans",
+        "fontSize": "13",
+        "fontSizeUnit": "Points",
+        "namedStyle": "Bold",
+        "textColor": "0,0,0"
+      },
+      "symbolRefs": [
+        "layout-composerlabel-1"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerLabel[0]",
+      "kind": "ComposerLabel",
+      "status": "approximated",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "active": true
+      },
+      "symbolRefs": [
+        "layout-composerlabel-1"
+      ]
+    },
+    {
+      "path": "Composer/Composition",
+      "kind": "layout",
+      "status": "externalized",
+      "reason": "布局、图例和纸张设置保留在原工程",
+      "symbolRefs": [
+        "layout-composerlabel-1"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 1 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 3,
+    "bindings": 0,
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

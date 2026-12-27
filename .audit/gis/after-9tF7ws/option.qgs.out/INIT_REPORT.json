@@ -1,0 +1,125 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "option.qgs",
+    "sha256": "11a93320b55e978b02e33de14f5abe8ad7243886916800c2e4104d0ef48a59c7",
+    "file": "option.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "roads",
+        "id": "l1",
+        "type": "vector",
+        "enabled": true,
+        "visible": true
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "preserved",
+      "reason": "Single symbol mapped directly",
+      "metadata": {
+        "type": "singleSymbol"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "preserved",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "preserved",
+      "reason": "Single active visual layer",
+      "metadata": {
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "reason": "Solid stroke color and width",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": true,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:l1",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 1 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 5,
+    "bindings": 0,
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

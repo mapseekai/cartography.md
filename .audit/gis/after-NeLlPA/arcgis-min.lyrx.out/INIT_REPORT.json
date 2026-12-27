@@ -1,0 +1,142 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "arcgis-min.lyrx",
+    "sha256": "23e9641cc18f0ced3900e0657d71589bd55a7b0a18c5109d918eb476cf0b767b",
+    "file": "arcgis-min.lyrx"
+  },
+  "inventory": [
+    {
+      "path": "layerDefinitions[0]",
+      "kind": "layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "roads"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer",
+      "kind": "renderer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSimpleRenderer"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "width": 1.5,
+        "capStyle": "Round",
+        "color": "#3388ff"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[1]",
+      "kind": "layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "water"
+      },
+      "symbolRefs": [
+        "water"
+      ]
+    },
+    {
+      "path": "layerDefinitions[1].renderer",
+      "kind": "renderer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSimpleRenderer"
+      },
+      "symbolRefs": [
+        "water"
+      ]
+    },
+    {
+      "path": "layerDefinitions[1].renderer.symbol.symbol",
+      "kind": "symbol",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "water"
+      ]
+    },
+    {
+      "path": "layerDefinitions[1].renderer.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "color": "#d8ecff"
+      },
+      "symbolRefs": [
+        "water"
+      ]
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "errors": []
+  },
+  "skipped": [],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 8,
+    "bindings": 0,
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0
+  }
+}

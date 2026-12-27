@@ -1,0 +1,178 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "stack.lyrx",
+    "sha256": "ca69363431636a90a83bfc8e71bb779d41c233e705b2118133a4f236de072595",
+    "file": "stack.lyrx"
+  },
+  "inventory": [
+    {
+      "path": "layerDefinitions[0]",
+      "kind": "layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "roads",
+        "minScale": 10000
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer",
+      "kind": "renderer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSimpleRenderer"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMLineSymbol"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 5,
+        "color": "rgba(51, 136, 255, 0.5)"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0].effects[0]",
+      "kind": "effect",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMGeometricEffectDashes",
+        "dashTemplate": [
+          4,
+          2
+        ]
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": false,
+        "width": 1,
+        "color": "rgba(51, 136, 255, 0.5)"
+      },
+      "reason": "Disabled symbol layer",
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0]",
+      "kind": "label-class",
+      "status": "externalized",
+      "metadata": {
+        "expression": "$feature.name"
+      },
+      "reason": "Native label placement, priority and expression",
+      "symbolRefs": []
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].symbol",
+      "kind": "symbol",
+      "status": "unsupported",
+      "metadata": {},
+      "reason": "Unsupported CIM symbol: unknown",
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [
+    {
+      "source": "lyrx",
+      "layer": "roads label 1",
+      "reason": "Unsupported CIM symbol: unknown"
+    }
+  ],
+  "datasources": [],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "roads label 1",
+      "kind": "field-ref",
+      "expression": "$feature.name",
+      "condition": {
+        "path": "layerDefinitions[0].labelClasses[0]",
+        "active": true,
+        "expression": "$feature.name"
+      },
+      "family": "roads"
+    },
+    {
+      "source": "lyrx",
+      "layer": "roads",
+      "kind": "filter",
+      "expression": "speed > 20",
+      "condition": {
+        "path": "layerDefinitions[0].featureTable.definitionExpression"
+      },
+      "symbolRef": "roads"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 1 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [
+    {
+      "fact": "layerDefinitions[0].minScale = 10000"
+    }
+  ],
+  "statistics": {
+    "records": 8,
+    "bindings": 2,
+    "elements": 1,
+    "colors": 1,
+    "skipped": 1
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

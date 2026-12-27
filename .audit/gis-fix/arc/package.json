@@ -1,0 +1,27 @@
+{
+  "name": "@cartographymd/init-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Generate a CARTOGRAPHY.md draft from existing map styles (style.json, QGIS, ArcGIS, SLD).",
+  "type": "module",
+  "imports": { "#src/*": "./src/*.ts" },
+  "engines": { "node": "^22.14.0 || >=23.6.0" },
+  "scripts": {
+    "init": "tsx scripts/init.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@mapseekai/cartography.md": "workspace:*",
+    "better-sqlite3": "^13.2.0",
+    "fast-xml-parser": "^5.12.2",
+    "fflate": "^0.8.4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

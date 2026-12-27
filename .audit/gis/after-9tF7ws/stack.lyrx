@@ -1,0 +1,68 @@
+{
+  "type": "CIMLayerDocument",
+  "layerDefinitions": [
+    {
+      "type": "CIMFeatureLayer",
+      "name": "roads",
+      "minScale": 10000,
+      "featureTable": {
+        "type": "CIMFeatureTable",
+        "definitionExpression": "speed > 20"
+      },
+      "labelClasses": [
+        {
+          "type": "CIMLabelClass",
+          "expression": "$feature.name"
+        }
+      ],
+      "renderer": {
+        "type": "CIMSimpleRenderer",
+        "symbol": {
+          "type": "CIMSymbolReference",
+          "symbol": {
+            "type": "CIMLineSymbol",
+            "symbolLayers": [
+              {
+                "type": "CIMSolidStroke",
+                "enable": true,
+                "width": 5,
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    51,
+                    136,
+                    255,
+                    50
+                  ]
+                },
+                "effects": [
+                  {
+                    "type": "CIMGeometricEffectDashes",
+                    "dashTemplate": [
+                      4,
+                      2
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "CIMSolidStroke",
+                "enable": false,
+                "width": 1,
+                "color": {
+                  "type": "CIMRGBColor",
+                  "values": [
+                    51,
+                    136,
+                    255,
+                    50
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

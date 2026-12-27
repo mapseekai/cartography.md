@@ -1,0 +1,23 @@
+{
+  "code": 1,
+  "dup": 0,
+  "status": {
+    "preserved": 1,
+    "unsupported": 1
+  },
+  "check": 1,
+  "valid": null,
+  "files": [
+    false,
+    true,
+    true
+  ],
+  "records": 2,
+  "bindings": [],
+  "elements": 0,
+  "colors": 0,
+  "skipped": 1,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

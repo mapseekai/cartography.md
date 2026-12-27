@@ -1,0 +1,255 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "2x_template_map.qpt",
+    "sha256": "9fa8de5f5dce70bedfda50526ec4d302fb0e64dd7e1fc5b973178ec14057d933",
+    "file": "2x_template_map.qpt"
+  },
+  "inventory": [
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]/lineStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "name": "",
+        "alpha": "1",
+        "type": "line",
+        "clip_to_extent": "1"
+      },
+      "symbolRefs": [
+        "layout-composermap-1"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]/lineStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleLine — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ],
+        "join": "round",
+        "cap": "round"
+      },
+      "symbolRefs": [
+        "layout-composermap-1"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]/lineStyle/symbol[0]/layer[1]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleLine — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleLine",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "capstyle",
+          "customdash",
+          "customdash_map_unit_scale",
+          "customdash_unit",
+          "draw_inside_polygon",
+          "joinstyle",
+          "line_color",
+          "line_style",
+          "line_width",
+          "line_width_unit",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "use_custom_dash",
+          "width_map_unit_scale"
+        ],
+        "join": "round",
+        "cap": "round"
+      },
+      "symbolRefs": [
+        "layout-composermap-1"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]/markerStyle/symbol[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "name": "",
+        "alpha": "1",
+        "type": "marker",
+        "clip_to_extent": "1"
+      },
+      "symbolRefs": [
+        "layout-composermap-1-2"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]/markerStyle/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "layout-composermap-1-2"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]/ComposerMapGrid[0]",
+      "kind": "grid",
+      "status": "externalized",
+      "reason": "地图格网参数和注记保留在原布局中",
+      "metadata": {
+        "offsetX": "0",
+        "topAnnotationDirection": "0",
+        "show": "1",
+        "uuid": "{f1c52bff-827e-4c0b-9d4a-8b6e005501bd}",
+        "leftFrameDivisions": "0",
+        "annotationFormat": "0",
+        "frameFillColor2": "0,0,0,255",
+        "rightFrameDivisions": "0",
+        "gridFrameSideFlags": "15",
+        "annotationFontColor": "209,35,35,255",
+        "blendMode": "0",
+        "offsetY": "0",
+        "leftAnnotationDisplay": "1",
+        "rightAnnotationPosition": "0",
+        "intervalY": "10",
+        "leftAnnotationPosition": "1",
+        "topAnnotationPosition": "1",
+        "rightAnnotationDisplay": "2",
+        "gridFrameWidth": "2",
+        "bottomFrameDivisions": "0",
+        "name": "Grid 1",
+        "annotationPrecision": "2",
+        "leftAnnotationDirection": "0",
+        "showAnnotation": "1",
+        "gridFrameStyle": "0",
+        "gridFramePenColor": "0,0,0,255",
+        "unit": "0",
+        "topAnnotationDisplay": "3",
+        "frameFillColor1": "255,255,255,255",
+        "intervalX": "10",
+        "bottomAnnotationDirection": "0",
+        "rightAnnotationDirection": "1",
+        "topFrameDivisions": "0",
+        "bottomAnnotationDisplay": "0",
+        "frameAnnotationDistance": "4",
+        "annotationExpression": "",
+        "gridFramePenThickness": "0.29999999999999999",
+        "bottomAnnotationPosition": "1",
+        "crossLength": "3",
+        "gridStyle": "0"
+      },
+      "symbolRefs": [
+        "layout-composermap-1",
+        "layout-composermap-1-2"
+      ]
+    },
+    {
+      "path": "Composer/Composition/ComposerMap[0]",
+      "kind": "ComposerMap",
+      "status": "approximated",
+      "reason": "页面坐标、分组、文字内容与绘制顺序保留在原生布局中",
+      "metadata": {
+        "active": true
+      },
+      "symbolRefs": [
+        "layout-composermap-1",
+        "layout-composermap-1-2"
+      ]
+    },
+    {
+      "path": "Composer/Composition",
+      "kind": "layout",
+      "status": "externalized",
+      "reason": "布局、图例和纸张设置保留在原工程",
+      "symbolRefs": [
+        "layout-composermap-1",
+        "layout-composermap-1-2"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.layout-composermap-1-2-fillcolor and colors.layout-composermap-1-2-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.layout-composermap-1-opacity and opacities.layout-composermap-1-2-opacity; confirm design semantics before merging.",
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 8,
+    "bindings": 0,
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

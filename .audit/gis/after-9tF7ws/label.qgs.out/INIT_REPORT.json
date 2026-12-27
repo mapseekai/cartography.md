@@ -1,0 +1,179 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "label.qgs",
+    "sha256": "f449509804fff8410e3e7b69bf4b7a686c2dd8e8bd3a128a084145b7e389bca3",
+    "file": "label.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "roads",
+        "id": "l1",
+        "type": "vector",
+        "enabled": true,
+        "visible": true
+      },
+      "symbolRefs": [
+        "roads",
+        "roads-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "preserved",
+      "reason": "Single symbol mapped directly",
+      "metadata": {
+        "type": "singleSymbol"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "preserved",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "preserved",
+      "reason": "Single active visual layer",
+      "metadata": {
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "reason": "Solid stroke color and width",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": true,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "roads"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]",
+      "kind": "labeling",
+      "status": "approximated",
+      "reason": "Label rules, native placement and collision behavior need review",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": [
+        "roads-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]",
+      "kind": "text-style",
+      "status": "approximated",
+      "reason": "Native text shaping and placement require review",
+      "metadata": {
+        "fieldName": "name",
+        "fontFamily": "Arial",
+        "fontSize": "12",
+        "fontSizeUnit": "Points"
+      },
+      "symbolRefs": [
+        "roads-2"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]/text-buffer",
+      "kind": "text-buffer",
+      "status": "approximated",
+      "reason": "Buffer units and enabled state tracked independently from font size",
+      "metadata": {
+        "bufferDraw": "1",
+        "bufferSize": "2",
+        "bufferColor": "255,255,255,255"
+      },
+      "symbolRefs": [
+        "roads-2"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:l1",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "kind": "field-ref",
+      "expression": "name",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/labeling[0]/settings[0]/text-style[0]",
+        "isExpression": false
+      },
+      "symbolRef": "roads-2"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 8,
+    "bindings": 1,
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

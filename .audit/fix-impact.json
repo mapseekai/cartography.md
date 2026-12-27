@@ -1,0 +1,865 @@
+{
+  "summary": {
+    "changed_count": 55,
+    "affected_count": 35,
+    "changed_files": 46,
+    "risk_level": "critical"
+  },
+  "changed_symbols": [
+    {
+      "id": "Section:README.md:L1:cartography.md",
+      "name": "cartography.md",
+      "type": "Section",
+      "filePath": "README.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:README.md:L188:Development and verification",
+      "name": "Development and verification",
+      "type": "Section",
+      "filePath": "README.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:README.zh-CN.md:L1:cartography.md",
+      "name": "cartography.md",
+      "type": "Section",
+      "filePath": "README.zh-CN.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:README.zh-CN.md:L186:仓库开发与验证",
+      "name": "仓库开发与验证",
+      "type": "Section",
+      "filePath": "README.zh-CN.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:docs/api.md:L1:TypeScript API",
+      "name": "TypeScript API",
+      "type": "Section",
+      "filePath": "docs/api.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:docs/api.md:L48:`parseCartography(source)`",
+      "name": "`parseCartography(source)`",
+      "type": "Section",
+      "filePath": "docs/api.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:docs/api.zh-CN.md:L1:TypeScript API",
+      "name": "TypeScript API",
+      "type": "Section",
+      "filePath": "docs/api.zh-CN.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Section:docs/api.zh-CN.md:L48:`parseCartography(source)`",
+      "name": "`parseCartography(source)`",
+      "type": "Section",
+      "filePath": "docs/api.zh-CN.md",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/scripts/check-package.mjs:packResults",
+      "name": "packResults",
+      "type": "Const",
+      "filePath": "packages/cli/scripts/check-package.mjs",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/scripts/check-package.mjs:publishableFiles",
+      "name": "publishableFiles",
+      "type": "Const",
+      "filePath": "packages/cli/scripts/check-package.mjs",
+      "change_type": "touched"
+    },
+    {
+      "id": "Method:packages/cli/src/commands/spec.ts:run#1",
+      "name": "run",
+      "type": "Method",
+      "filePath": "packages/cli/src/commands/spec.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/linter/diff.ts:compareRecords",
+      "name": "compareRecords",
+      "type": "Function",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/linter/diff.ts:compareRecords.added@9:4",
+      "name": "added",
+      "type": "Property",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/linter/diff.ts:compareRecords.removed@10:4",
+      "name": "removed",
+      "type": "Property",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/linter/diff.ts:compareRecords.modified@11:4",
+      "name": "modified",
+      "type": "Property",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/linter/diff.ts:sectionRecord",
+      "name": "sectionRecord",
+      "type": "Function",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/linter/diff.ts:diffCartography",
+      "name": "diffCartography",
+      "type": "Function",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/linter/diff.ts:diffCartography.findings@41:4",
+      "name": "findings",
+      "type": "Property",
+      "filePath": "packages/cli/src/linter/diff.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/src/linter/rule-catalog.ts:RULE_CATALOG",
+      "name": "RULE_CATALOG",
+      "type": "Const",
+      "filePath": "packages/cli/src/linter/rule-catalog.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/src/linter/rules/cartography.ts:unusedTokenRule",
+      "name": "unusedTokenRule",
+      "type": "Const",
+      "filePath": "packages/cli/src/linter/rules/cartography.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Method:packages/cli/src/linter/rules/cartography.ts:unusedTokenRule.run#1",
+      "name": "run",
+      "type": "Method",
+      "filePath": "packages/cli/src/linter/rules/cartography.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Interface:packages/cli/src/parser/markdown.ts:CommentState",
+      "name": "CommentState",
+      "type": "Interface",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/markdown.ts:maskHtmlComments",
+      "name": "maskHtmlComments",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/src/parser/markdown.ts:BLOCK_TAGS",
+      "name": "BLOCK_TAGS",
+      "type": "Const",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/markdown.ts:htmlBlockStart",
+      "name": "htmlBlockStart",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.closer@45:44",
+      "name": "closer",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.kind@45:25",
+      "name": "kind",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.kind@46:36",
+      "name": "kind",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.kind@47:43",
+      "name": "kind",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.kind@48:44",
+      "name": "kind",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:htmlBlockStart.kind@50:60",
+      "name": "kind",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/markdown.ts:htmlBlockEnds",
+      "name": "htmlBlockEnds",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/markdown.ts:maskMarkdownReferenceLiterals",
+      "name": "maskMarkdownReferenceLiterals",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Interface:packages/cli/src/parser/markdown.ts:ScannedHeading",
+      "name": "ScannedHeading",
+      "type": "Interface",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:ScannedHeading.heading",
+      "name": "heading",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:ScannedHeading.line",
+      "name": "line",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:ScannedHeading.body",
+      "name": "body",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/src/parser/markdown.ts:HEADING_PATTERN",
+      "name": "HEADING_PATTERN",
+      "type": "Const",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/markdown.ts:scanTopLevelSections",
+      "name": "scanTopLevelSections",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:scanTopLevelSections.fn@152:16.inComment@155:40",
+      "name": "inComment",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:scanTopLevelSections.fn@201:20.heading@204:6",
+      "name": "heading",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:scanTopLevelSections.fn@201:20.line@205:6",
+      "name": "line",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Property:packages/cli/src/parser/markdown.ts:scanTopLevelSections.fn@201:20.body@206:6",
+      "name": "body",
+      "type": "Property",
+      "filePath": "packages/cli/src/parser/markdown.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/parse.ts:checkYamlLines",
+      "name": "checkYamlLines",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/parse.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/parse.ts:checkYamlKeys",
+      "name": "checkYamlKeys",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/parse.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Method:packages/cli/src/parser/parse.ts:checkYamlKeys.Node@58:4#2",
+      "name": "Node",
+      "type": "Method",
+      "filePath": "packages/cli/src/parser/parse.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/parser/sections.ts:normalizeSectionText",
+      "name": "normalizeSectionText",
+      "type": "Function",
+      "filePath": "packages/cli/src/parser/sections.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Const:packages/cli/src/parser/sections.ts:sectionLookup",
+      "name": "sectionLookup",
+      "type": "Const",
+      "filePath": "packages/cli/src/parser/sections.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/color.ts:isCoreColor",
+      "name": "isCoreColor",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/color.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/color.ts:resolveColor",
+      "name": "resolveColor",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/color.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/io.ts:readInput",
+      "name": "readInput",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/io.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/object.ts:exactTokenReference",
+      "name": "exactTokenReference",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/object.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/object.ts:extractTokenReferenceCandidates",
+      "name": "extractTokenReferenceCandidates",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/object.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/object.ts:extractTokenReferences",
+      "name": "extractTokenReferences",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/object.ts",
+      "change_type": "touched"
+    },
+    {
+      "id": "Function:packages/cli/src/utils/object.ts:flattenLeaves",
+      "name": "flattenLeaves",
+      "type": "Function",
+      "filePath": "packages/cli/src/utils/object.ts",
+      "change_type": "touched"
+    }
+  ],
+  "affected_processes": [
+    {
+      "id": "proc_1_run",
+      "name": "Run → ExactTokenReference",
+      "process_type": "cross_community",
+      "step_count": 7,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 7
+        }
+      ]
+    },
+    {
+      "id": "proc_3_run",
+      "name": "Run → ErrorFinding",
+      "process_type": "cross_community",
+      "step_count": 6,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlLines",
+          "step": 5
+        },
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_4_run",
+      "name": "Run → CheckYamlKeys",
+      "process_type": "cross_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlKeys",
+          "step": 5
+        },
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_5_run",
+      "name": "Run → MergeRules",
+      "process_type": "cross_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_6_run",
+      "name": "Run → SortFindings",
+      "process_type": "cross_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_7_run",
+      "name": "Run → Run",
+      "process_type": "cross_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_8_run",
+      "name": "Run → ParseCssColor",
+      "process_type": "intra_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "isCoreColor",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_9_lintfile",
+      "name": "LintFile → FileReadError",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "readInput",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_10_run",
+      "name": "Run → Blank",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "maskMarkdownReferenceLiterals",
+          "step": 2
+        },
+        {
+          "symbol": "run",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_11_run",
+      "name": "Run → HtmlBlockEnds",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "maskMarkdownReferenceLiterals",
+          "step": 2
+        },
+        {
+          "symbol": "htmlBlockEnds",
+          "step": 3
+        },
+        {
+          "symbol": "run",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_12_run",
+      "name": "Run → HtmlBlockStart",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "maskMarkdownReferenceLiterals",
+          "step": 2
+        },
+        {
+          "symbol": "htmlBlockStart",
+          "step": 3
+        },
+        {
+          "symbol": "run",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_13_run",
+      "name": "Run → ExtractTokenReferenceCandidates",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "extractTokenReferences",
+          "step": 2
+        },
+        {
+          "symbol": "extractTokenReferenceCandidates",
+          "step": 3
+        },
+        {
+          "symbol": "run",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_14_run",
+      "name": "Run → NormalizeSectionText",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "normalizeSectionText",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_16_run",
+      "name": "Run → ExactTokenReference",
+      "process_type": "cross_community",
+      "step_count": 7,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 7
+        }
+      ]
+    },
+    {
+      "id": "proc_18_run",
+      "name": "Run → ErrorFinding",
+      "process_type": "cross_community",
+      "step_count": 6,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlLines",
+          "step": 5
+        }
+      ]
+    },
+    {
+      "id": "proc_19_run",
+      "name": "Run → CheckYamlKeys",
+      "process_type": "cross_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlKeys",
+          "step": 5
+        }
+      ]
+    },
+    {
+      "id": "proc_23_run",
+      "name": "Run → FileReadError",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "readInput",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_24_run",
+      "name": "Run → NormalizeSectionText",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "normalizeSectionText",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_26_run",
+      "name": "Run → ExactTokenReference",
+      "process_type": "intra_community",
+      "step_count": 6,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 6
+        }
+      ]
+    },
+    {
+      "id": "proc_28_sectionrecord",
+      "name": "SectionRecord → ErrorFinding",
+      "process_type": "intra_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlLines",
+          "step": 3
+        },
+        {
+          "symbol": "sectionRecord",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_29_sectionrecord",
+      "name": "SectionRecord → CheckYamlKeys",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlKeys",
+          "step": 3
+        },
+        {
+          "symbol": "sectionRecord",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_32_run",
+      "name": "Run → FileReadError",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "readInput",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_33_run",
+      "name": "Run → NormalizeSectionText",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "normalizeSectionText",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_35_resolvereferences",
+      "name": "ResolveReferences → ExactTokenReference",
+      "process_type": "intra_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 5
+        }
+      ]
+    },
+    {
+      "id": "proc_37_run",
+      "name": "Run → ErrorFinding",
+      "process_type": "cross_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlLines",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_38_run",
+      "name": "Run → CheckYamlKeys",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "checkYamlKeys",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_39_run",
+      "name": "Run → NormalizeSectionText",
+      "process_type": "intra_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "normalizeSectionText",
+          "step": 3
+        }
+      ]
+    },
+    {
+      "id": "proc_40_resolvecolor",
+      "name": "ResolveColor → ValidReferencePath",
+      "process_type": "cross_community",
+      "step_count": 6,
+      "changed_steps": [
+        {
+          "symbol": "resolveColor",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_41_resolvecolor",
+      "name": "ResolveColor → ExactTokenReference",
+      "process_type": "intra_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 5
+        },
+        {
+          "symbol": "resolveColor",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_42_resolvecolor",
+      "name": "ResolveColor → IsRecord",
+      "process_type": "cross_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "resolveColor",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_44_run",
+      "name": "Run → ExactTokenReference",
+      "process_type": "cross_community",
+      "step_count": 4,
+      "changed_steps": [
+        {
+          "symbol": "exactTokenReference",
+          "step": 4
+        }
+      ]
+    },
+    {
+      "id": "proc_45_run",
+      "name": "Run → IsRecord",
+      "process_type": "cross_community",
+      "step_count": 5,
+      "changed_steps": [
+        {
+          "symbol": "diffCartography",
+          "step": 2
+        }
+      ]
+    },
+    {
+      "id": "proc_50_comparerecords",
+      "name": "CompareRecords → IsRecord",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "compareRecords",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_51_sectionrecord",
+      "name": "SectionRecord → IsRecord",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "sectionRecord",
+          "step": 1
+        }
+      ]
+    },
+    {
+      "id": "proc_57_run",
+      "name": "Run → IsRecord",
+      "process_type": "cross_community",
+      "step_count": 3,
+      "changed_steps": [
+        {
+          "symbol": "run",
+          "step": 1
+        }
+      ]
+    }
+  ]
+}

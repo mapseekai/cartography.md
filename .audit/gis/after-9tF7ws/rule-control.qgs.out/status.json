@@ -1,0 +1,27 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "externalized": 14,
+    "preserved": 1,
+    "approximated": 7
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 22,
+  "bindings": [
+    "Unconditional rule",
+    "Unconditional rule"
+  ],
+  "elements": 2,
+  "colors": 4,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

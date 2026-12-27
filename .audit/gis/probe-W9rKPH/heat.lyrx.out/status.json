@@ -1,0 +1,17 @@
+{
+  "code": 0,
+  "check": 0,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "elements": 0,
+  "colors": 0,
+  "skipped": 1,
+  "bindings": [],
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

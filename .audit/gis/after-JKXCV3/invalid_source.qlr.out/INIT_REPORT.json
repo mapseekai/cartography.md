@@ -1,0 +1,693 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "invalid_source.qlr",
+    "sha256": "1b3ca633abcfea7841a096231f7c5b9e451dcb7c1ac8b8e91c3154f9db394ea5",
+    "file": "invalid_source.qlr"
+  },
+  "inventory": [
+    {
+      "path": "qlr/layer-tree-group[0]",
+      "kind": "layer-tree-group",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "checked": "Qt::Checked",
+        "visible": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/layer-tree-group[0]/layer-tree-layer[0]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "points_1cff66ba_ca06_4c6d_8542_610e215f65ca",
+        "name": "points",
+        "checked": "Qt::Checked",
+        "visible": true
+      },
+      "symbolRefs": [
+        "1-000",
+        "1-001-3-000",
+        "3-001-4-000",
+        "4-001-10-000",
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "points",
+        "id": "points_1cff66ba_ca06_4c6d_8542_610e215f65ca",
+        "type": "vector",
+        "alpha": 1,
+        "enabled": true,
+        "visible": true,
+        "minScale": "0",
+        "maxScale": "0",
+        "scaleBased": "0",
+        "labelsEnabled": "0"
+      },
+      "symbolRefs": [
+        "1-000",
+        "1-001-3-000",
+        "3-001-4-000",
+        "4-001-10-000",
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "symbollevels": "0",
+        "graduatedMethod": "GraduatedColor",
+        "attr": "Importance",
+        "enableorderby": "0",
+        "type": "graduatedSymbol",
+        "forceraster": "0"
+      },
+      "symbolRefs": [
+        "1-000",
+        "1-001-3-000",
+        "3-001-4-000",
+        "4-001-10-000",
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "1-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "1",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "1-001-3-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[2]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "2",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "3-001-4-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[3]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "3",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "4-001-10-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[4]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "4",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[0]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "upper": "1.000000000000000",
+        "symbol": "0",
+        "label": "1.000",
+        "lower": "1.000000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "1-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "force_rhr": "0",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "1-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "1-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[1]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "upper": "3.000000000000000",
+        "symbol": "1",
+        "label": "1.001 - 3.000",
+        "lower": "1.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "1-001-3-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "force_rhr": "0",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "1"
+      },
+      "symbolRefs": [
+        "1-001-3-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "1-001-3-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[2]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "upper": "4.000000000000000",
+        "symbol": "2",
+        "label": "3.001 - 4.000",
+        "lower": "3.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "3-001-4-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[2]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "force_rhr": "0",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "2"
+      },
+      "symbolRefs": [
+        "3-001-4-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[2]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "3-001-4-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[3]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "upper": "10.000000000000000",
+        "symbol": "3",
+        "label": "4.001 - 10.000",
+        "lower": "4.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "4-001-10-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[3]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "force_rhr": "0",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "3"
+      },
+      "symbolRefs": [
+        "4-001-10-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[3]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "4-001-10-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[4]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "upper": "20.000000000000000",
+        "symbol": "4",
+        "label": "10.001 - 20.000",
+        "lower": "10.000999999999999",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[4]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "force_rhr": "0",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "4"
+      },
+      "symbolRefs": [
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/symbols/symbol[4]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ],
+        "angle": "0",
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "10-001-20-000"
+      ]
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/geometryOptions[0]",
+      "kind": "geometryOptions",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/legend[0]",
+      "kind": "legend",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qlr/maplayers/maplayer[0]/flags[0]",
+      "kind": "flags",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "points",
+      "identity": "ogr:points_1cff66ba_ca06_4c6d_8542_610e215f65ca",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "1.000",
+      "kind": "field-ref",
+      "expression": "Importance [1.000000000000000, 1.000000000000000]",
+      "condition": {
+        "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[0]",
+        "render": "true",
+        "upper": "1.000000000000000",
+        "symbol": "0",
+        "label": "1.000",
+        "lower": "1.000000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "family": "points",
+      "symbolRef": "1-000"
+    },
+    {
+      "source": "qgis",
+      "layer": "1.001 - 3.000",
+      "kind": "field-ref",
+      "expression": "Importance [1.001000000000000, 3.000000000000000]",
+      "condition": {
+        "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[1]",
+        "render": "true",
+        "upper": "3.000000000000000",
+        "symbol": "1",
+        "label": "1.001 - 3.000",
+        "lower": "1.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "family": "points",
+      "symbolRef": "1-001-3-000"
+    },
+    {
+      "source": "qgis",
+      "layer": "3.001 - 4.000",
+      "kind": "field-ref",
+      "expression": "Importance [3.001000000000000, 4.000000000000000]",
+      "condition": {
+        "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[2]",
+        "render": "true",
+        "upper": "4.000000000000000",
+        "symbol": "2",
+        "label": "3.001 - 4.000",
+        "lower": "3.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "family": "points",
+      "symbolRef": "3-001-4-000"
+    },
+    {
+      "source": "qgis",
+      "layer": "4.001 - 10.000",
+      "kind": "field-ref",
+      "expression": "Importance [4.001000000000000, 10.000000000000000]",
+      "condition": {
+        "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[3]",
+        "render": "true",
+        "upper": "10.000000000000000",
+        "symbol": "3",
+        "label": "4.001 - 10.000",
+        "lower": "4.001000000000000",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "family": "points",
+      "symbolRef": "4-001-10-000"
+    },
+    {
+      "source": "qgis",
+      "layer": "10.001 - 20.000",
+      "kind": "field-ref",
+      "expression": "Importance [10.000999999999999, 20.000000000000000]",
+      "condition": {
+        "path": "qlr/maplayers/maplayer[0]/renderer-v2[0]/ranges/range[4]",
+        "render": "true",
+        "upper": "20.000000000000000",
+        "symbol": "4",
+        "label": "10.001 - 20.000",
+        "lower": "10.000999999999999",
+        "attr": "Importance",
+        "enabled": true
+      },
+      "family": "points",
+      "symbolRef": "10-001-20-000"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.1-000-outlinecolor and colors.1-001-3-000-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.1-000-outlinewidth and widths.1-001-3-000-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.1-000-size and sizes.1-001-3-000-size; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.1-000-opacity and opacities.1-001-3-000-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.1-000-outlinecolor and colors.3-001-4-000-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.1-000-outlinewidth and widths.3-001-4-000-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.1-000-size and sizes.3-001-4-000-size; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.1-000-opacity and opacities.3-001-4-000-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.1-000-outlinecolor and colors.4-001-10-000-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.1-000-outlinewidth and widths.4-001-10-000-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.1-000-size and sizes.4-001-10-000-size; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.1-000-opacity and opacities.4-001-10-000-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.1-000-outlinecolor and colors.10-001-20-000-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.1-000-outlinewidth and widths.10-001-20-000-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.1-000-size and sizes.10-001-20-000-size; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.1-000-opacity and opacities.10-001-20-000-opacity; confirm design semantics before merging.",
+    "Extracted 5 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 30,
+    "bindings": 5,
+    "elements": 5,
+    "colors": 10,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

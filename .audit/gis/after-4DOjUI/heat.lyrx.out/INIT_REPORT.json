@@ -1,0 +1,74 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "heat.lyrx",
+    "sha256": "659beb42403aca87fefe739153bfbd83ecbc2bcfc675a00b39b336c15e8b70ee",
+    "file": "heat.lyrx"
+  },
+  "inventory": [
+    {
+      "path": "layerDefinitions[0]",
+      "kind": "layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "roads"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "layerDefinitions[0].renderer",
+      "kind": "renderer",
+      "status": "unsupported",
+      "metadata": {
+        "type": "CIMHeatMapRenderer"
+      },
+      "reason": "Unsupported or empty CIM renderer: CIMHeatMapRenderer",
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [
+    {
+      "source": "lyrx",
+      "layer": "roads",
+      "reason": "Unsupported or empty CIM renderer: CIMHeatMapRenderer"
+    }
+  ],
+  "datasources": [],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 0 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 2,
+    "bindings": 0,
+    "elements": 0,
+    "colors": 0,
+    "skipped": 1
+  },
+  "validation": {
+    "status": "failed",
+    "errors": [
+      "没有可转换的样式，请查看来源清单。"
+    ]
+  }
+}

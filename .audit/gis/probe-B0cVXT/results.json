@@ -1,0 +1,522 @@
+{
+  "Fire_Stations.lyrx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "FlowLines.lyrx": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 4,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [
+      "CalculatedFlow = [object Object]",
+      "CalculatedFlow = [object Object]",
+      "CalculatedFlow = [object Object]",
+      "CalculatedFlow = [object Object]"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "Flow_and_Propagation_-_Lines.lyrx": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 20,
+    "colors": 20,
+    "skipped": 0,
+    "bindings": [
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "Flow_and_Propagation_-_Points.lyrx": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 8,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]",
+      "PropagatedValue = [object Object]"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "FlowArrows.lyrx": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 3,
+    "colors": 3,
+    "skipped": 0,
+    "bindings": [
+      "SubnetworkFlow = [object Object]",
+      "SubnetworkFlow = [object Object]",
+      "SubnetworkFlow = [object Object]"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_project_values.qgz": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 5,
+    "colors": 10,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_project_annotation_item.qgz": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 2,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "selective_masking_fill_symbollayer.qgz": {
+    "code": 1,
+    "check": null,
+    "valid": null,
+    "files": [
+      false,
+      false,
+      false
+    ],
+    "errors": [
+      "生成的 CARTOGRAPHY.md 未通过 lint:\nschema: MapElement must contain at least one core style property.\nschema: MapElement must contain at least one core style property.\nschema: MapElement must contain at least one core style property.\nschema: MapElement must contain at least one core style property."
+    ]
+  },
+  "test_project_legend_rule.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_opacity_project.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 6,
+    "colors": 12,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "simple_line_dashed.qml": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "categorized.qml": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "template.stylx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 2916,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "arcgis-min.lyrx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "qgis-min.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "qgis-rulebased.qgs": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "bindings": [
+      "\"lanes\" * 0.8",
+      "\"highway\" = 'primary'",
+      "\"highway\" = 'residential'"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "breaks.lyrx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "classBreaks.lyrx": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [
+      "speed <= 10"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "stack.lyrx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "heat.lyrx": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 1,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "true.qgs": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "bindings": [
+      "\"highway\" = 'primary'",
+      "\"highway\" = 'residential'"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "rule-control.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "option.qgs": {
+    "code": 1,
+    "check": null,
+    "valid": null,
+    "files": [
+      false,
+      false,
+      false
+    ],
+    "errors": [
+      "生成的 CARTOGRAPHY.md 未通过 lint:\nschema: MapElement must contain at least one core style property."
+    ]
+  },
+  "graduated.qgs": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [
+      "10"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "category.qgs": {
+    "code": 0,
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [
+      "park"
+    ],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "marker.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "dash.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "label.qgs": {
+    "code": 0,
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "elements": 2,
+    "colors": 1,
+    "skipped": 0,
+    "bindings": [],
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  }
+}

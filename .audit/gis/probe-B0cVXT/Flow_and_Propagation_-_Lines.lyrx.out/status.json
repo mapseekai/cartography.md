@@ -1,0 +1,38 @@
+{
+  "code": 0,
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "elements": 20,
+  "colors": 20,
+  "skipped": 0,
+  "bindings": [
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]",
+    "PropagatedValue = [object Object]"
+  ],
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

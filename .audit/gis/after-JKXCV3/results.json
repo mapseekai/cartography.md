@@ -1,0 +1,871 @@
+{
+  "Fire_Stations.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 4,
+      "approximated": 6,
+      "externalized": 9
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 19,
+    "bindings": [
+      "$feature.STATION"
+    ],
+    "elements": 2,
+    "colors": 3,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "FlowLines.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 12,
+      "approximated": 25,
+      "externalized": 14
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 51,
+    "bindings": [
+      "[\"CalculatedFlow\"] = [\"Against Digitized Direcction\"]",
+      "[\"CalculatedFlow\"] = [\"With Digitized Direcction\"]",
+      "CalculatedFlow = Indeterminate",
+      "CalculatedFlow = Bi-Directional",
+      "All other values",
+      "$feature.ExportName"
+    ],
+    "elements": 6,
+    "colors": 8,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "Flow_and_Propagation_-_Lines.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 44,
+      "approximated": 104,
+      "externalized": 12
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 160,
+    "bindings": [
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"Indeterminate\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"Indeterminate\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"Indeterminate\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"Indeterminate\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"Indeterminate\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"5\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"5\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"6\",\"With Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"7\",\"Against Digitized Direcction\"]",
+      "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"7\",\"With Digitized Direcction\"]",
+      "All other values",
+      "$feature.PropagatedValue"
+    ],
+    "elements": 22,
+    "colors": 42,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "Flow_and_Propagation_-_Points.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 21,
+      "preserved": 20,
+      "approximated": 38
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 79,
+    "bindings": [
+      "PropagatedValue = 0",
+      "PropagatedValue = 1",
+      "PropagatedValue = 2",
+      "PropagatedValue = 3",
+      "PropagatedValue = 4",
+      "PropagatedValue = 5",
+      "PropagatedValue = 6",
+      "PropagatedValue = 7",
+      "All other values",
+      "$feature.TierName"
+    ],
+    "elements": 10,
+    "colors": 19,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "FlowArrows.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 16,
+      "preserved": 9,
+      "approximated": 22
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 47,
+    "bindings": [
+      "[\"SubnetworkFlow\"] = [\"With Digitized Direcction\"]",
+      "[\"SubnetworkFlow\"] = [\"Against Digitized Direcction\"]",
+      "SubnetworkFlow = Indeterminate",
+      "All other values",
+      "$feature.ExportName",
+      "ExportName='Pressure Zone 3000'",
+      "ExportName='Pressure Zone 3000'",
+      "ExportName='Pressure Zone 3000'",
+      "ExportName='Pressure Zone 3000'",
+      "ExportName='Pressure Zone 3000'"
+    ],
+    "elements": 5,
+    "colors": 9,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_project_values.qgz": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 89,
+      "preserved": 5,
+      "approximated": 20
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 114,
+    "bindings": [],
+    "elements": 5,
+    "colors": 10,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_project_annotation_item.qgz": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 37,
+      "approximated": 7,
+      "preserved": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 45,
+    "bindings": [],
+    "elements": 2,
+    "colors": 3,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "selective_masking_fill_symbollayer.qgz": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 89,
+      "preserved": 4,
+      "approximated": 39
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 132,
+    "bindings": [
+      "'TESTING MASKING'",
+      "'TESTING MASKING'",
+      "'TESTING MASKING'",
+      "'TESTING MASKING'"
+    ],
+    "elements": 8,
+    "colors": 11,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_project_legend_rule.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 14,
+      "preserved": 1,
+      "approximated": 7
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 22,
+    "bindings": [
+      "Unconditional rule",
+      "Unconditional rule"
+    ],
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test_opacity_project.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 94,
+      "preserved": 7,
+      "approximated": 25
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 126,
+    "bindings": [],
+    "elements": 7,
+    "colors": 12,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "simple_line_dashed.qml": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "approximated": 4,
+      "externalized": 6,
+      "unresolved": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 12,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "categorized.qml": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "approximated": 76,
+      "externalized": 35,
+      "unresolved": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 113,
+    "bindings": [
+      "subregion IN [\"Antarctica\"]",
+      "subregion IN [\"Australia and New Zealand\"]",
+      "subregion IN [\"Caribbean\"]",
+      "subregion IN [\"Central America\"]",
+      "subregion IN [\"Central Asia\"]",
+      "subregion IN [\"Eastern Africa\"]",
+      "subregion IN [\"Eastern Asia\"]",
+      "subregion IN [\"Eastern Europe\"]",
+      "subregion IN [\"Melanesia\"]",
+      "subregion IN [\"Micronesia\"]",
+      "subregion IN [\"Middle Africa\"]",
+      "subregion IN [\"Northern Africa\"]",
+      "subregion IN [\"Northern America\"]",
+      "subregion IN [\"Northern Europe\"]",
+      "subregion IN [\"Polynesia\"]",
+      "subregion IN [\"Seven seas (open ocean)\"]",
+      "subregion IN [\"South America\"]",
+      "subregion IN [\"South-Eastern Asia\"]",
+      "subregion IN [\"Southern Africa\"]",
+      "subregion IN [\"Southern Asia\"]",
+      "subregion IN [\"Southern Europe\"]",
+      "subregion IN [\"Western Africa\"]",
+      "subregion IN [\"Western Asia\"]",
+      "subregion IN [\"Western Europe\"]",
+      "subregion IN [\"\"]"
+    ],
+    "elements": 25,
+    "colors": 50,
+    "skipped": 0,
+    "scales": 1,
+    "missing": 4,
+    "errors": []
+  },
+  "template.stylx": {
+    "code": 2,
+    "dup": 0,
+    "status": {},
+    "check": null,
+    "valid": null,
+    "files": [
+      false,
+      false,
+      false
+    ],
+    "errors": [
+      "Maximum call stack size exceeded"
+    ]
+  },
+  "arcgis-min.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 6,
+      "approximated": 2
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 8,
+    "bindings": [],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "qgis-min.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5
+    },
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "qgis-rulebased.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5,
+      "approximated": 3,
+      "externalized": 3
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 11,
+    "bindings": [
+      "\"lanes\" * 0.8",
+      "\"highway\" = 'primary'",
+      "\"highway\" = 'residential'"
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "breaks.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [
+      "speed >= 0 AND speed <= 10"
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "classBreaks.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [
+      "speed >= 0 AND speed <= 10"
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "stack.lyrx": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 3,
+      "approximated": 2,
+      "externalized": 2,
+      "unsupported": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 8,
+    "bindings": [
+      "$feature.name",
+      "speed > 20"
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 1,
+    "scales": 1,
+    "missing": 4,
+    "errors": []
+  },
+  "heat.lyrx": {
+    "code": 1,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "unsupported": 1
+    },
+    "check": 1,
+    "valid": null,
+    "files": [
+      false,
+      true,
+      true
+    ],
+    "records": 2,
+    "bindings": [],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 1,
+    "scales": 0,
+    "missing": 4,
+    "errors": [
+      "无法生成 CARTOGRAPHY.md:\n没有可转换的样式，请查看来源清单。",
+      "报告检查未通过:\nvalidation failed\n未生成可用样式\nunsupported layerDefinitions[0].renderer\nskipped Unsupported or empty CIM renderer: CIMHeatMapRenderer"
+    ]
+  },
+  "true.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5,
+      "approximated": 3,
+      "externalized": 3
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 11,
+    "bindings": [
+      "\"lanes\" * 0.8",
+      "\"highway\" = 'primary'",
+      "\"highway\" = 'residential'"
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "rule-control.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 14,
+      "preserved": 1,
+      "approximated": 7
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 22,
+    "bindings": [
+      "Unconditional rule",
+      "Unconditional rule"
+    ],
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "option.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5
+    },
+    "check": 0,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "graduated.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 4,
+      "approximated": 1,
+      "externalized": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 6,
+    "bindings": [
+      "speed [10, 100]"
+    ],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "category.qgs": {
+    "code": 1,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "externalized": 5
+    },
+    "check": 1,
+    "valid": null,
+    "files": [
+      false,
+      true,
+      true
+    ],
+    "records": 6,
+    "bindings": [
+      "kind IN [\"park\"]"
+    ],
+    "elements": 0,
+    "colors": 0,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": [
+      "无法生成 CARTOGRAPHY.md:\n没有可转换的样式，请查看来源清单。",
+      "报告检查未通过:\nPark+kind IN [\"park\"]\nvalidation failed\n未生成可用样式"
+    ]
+  },
+  "marker.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "approximated": 4
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "dash.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 1,
+      "approximated": 4
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 5,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "label.qgs": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "preserved": 5,
+      "approximated": 3
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 8,
+    "bindings": [
+      "name"
+    ],
+    "elements": 2,
+    "colors": 2,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "2x_template_label.qpt": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "approximated": 2,
+      "externalized": 1
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 3,
+    "bindings": [],
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "2x_template_map.qpt": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "approximated": 6,
+      "externalized": 2
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 8,
+    "bindings": [],
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "invalid_source.qlr": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 13,
+      "preserved": 1,
+      "approximated": 16
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 30,
+    "bindings": [
+      "Importance [1.000000000000000, 1.000000000000000]",
+      "Importance [1.001000000000000, 3.000000000000000]",
+      "Importance [3.001000000000000, 4.000000000000000]",
+      "Importance [4.001000000000000, 10.000000000000000]",
+      "Importance [10.000999999999999, 20.000000000000000]"
+    ],
+    "elements": 5,
+    "colors": 10,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  },
+  "test-project-print_layout_with_group-qgis_330.qgz": {
+    "code": 0,
+    "dup": 0,
+    "status": {
+      "externalized": 13,
+      "approximated": 11
+    },
+    "check": 1,
+    "valid": true,
+    "files": [
+      true,
+      true,
+      true
+    ],
+    "records": 24,
+    "bindings": [],
+    "elements": 4,
+    "colors": 5,
+    "skipped": 0,
+    "scales": 0,
+    "missing": 4,
+    "errors": []
+  }
+}

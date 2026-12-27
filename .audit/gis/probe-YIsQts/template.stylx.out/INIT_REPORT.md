@@ -1,0 +1,5871 @@
+# 初始化报告
+
+- 来源：stylx / template.stylx
+- 文件：template.stylx
+
+## skipped
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Symbol
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Placement
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Symbol
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/EQUIPMENT TYPE: Unsupported .stylx category: Text Symbol
+- stylx/EQUIPMENT TYPE: Unsupported .stylx category: Text Placement
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Placement
+- stylx/UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Symbol
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Symbol
+- stylx/EVALUATION RATING: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/REINFORCED, STAFF COMMENTS: Unsupported .stylx category: Text Symbol
+- stylx/REINFORCED, STAFF COMMENTS: Unsupported .stylx category: Text Placement
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/HIGHER FORMATION, COMBAT EFFECTIVENESS, IFF/SIF: Unsupported .stylx category: Text Symbol
+- stylx/HIGHER FORMATION, COMBAT EFFECTIVENESS, IFF/SIF: Unsupported .stylx category: Text Placement
+- stylx/IFF/SIF: Unsupported .stylx category: Text Symbol
+- stylx/IFF/SIF: Unsupported .stylx category: Text Placement
+- stylx/STAFF COMMENTS: Unsupported .stylx category: Text Symbol
+- stylx/STAFF COMMENTS: Unsupported .stylx category: Text Placement
+- stylx/COMBAT EFFECTIVENESS, IFF/SIF: Unsupported .stylx category: Text Symbol
+- stylx/COMBAT EFFECTIVENESS, IFF/SIF: Unsupported .stylx category: Text Placement
+- stylx/EQUIPMENT TYPE, PLATFORM TYPE, COMMON IDENTIFIER: Unsupported .stylx category: Text Symbol
+- stylx/EQUIPMENT TYPE, PLATFORM TYPE, COMMON IDENTIFIER: Unsupported .stylx category: Text Placement
+- stylx/ADDITIONAL INFORMATION, EQUIPMENT TEARDOWN TIME: Unsupported .stylx category: Text Symbol
+- stylx/ADDITIONAL INFORMATION, EQUIPMENT TEARDOWN TIME: Unsupported .stylx category: Text Placement
+- stylx/SIGINT MOBILITY: Unsupported .stylx category: Text Symbol
+- stylx/SIGINT MOBILITY: Unsupported .stylx category: Text Placement
+- stylx/WAYPOINT: Unsupported .stylx category: Text Symbol
+- stylx/WAYPOINT: Unsupported .stylx category: Text Placement
+- stylx/CONTACT POINT: Unsupported .stylx category: Text Symbol
+- stylx/CONTACT POINT: Unsupported .stylx category: Text Placement
+- stylx/DECISION POINT: Unsupported .stylx category: Text Symbol
+- stylx/DECISION POINT: Unsupported .stylx category: Text Placement
+- stylx/ACTION POINTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/ACTION POINTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/ACTION POINTS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ACTION POINTS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/ACTION POINTS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/ACTION POINTS - DTG: Unsupported .stylx category: Text Placement
+- stylx/POINT OF INTEREST: Unsupported .stylx category: Text Symbol
+- stylx/POINT OF INTEREST: Unsupported .stylx category: Text Placement
+- stylx/HARBOR: Unsupported .stylx category: Text Symbol
+- stylx/HARBOR: Unsupported .stylx category: Text Placement
+- stylx/TARGET: Unsupported .stylx category: Text Symbol
+- stylx/TARGET: Unsupported .stylx category: Text Placement
+- stylx/POINT OF DEPARTURE - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/POINT OF DEPARTURE - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/POINT OF DEPARTURE - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ENGINEER REGULATING POINT - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/ENGINEER REGULATING POINT - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/ENGINEER REGULATING POINT - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ENGINEER REGULATING POINT - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/ENGINEER REGULATING POINT - DTG: Unsupported .stylx category: Text Symbol
+- stylx/ENGINEER REGULATING POINT - DTG: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/RELEASE EVENTS - LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/RELEASE EVENTS - LOCATION: Unsupported .stylx category: Text Placement
+- stylx/DECON SITE - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/DECON SITE - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/DECON SITE - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/DECON SITE - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/DECON SITE - DTG: Unsupported .stylx category: Text Symbol
+- stylx/DECON SITE - DTG: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT - DTG: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT - DTG: Unsupported .stylx category: Text Placement
+- stylx/CSS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/CSS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/CSS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/CSS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/CSS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/CSS - DTG: Unsupported .stylx category: Text Placement
+- stylx/SUPPLY POINTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/SUPPLY POINTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/SUPPLY POINTS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/SUPPLY POINTS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/SUPPLY POINTS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/SUPPLY POINTS - DTG: Unsupported .stylx category: Text Placement
+- stylx/LINE OF DEPARTURE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LINE OF DEPARTURE LEFT: Unsupported .stylx category: Text Placement
+- stylx/PHASE LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/PHASE LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/PHASE LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/PHASE LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT LINES PL LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT LINES PL LEFT: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT LINES PL RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT LINES PL RIGHT: Unsupported .stylx category: Text Placement
+- stylx/COORDINATED FIRE LINE DTG: Unsupported .stylx category: Text Symbol
+- stylx/COORDINATED FIRE LINE DTG: Unsupported .stylx category: Text Placement
+- stylx/COORDINATED FIRE LINE: Unsupported .stylx category: Text Symbol
+- stylx/COORDINATED FIRE LINE: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT LINES DTG RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT LINES DTG RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT LINES DTG LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT LINES DTG LEFT: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT COORDINATION LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT COORDINATION LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT COORDINATION LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT COORDINATION LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/RESTRICTIVE FIRE LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/RESTRICTIVE FIRE LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/RESTRICTIVE FIRE LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/RESTRICTIVE FIRE LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FORWARD LINE OF OWN TROOPS RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FORWARD LINE OF OWN TROOPS RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FORWARD LINE OF OWN TROOPS LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FORWARD LINE OF OWN TROOPS LEFT: Unsupported .stylx category: Text Placement
+- stylx/MAIN SUPPLY ROUTE: Unsupported .stylx category: Text Symbol
+- stylx/MAIN SUPPLY ROUTE: Unsupported .stylx category: Text Placement
+- stylx/AIR CORRIDOR: Unsupported .stylx category: Text Symbol
+- stylx/AIR CORRIDOR: Unsupported .stylx category: Text Placement
+- stylx/LOW LEVEL TRANSIT ROUTE (LLTR): Unsupported .stylx category: Text Symbol
+- stylx/LOW LEVEL TRANSIT ROUTE (LLTR): Unsupported .stylx category: Text Placement
+- stylx/MINIMUM RISK ROUTE (MRR): Unsupported .stylx category: Text Symbol
+- stylx/MINIMUM RISK ROUTE (MRR): Unsupported .stylx category: Text Placement
+- stylx/STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR): Unsupported .stylx category: Text Symbol
+- stylx/STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR): Unsupported .stylx category: Text Placement
+- stylx/AVIATION LINES INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/AVIATION LINES INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/CONVOY ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/CONVOY ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/CONVOY DTG: Unsupported .stylx category: Text Symbol
+- stylx/CONVOY DTG: Unsupported .stylx category: Text Placement
+- stylx/FOLLOW AND ASSUME: Unsupported .stylx category: Text Symbol
+- stylx/FOLLOW AND ASSUME: Unsupported .stylx category: Text Placement
+- stylx/FOLLOW AND SUPPORT: Unsupported .stylx category: Text Symbol
+- stylx/FOLLOW AND SUPPORT: Unsupported .stylx category: Text Placement
+- stylx/COUNTERATTACK: Unsupported .stylx category: Text Symbol
+- stylx/COUNTERATTACK: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/UNMANNED AIRCRAFT ROUTE: Unsupported .stylx category: Text Symbol
+- stylx/UNMANNED AIRCRAFT ROUTE: Unsupported .stylx category: Text Placement
+- stylx/DELAY: Unsupported .stylx category: Text Symbol
+- stylx/DELAY: Unsupported .stylx category: Text Placement
+- stylx/BOUNDARIES - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/BOUNDARIES - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/BOUNDARIES - UNIQUE DESIGNATION 2: Unsupported .stylx category: Text Symbol
+- stylx/BOUNDARIES - UNIQUE DESIGNATION 2: Unsupported .stylx category: Text Placement
+- stylx/AXIS OF ADVANCE: Unsupported .stylx category: Text Symbol
+- stylx/AXIS OF ADVANCE: Unsupported .stylx category: Text Placement
+- stylx/INFILTRATION LINE: Unsupported .stylx category: Text Symbol
+- stylx/INFILTRATION LINE: Unsupported .stylx category: Text Placement
+- stylx/PROBABLE LINE OF DEPLOYMENT LEFT: Unsupported .stylx category: Text Symbol
+- stylx/PROBABLE LINE OF DEPLOYMENT LEFT: Unsupported .stylx category: Text Placement
+- stylx/PROBABLE LINE OF DEPLOYMENT RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/PROBABLE LINE OF DEPLOYMENT RIGHT: Unsupported .stylx category: Text Placement
+- stylx/HOLDING LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/HOLDING LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/HOLDING LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/HOLDING LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/RELEASE LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/RELEASE LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/RELEASE LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/RELEASE LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/BRIDGEHEAD LEFT: Unsupported .stylx category: Text Symbol
+- stylx/BRIDGEHEAD LEFT: Unsupported .stylx category: Text Placement
+- stylx/BRIDGEHEAD RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/BRIDGEHEAD RIGHT: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELDS GAP: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELDS GAP: Unsupported .stylx category: Text Placement
+- stylx/MUNITION FLIGHT PATH: Unsupported .stylx category: Text Symbol
+- stylx/MUNITION FLIGHT PATH: Unsupported .stylx category: Text Placement
+- stylx/ASSAULT POSITION: Unsupported .stylx category: Text Symbol
+- stylx/ASSAULT POSITION: Unsupported .stylx category: Text Placement
+- stylx/ATTACK POSITION: Unsupported .stylx category: Text Symbol
+- stylx/ATTACK POSITION: Unsupported .stylx category: Text Placement
+- stylx/OBJECTIVE: Unsupported .stylx category: Text Symbol
+- stylx/OBJECTIVE: Unsupported .stylx category: Text Placement
+- stylx/ASSEMBLY AREA: Unsupported .stylx category: Text Symbol
+- stylx/ASSEMBLY AREA: Unsupported .stylx category: Text Placement
+- stylx/DROP ZONE: Unsupported .stylx category: Text Symbol
+- stylx/DROP ZONE: Unsupported .stylx category: Text Placement
+- stylx/ENGAGEMENT AREA: Unsupported .stylx category: Text Symbol
+- stylx/ENGAGEMENT AREA: Unsupported .stylx category: Text Placement
+- stylx/HIGH DENSITY AIRSPACE CONTROL ZONE: Unsupported .stylx category: Text Symbol
+- stylx/HIGH DENSITY AIRSPACE CONTROL ZONE: Unsupported .stylx category: Text Placement
+- stylx/MISSILE ENGAGEMENT ZONE: Unsupported .stylx category: Text Symbol
+- stylx/MISSILE ENGAGEMENT ZONE: Unsupported .stylx category: Text Placement
+- stylx/HIGH ALTITUDE MEZ: Unsupported .stylx category: Text Symbol
+- stylx/HIGH ALTITUDE MEZ: Unsupported .stylx category: Text Placement
+- stylx/LOW ALTITUDE MEZ: Unsupported .stylx category: Text Symbol
+- stylx/LOW ALTITUDE MEZ: Unsupported .stylx category: Text Placement
+- stylx/RESTRICTED OPERATIONS ZONE: Unsupported .stylx category: Text Symbol
+- stylx/RESTRICTED OPERATIONS ZONE: Unsupported .stylx category: Text Placement
+- stylx/WEAPONS FREE ZONE: Unsupported .stylx category: Text Symbol
+- stylx/WEAPONS FREE ZONE: Unsupported .stylx category: Text Placement
+- stylx/PICKUP ZONE (PZ): Unsupported .stylx category: Text Symbol
+- stylx/PICKUP ZONE (PZ): Unsupported .stylx category: Text Placement
+- stylx/LANDING ZONE: Unsupported .stylx category: Text Symbol
+- stylx/LANDING ZONE: Unsupported .stylx category: Text Placement
+- stylx/NAMED AREA OF INTEREST: Unsupported .stylx category: Text Symbol
+- stylx/NAMED AREA OF INTEREST: Unsupported .stylx category: Text Placement
+- stylx/TARGETED AREA OF INTEREST: Unsupported .stylx category: Text Symbol
+- stylx/TARGETED AREA OF INTEREST: Unsupported .stylx category: Text Placement
+- stylx/FREE FIRE AREA: Unsupported .stylx category: Text Symbol
+- stylx/FREE FIRE AREA: Unsupported .stylx category: Text Placement
+- stylx/NO-FIRE AREA: Unsupported .stylx category: Text Symbol
+- stylx/NO-FIRE AREA: Unsupported .stylx category: Text Placement
+- stylx/AREA TARGET: Unsupported .stylx category: Text Symbol
+- stylx/AREA TARGET: Unsupported .stylx category: Text Placement
+- stylx/SERIES OR GROUP OF TARGETS: Unsupported .stylx category: Text Symbol
+- stylx/SERIES OR GROUP OF TARGETS: Unsupported .stylx category: Text Placement
+- stylx/RESTRICTIVE FIRE AREA: Unsupported .stylx category: Text Symbol
+- stylx/RESTRICTIVE FIRE AREA: Unsupported .stylx category: Text Placement
+- stylx/FORWARD ARMING AND REFUELING AREA: Unsupported .stylx category: Text Symbol
+- stylx/FORWARD ARMING AND REFUELING AREA: Unsupported .stylx category: Text Placement
+- stylx/SUPPORT AREA BRIGADE: Unsupported .stylx category: Text Symbol
+- stylx/SUPPORT AREA BRIGADE: Unsupported .stylx category: Text Placement
+- stylx/SUPPORT AREA DIVISION: Unsupported .stylx category: Text Symbol
+- stylx/SUPPORT AREA DIVISION: Unsupported .stylx category: Text Placement
+- stylx/SUPPORT AREA REGIMENTAL: Unsupported .stylx category: Text Symbol
+- stylx/SUPPORT AREA REGIMENTAL: Unsupported .stylx category: Text Placement
+- stylx/GENERAL OBSTACLE BELT: Unsupported .stylx category: Text Symbol
+- stylx/GENERAL OBSTACLE BELT: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Placement
+- stylx/EXTRACTION ZONE: Unsupported .stylx category: Text Symbol
+- stylx/EXTRACTION ZONE: Unsupported .stylx category: Text Placement
+- stylx/AREA OF OPERATIONS: Unsupported .stylx category: Text Symbol
+- stylx/AREA OF OPERATIONS: Unsupported .stylx category: Text Placement
+- stylx/AIRHEAD: Unsupported .stylx category: Text Symbol
+- stylx/AIRHEAD: Unsupported .stylx category: Text Placement
+- stylx/OBSTACLE FREE AREA: Unsupported .stylx category: Text Symbol
+- stylx/OBSTACLE FREE AREA: Unsupported .stylx category: Text Placement
+- stylx/OBSTACLE RESTRICTED AREA: Unsupported .stylx category: Text Symbol
+- stylx/OBSTACLE RESTRICTED AREA: Unsupported .stylx category: Text Placement
+- stylx/DOSE RATE CONTOUR: Unsupported .stylx category: Text Symbol
+- stylx/DOSE RATE CONTOUR: Unsupported .stylx category: Text Placement
+- stylx/AREA TARGET SMOKE: Unsupported .stylx category: Text Symbol
+- stylx/AREA TARGET SMOKE: Unsupported .stylx category: Text Placement
+- stylx/AREA TARGET BOMB: Unsupported .stylx category: Text Symbol
+- stylx/AREA TARGET BOMB: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT AREA: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT AREA: Unsupported .stylx category: Text Placement
+- stylx/SENSOR ZONE: Unsupported .stylx category: Text Symbol
+- stylx/SENSOR ZONE: Unsupported .stylx category: Text Placement
+- stylx/DEAD SPACE AREA: Unsupported .stylx category: Text Symbol
+- stylx/DEAD SPACE AREA: Unsupported .stylx category: Text Placement
+- stylx/ZONE OF RESPONSIBILITY: Unsupported .stylx category: Text Symbol
+- stylx/ZONE OF RESPONSIBILITY: Unsupported .stylx category: Text Placement
+- stylx/TARGET BUILD-UP AREA: Unsupported .stylx category: Text Symbol
+- stylx/TARGET BUILD-UP AREA: Unsupported .stylx category: Text Placement
+- stylx/TARGET VALUE AREA: Unsupported .stylx category: Text Symbol
+- stylx/TARGET VALUE AREA: Unsupported .stylx category: Text Placement
+- stylx/TERMINALLY GUIDED MUNITION FOOTPRINT: Unsupported .stylx category: Text Symbol
+- stylx/TERMINALLY GUIDED MUNITION FOOTPRINT: Unsupported .stylx category: Text Placement
+- stylx/ARTILLERY TARGET INTELLIGENCE ZONE: Unsupported .stylx category: Text Symbol
+- stylx/ARTILLERY TARGET INTELLIGENCE ZONE: Unsupported .stylx category: Text Placement
+- stylx/CALL FOR FIRE ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CALL FOR FIRE ZONE: Unsupported .stylx category: Text Placement
+- stylx/CENSOR ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CENSOR ZONE: Unsupported .stylx category: Text Placement
+- stylx/CRITICAL FRIENDLY ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CRITICAL FRIENDLY ZONE: Unsupported .stylx category: Text Placement
+- stylx/KILL BOX BLUE: Unsupported .stylx category: Text Symbol
+- stylx/KILL BOX BLUE: Unsupported .stylx category: Text Placement
+- stylx/DETAINEE HOLDING AREA: Unsupported .stylx category: Text Symbol
+- stylx/DETAINEE HOLDING AREA: Unsupported .stylx category: Text Placement
+- stylx/ENEMY PRISONER OF WAR HOLDING AREA: Unsupported .stylx category: Text Symbol
+- stylx/ENEMY PRISONER OF WAR HOLDING AREA: Unsupported .stylx category: Text Placement
+- stylx/REFUGEE HOLDING AREA: Unsupported .stylx category: Text Symbol
+- stylx/REFUGEE HOLDING AREA: Unsupported .stylx category: Text Placement
+- stylx/HARBOR: Unsupported .stylx category: Text Symbol
+- stylx/HARBOR: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Placement
+- stylx/FINAL COORDINATION LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FINAL COORDINATION LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LIMIT OF ADVANCE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LIMIT OF ADVANCE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LINE OF DEPARTURE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LINE OF DEPARTURE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LINE OF DEPARTURE IS LINE OF CONTACT LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LINE OF DEPARTURE IS LINE OF CONTACT LEFT: Unsupported .stylx category: Text Placement
+- stylx/FORWARD EDGE OF BATTLE AREA (FEBA) LEFT: Unsupported .stylx category: Text Symbol
+- stylx/FORWARD EDGE OF BATTLE AREA (FEBA) LEFT: Unsupported .stylx category: Text Placement
+- stylx/LINEAR TARGET: Unsupported .stylx category: Text Symbol
+- stylx/LINEAR TARGET: Unsupported .stylx category: Text Placement
+- stylx/NO-FIRE LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/NO-FIRE LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR): Unsupported .stylx category: Text Symbol
+- stylx/STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR): Unsupported .stylx category: Text Placement
+- stylx/AVIATION LINES INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/AVIATION LINES INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/CONVOY ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/CONVOY ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/CONVOY DTG: Unsupported .stylx category: Text Symbol
+- stylx/CONVOY DTG: Unsupported .stylx category: Text Placement
+- stylx/FINAL COORDINATION LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FINAL COORDINATION LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/LIMIT OF ADVANCE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LIMIT OF ADVANCE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/LINE OF DEPARTURE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LINE OF DEPARTURE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/LINE OF DEPARTURE IS LINE OF CONTACT RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LINE OF DEPARTURE IS LINE OF CONTACT RIGHT: Unsupported .stylx category: Text Placement
+- stylx/FORWARD EDGE OF BATTLE AREA (FEBA) RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/FORWARD EDGE OF BATTLE AREA (FEBA) RIGHT: Unsupported .stylx category: Text Placement
+- stylx/NO-FIRE LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/NO-FIRE LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/INFILTRATION LINE: Unsupported .stylx category: Text Symbol
+- stylx/INFILTRATION LINE: Unsupported .stylx category: Text Placement
+- stylx/LINEAR SMOKE TARGET: Unsupported .stylx category: Text Symbol
+- stylx/LINEAR SMOKE TARGET: Unsupported .stylx category: Text Placement
+- stylx/FINAL PROTECTIVE FIRE: Unsupported .stylx category: Text Symbol
+- stylx/FINAL PROTECTIVE FIRE: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Placement
+- stylx/KILL BOX PURPLE: Unsupported .stylx category: Text Symbol
+- stylx/KILL BOX PURPLE: Unsupported .stylx category: Text Placement
+- stylx/TROPOPAUSE LEVEL: Unsupported .stylx category: Text Symbol
+- stylx/TROPOPAUSE LEVEL: Unsupported .stylx category: Text Placement
+- stylx/TROPOPAUSE LOW: Unsupported .stylx category: Text Symbol
+- stylx/TROPOPAUSE LOW: Unsupported .stylx category: Text Placement
+- stylx/TROPOPAUSE HIGH: Unsupported .stylx category: Text Symbol
+- stylx/TROPOPAUSE HIGH: Unsupported .stylx category: Text Placement
+- stylx/DEFAULT: Unsupported .stylx category: Text Symbol
+- stylx/DEFAULT: Unsupported .stylx category: Text Placement
+- stylx/DEFAULT: Unsupported .stylx category: Text Symbol
+- stylx/DEFAULT: Unsupported .stylx category: Text Placement
+- stylx/HARBOR: Unsupported .stylx category: Text Symbol
+- stylx/HARBOR: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - DTG: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Placement
+- stylx/HARBOR: Unsupported .stylx category: Text Symbol
+- stylx/HARBOR: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - TYPE: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - LOCATION: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/NUCLEAR DETONATIONS - ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/RELEASE EVENTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Symbol
+- stylx/RELEASE EVENTS - UNIQUE DESIGNATION: Unsupported .stylx category: Text Placement
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Symbol
+- stylx/FIRE SUPPORT STATION: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE LEFT: Unsupported .stylx category: Text Placement
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Symbol
+- stylx/LIGHT LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/BATTLE POSITION: Unsupported .stylx category: Text Symbol
+- stylx/BATTLE POSITION: Unsupported .stylx category: Text Placement
+- stylx/AIRSPACE COORDINATION AREA: Unsupported .stylx category: Text Symbol
+- stylx/AIRSPACE COORDINATION AREA: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - SELF DESTRUCT TIME: Unsupported .stylx category: Text Placement
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Symbol
+- stylx/MINEFIELD - AFFILIATION: Unsupported .stylx category: Text Placement
+- stylx/SENSOR ZONE: Unsupported .stylx category: Text Symbol
+- stylx/SENSOR ZONE: Unsupported .stylx category: Text Placement
+- stylx/ZONE OF RESPONSIBILITY: Unsupported .stylx category: Text Symbol
+- stylx/ZONE OF RESPONSIBILITY: Unsupported .stylx category: Text Placement
+- stylx/TARGET BUILD-UP AREA: Unsupported .stylx category: Text Symbol
+- stylx/TARGET BUILD-UP AREA: Unsupported .stylx category: Text Placement
+- stylx/TARGET VALUE AREA: Unsupported .stylx category: Text Symbol
+- stylx/TARGET VALUE AREA: Unsupported .stylx category: Text Placement
+- stylx/CALL FOR FIRE ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CALL FOR FIRE ZONE - TEST: Unsupported .stylx category: Text Placement
+- stylx/CENSOR ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CENSOR ZONE: Unsupported .stylx category: Text Placement
+- stylx/CRITICAL FRIENDLY ZONE: Unsupported .stylx category: Text Symbol
+- stylx/CRITICAL FRIENDLY ZONE: Unsupported .stylx category: Text Placement
+- stylx/KILL BOX BLUE: Unsupported .stylx category: Text Symbol
+- stylx/KILL BOX BLUE: Unsupported .stylx category: Text Placement
+- stylx/KILL BOX PURPLE: Unsupported .stylx category: Text Symbol
+- stylx/KILL BOX PURPLE: Unsupported .stylx category: Text Placement
+- stylx/BATTLE POSITION PREPARED: Unsupported .stylx category: Text Symbol
+- stylx/BATTLE POSITION PREPARED: Unsupported .stylx category: Text Placement
+- stylx/AREA OF INTEREST: Unsupported .stylx category: Text Symbol
+- stylx/AREA OF INTEREST: Unsupported .stylx category: Text Placement
+- stylx/Maritime Points : Acoustic Fix : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Acoustic Fix : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Acoustic Fix : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Acoustic Fix : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Action Point (General) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Action Point (General) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Action Point (General) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Action Point (General) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Aim Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Aim Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Aim Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Aim Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Air Control Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : AEW Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : AEW Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : AEW Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : AEW Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Alternate : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Alternate : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Alternate : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Alternate : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ambulance Exchange Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ambulance Exchange Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ambulance Exchange Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ambulance Exchange Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Transfer Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Transfer Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Transfer Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Ammunition Transfer Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Amnesty Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Amnesty Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Amnesty Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Amnesty Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Ambient Noise : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Ambient Noise : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Ambient Noise : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Ambient Noise : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : ASW (Helo and F/W) Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : ASW (Helo and F/W) Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : ASW (Helo and F/W) Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : ASW (Helo and F/W) Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : With Directional Effects : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine with Anti-handling Device : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Air Transportable Communication : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Air Transportable Communication : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Air Transportable Communication : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Air Transportable Communication : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-High : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-Low : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Bathythermograph Transmitting : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Bathythermograph Transmitting : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Bathythermograph Transmitting : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Bathythermograph Transmitting : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Booby Trap : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Brief Contact : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Brief Contact : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Brief Contact : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Brief Contact : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Cannibalization Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Cannibalization Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Cannibalization Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Cannibalization Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Casualty Collection Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Casualty Collection Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Casualty Collection Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Casualty Collection Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Checkpoint : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Checkpoint : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Checkpoint : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Checkpoint : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Civilian Collection Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Civilian Collection Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Civilian Collection Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Civilian Collection Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : CAP Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : CAP Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : CAP Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : CAP Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Communications Checkpoint : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Communications Checkpoint : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Communications Checkpoint : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Communications Checkpoint : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Contact Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Contact Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Contact Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Contact Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Coordinating Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Coordinating Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Coordinating Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Coordinating Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Datum Lost Contact : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Datum Lost Contact : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Datum Lost Contact : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Datum Lost Contact : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Decision Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Decision Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Decision Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Decision Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment/Troop : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment/Troop : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment/Troop : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment/Troop : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Equipment : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Troop : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Troop : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Troop : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Troop : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Operational : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Operational : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Operational : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Operational : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Thorough : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Thorough : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Thorough : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Decontamination/Site : Thorough : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Destroy : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Detainee Collection Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Detainee Collection Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Detainee Collection Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Detainee Collection Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Distressed Vessel : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Distressed Vessel : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Distressed Vessel : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Distressed Vessel : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ditched Aircraft/Downed Aircraft : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ditched Aircraft/Downed Aircraft : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ditched Aircraft/Downed Aircraft : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ditched Aircraft/Downed Aircraft : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Data Link Reference Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Data Link Reference Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Data Link Reference Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Data Link Reference Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Downed Aircraft Pick-up Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Downed Aircraft Pick-up Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Downed Aircraft Pick-up Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Downed Aircraft Pick-up Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Drop Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Drop Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Drop Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Drop Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Electromagnetic Fix : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Electromagnetic Fix : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Electromagnetic Fix : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Electromagnetic Fix : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Optical Fix : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Optical Fix : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Optical Fix : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Optical Fix : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Enemy Prisoner of War Collection Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Enemy Prisoner of War Collection Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Enemy Prisoner of War Collection Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Enemy Prisoner of War Collection Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Engineer Regulating Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Engineer Regulating Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Engineer Regulating Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Engineer Regulating Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Entry Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Entry Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Entry Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Entry Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Fire Support Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Fire Support Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Fire Support Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Fire Support Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Firing Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Firing Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Firing Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Firing Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Formation : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Formation : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Formation : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Formation : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Fort : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Fort : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Fort : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Fort : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ground Zero : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ground Zero : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ground Zero : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Ground Zero : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : A : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : A : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : A : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : A : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Q : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Q : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Q : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Q : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : X : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : X : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : X : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : X : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Y : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Y : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Y : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor Entrance Point : Y : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Harbor : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Hide Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Hide Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Hide Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Hide Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Iceberg : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Iceberg : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Iceberg : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Iceberg : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Impact Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Impact Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Impact Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Impact Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Interdict : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Launch Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Launch Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Launch Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Launch Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Linkup Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Linkup Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Linkup Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Linkup Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Logistics Release Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Logistics Release Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Logistics Release Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Logistics Release Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Lost Contact : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Lost Contact : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Lost Contact : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Lost Contact : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Maintenance Collection Point (MCP) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Maintenance Collection Point (MCP) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Maintenance Collection Point (MCP) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Maintenance Collection Point (MCP) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Marine Life : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Marine Life : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Marine Life : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Marine Life : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Enemy Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Enemy Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Enemy Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Enemy Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Lines : Mine Cluster : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Fixed Wing : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Fixed Wing : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Fixed Wing : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Fixed Wing : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Rotary Wing : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Rotary Wing : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Rotary Wing : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : MIW - Rotary Wing : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Missile Detection Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Missile Detection Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Missile Detection Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Missile Detection Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Navigational Reference Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Navigational Reference Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Navigational Reference Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Navigational Reference Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Neutralize : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Non-Combatant Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Non-Combatant Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Non-Combatant Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Non-Combatant Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Nuclear Target : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Nuclear Target : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Nuclear Target : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Nuclear Target : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Unspecified) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Unspecified) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Unspecified) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Unspecified) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Oil Rig : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Oil Rig : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Oil Rig : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Oil Rig : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Figure Eight : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Figure Eight : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Figure Eight : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Figure Eight : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Race Track : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Race Track : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Race Track : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Race Track : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Random Closed : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Random Closed : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Random Closed : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit - Random Closed : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Orbit : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Passage Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Passage Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Passage Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Passage Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Pattern Center : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Pattern Center : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Pattern Center : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Pattern Center : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Person in Water/Bailout : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Person in Water/Bailout : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Person in Water/Bailout : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Person in Water/Bailout : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Picket Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Picket Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Picket Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Picket Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Point of Departure : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Point of Departure : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Point of Departure : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Point of Departure : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Point or Single Target : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Point or Single Target : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Point or Single Target : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Areas : Point Targets : Point or Single Target : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Predicted Impact Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Predicted Impact Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Predicted Impact Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Predicted Impact Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Pop-up Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Pop-up Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Pop-up Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Pop-up Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Rally Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Rally Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Rally Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Rally Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Range Only : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Range Only : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Range Only : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Range Only : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Corridor Tab Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Corridor Tab Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Corridor Tab Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Corridor Tab Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Reference Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Reference Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Reference Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Reference Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Refuel on the Move (ROM) Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Refuel on the Move (ROM) Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Refuel on the Move (ROM) Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Refuel on the Move (ROM) Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Release Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Release Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Release Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Release Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Reload Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Reload Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Reload Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Reload Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Replemenshment Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Replemenshment Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Replemenshment Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Replemenshment Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Replenishment at Sea Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Replenishment at Sea Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Replenishment at Sea Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Replenishment at Sea Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rescue Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rescue Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rescue Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rescue Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Rescue : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Rescue : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Rescue : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Rescue : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Diversion Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Diversion Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Diversion Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Diversion Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Position and Intended Movement (PIM) Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Rendezvous Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Waypoint Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Mine-Like : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Mine-Like : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Mine-Like : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sea Mine-Like : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Area : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Area : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Area : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Area : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Center : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Center : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Center : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search Center : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Dip Position : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Dip Position : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Dip Position : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Dip Position : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sinker : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sinker : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sinker : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sinker : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expired : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expired : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expired : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expired : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Kingpin : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Kingpin : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Kingpin : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Kingpin : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Special Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Special Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Special Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Special Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Start Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Start Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Start Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Start Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Strike Initial Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Strike Initial Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Strike Initial Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Strike Initial Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Submarine Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : General Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Fixed Wing : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Fixed Wing : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Fixed Wing : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Fixed Wing : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Rotary Wing : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Rotary Wing : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Rotary Wing : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : SUCAP - Rotary Wing : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class I Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class I Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class I Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class I Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class II Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class II Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class II Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class II Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class III Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class III Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class III Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class III Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IV Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IV Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IV Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IV Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IX Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IX Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IX Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class IX Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class V Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class V Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class V Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class V Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VI Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VI Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VI Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VI Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VII Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VII Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VII Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VII Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VIII Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VIII Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VIII Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class VIII Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class X Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class X Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class X Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : US Class X Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : General Supply : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter Above Ground : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter Above Ground : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter Above Ground : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Shelter Above Ground : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Survey Control Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Survey Control Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Survey Control Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Fires Points : Survey Control Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : TACAN : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : TACAN : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : TACAN : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : TACAN : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tanking : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tanking : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tanking : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tanking : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Target Reference Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Target Reference Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Target Reference Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Target Reference Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tomcat : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tomcat : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tomcat : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Tomcat : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Traffic Control Post (TCP) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Traffic Control Post (TCP) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Traffic Control Post (TCP) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Traffic Control Post (TCP) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Trailer Transfer Point (TTP) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Trailer Transfer Point (TTP) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Trailer Transfer Point (TTP) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Trailer Transfer Point (TTP) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Search : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Below Ground Shelter : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Below Ground Shelter : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Below Ground Shelter : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Below Ground Shelter : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Unit Maintenance Collection Point (UMCP) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Unit Maintenance Collection Point (UMCP) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Unit Maintenance Collection Point (UMCP) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points : Unit Maintenance Collection Point (UMCP) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Unmanned Aerial System (UAS/UA) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Unmanned Aerial System (UAS/UA) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Unmanned Aerial System (UAS/UA) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : Unmanned Aerial System (UAS/UA) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Unspecified Mine : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : VTUA : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : VTUA : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : VTUA : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Airspace Control Points : VTUA : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Waypoint : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Waypoint : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Waypoint : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Waypoint : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Wide Area Antitank Mine : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Destroy : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Interdict : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Neutralize : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Destroy : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Interdict : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Neutralize : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Destroy : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Interdict : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Mission Tasks : Neutralize : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : With Directional Effects : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine with Anti-handling Device : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-High : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-Low : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Booby Trap : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Unspecified Mine : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Wide Area Antitank Mine : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : With Directional Effects : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine with Anti-handling Device : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-High : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-Low : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Booby Trap : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Unspecified Mine : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Wide Area Antitank Mine : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antipersonnel Mine : With Directional Effects : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Antitank Mine with Anti-handling Device : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-High : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Vertical Obstructions : Tower-Low : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Booby Trap : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Unspecified Mine : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Wide Area Antitank Mine : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Areas : Attack Position : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assault Position : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Wire Obstacles : Unspecified Wire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Triple Strand Concertina : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Assembly Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Obstacle Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Belt : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Area Target : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Antitank Obstacles : Completed : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Block : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Effects : Turn : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Disrupt : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Areas : Airfield Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Under Construction : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Ambush : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Vertical Obstructions : Overhead Wire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Apron Fence : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Strand Concertina : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Fence Wire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : High Wire Fence : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Low Wire Fence : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Fence Wire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Abatis : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge or Gap : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Trip Wire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Bomb Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Airhead Line : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Area of Operations : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Free Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Attack by Fire Position : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Restricted Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dynamic Depiction : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Mined Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Minefield - Antipersonnel Mines: Unsupported .stylx category: Obstacles
+- stylx/Minefield - Antitank Mines (Directional): Unsupported .stylx category: Obstacles
+- stylx/Minefield - Antitank with Antihandling Device: Unsupported .stylx category: Obstacles
+- stylx/Minefield - Antitank Mines: Unsupported .stylx category: Obstacles
+- stylx/Minefield - Unspecified: Unsupported .stylx category: Obstacles
+- stylx/Minefield - Wide Area Mines: Unsupported .stylx category: Obstacles
+- stylx/Protection Areas : Obstacle Effects : Fix : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Antitank Wall : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Overhead Wire 2: Unsupported .stylx category: Obstacles
+- stylx/Command and Control Areas : Airfield Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Airfield Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Airfield Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Airhead Line : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Airhead Line : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Airhead Line : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Ambush : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Ambush : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Ambush : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Areas : Area of Operations : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Area of Operations : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Area of Operations : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Area Target : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Area Target : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Area Target : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Bomb Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Bomb Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Bomb Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assault Position : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assault Position : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assault Position : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assembly Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assembly Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Assembly Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Attack by Fire Position : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Attack by Fire Position : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Attack by Fire Position : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Attack Position : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Attack Position : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Attack Position : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Attack Helicopter : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Attack Helicopter : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Attack Helicopter : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Attack Helicopter : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Feint : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Feint : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Feint : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Feint : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Main Attack : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Main Attack : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Main Attack : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Main Attack : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Planned : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Planned : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Planned : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Planned : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Lines : Bearing Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electro-Optical Intercept : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electro-Optical Intercept : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electro-Optical Intercept : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electro-Optical Intercept : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Torpedo : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Torpedo : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Torpedo : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Torpedo : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Boundary : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Boundary : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Boundary : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Boundary : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Bridgehead Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Bridgehead Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Bridgehead Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Bridgehead Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Difficult : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Difficult : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Difficult : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Difficult : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Easy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Easy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Easy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Easy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Impossible : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Impossible : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Impossible : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Bypass : Impossible : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Call for Fire Zone : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fire Lines : Coordinated Fire Line (CFL) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Coordinated Fire Line (CFL) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Coordinated Fire Line (CFL) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Coordinated Fire Line (CFL) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Critical Friendly Zone : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Ferry : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Ferry : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Ferry : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Ferry : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Difficult : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Difficult : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Difficult : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Difficult : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Easy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Easy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Easy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Ford Easy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Lane : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Lane : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Lane : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Lane : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Raft Site : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Raft Site : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Raft Site : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Raft Site : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Dead Space Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Fenced : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Fenced : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Fenced : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Decoy Mined Area : Fenced : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Direction of Attack : Friendly Aviation : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Aviation : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Aviation : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Aviation : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Feint : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Feint : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Feint : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Feint : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Radiation Dose Rate Contour Lines : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiation Dose Rate Contour Lines : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiation Dose Rate Contour Lines : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiation Dose Rate Contour Lines : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Drop Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Drop Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Drop Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Drop Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Deception : Decoy/Dummy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Minefield : Dummy Minefield- Dynamic : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy Minefield- Dynamic : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy Minefield- Dynamic : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy Minefield- Dynamic : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Encirclement : Friendly : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Encirclement : Friendly : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Encirclement : Friendly : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Encirclement : Enemy : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Engagement Area (EA) : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Engagement Area (EA) : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Engagement Area (EA) : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Engagement Area (EA) : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Extraction Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Extraction Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Extraction Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Extraction Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Final Coordination Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Final Coordination Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Final Coordination Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Final Coordination Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Fire Support Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fire Lines : Fire Support Coordination Line (FSCL) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Fire Support Coordination Line (FSCL) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Fire Support Coordination Line (FSCL) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Fire Support Coordination Line (FSCL) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Fortified Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Fortified Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Fortified Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Fortified Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Fortified Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Areas : Forward Arming and Refueling Point : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Forward Arming and Refueling Point : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Forward Arming and Refueling Point : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Forward Arming and Refueling Point : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Forward Line of Troops : Enemy Known : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Line of Troops : Friendly Present : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Line of Troops : Friendly Present : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Line of Troops : Friendly Present : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Position : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Position : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Position : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Fortified Position : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Free Fire Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Holding Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Holding Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Holding Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Holding Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Infiltration Lane : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Infiltration Lane : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Infiltration Lane : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Infiltration Lane : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Kill Box : Irregular-Blue : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Blue : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Blue : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Blue : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Purple : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Purple : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Purple : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Irregular-Purple : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Landing Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Landing Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Landing Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Landing Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Lines : Light Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Light Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Light Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Lines : Light Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Limit of Advance : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Limit of Advance : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Limit of Advance : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Limit of Advance : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Limited Access Area : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Limited Access Area : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Limited Access Area : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Limited Access Area : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Contact : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Contact : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Contact : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Contact : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure/Line of Contact : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure/Line of Contact : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure/Line of Contact : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Line of Departure/Line of Contact : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Target : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Target : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Target : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Target : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Final Protective Fire (FPF) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Final Protective Fire (FPF) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Final Protective Fire (FPF) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Final Protective Fire (FPF) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Smoke Target : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Smoke Target : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Smoke Target : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Linear Targets : Linear Smoke Target : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Low Level Transit Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Low Level Transit Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Low Level Transit Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Low Level Transit Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Halted Convoy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Halted Convoy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Halted Convoy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Halted Convoy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : High-Density Airspace Control Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High-Density Airspace Control Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High-Density Airspace Control Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High-Density Airspace Control Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Detainee Holding Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Detainee Holding Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Detainee Holding Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Detainee Holding Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Minimum-Risk Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Minimum-Risk Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Minimum-Risk Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Minimum-Risk Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Missile Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Missile Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Missile Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Missile Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High Altitude Missile Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High Altitude Missile Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High Altitude Missile Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : High Altitude Missile Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Low Altitude Missile Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Low Altitude Missile Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Low Altitude Missile Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Low Altitude Missile Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Lines : Moving Convoy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Moving Convoy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Moving Convoy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Moving Convoy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Munition Flight Path : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Munition Flight Path : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Munition Flight Path : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Munition Flight Path : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Areas : Named Area of Interest : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Named Area of Interest : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Named Area of Interest : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Named Area of Interest : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Points : Navigational : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Points : Navigational : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Points : Navigational : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Points : Navigational : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : No Fire Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fire Lines : No Fire Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : No Fire Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : No Fire Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : No Fire Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Objective : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Objective : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Objective : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Objective : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Mission Tasks : Block : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Block : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Block : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Block : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Breach : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Breach : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Breach : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Breach : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Bypass : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Bypass : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Bypass : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Bypass : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Canalize : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Canalize : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Canalize : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Canalize : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Clear : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Clear : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Clear : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Clear : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Contain : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Contain : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Contain : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Contain : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack by Fire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack by Fire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack by Fire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack by Fire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Counterattack : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Cover : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Delay : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Delay : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Delay : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Delay : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Disrupt : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Disrupt : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Disrupt : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Disrupt : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Fix : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Fix : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Fix : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Fix : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Assume : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Assume : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Assume : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Assume : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Support : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Support : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Support : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Follow and Support : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Guard : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Isolate : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Isolate : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Isolate : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Isolate : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Occupy : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Occupy : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Occupy : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Occupy : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Penetrate : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Penetrate : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Penetrate : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Penetrate : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Relief in Place (RIP) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Relief in Place (RIP) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Relief in Place (RIP) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Relief in Place (RIP) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Retain : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Retain : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Retain : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Retain : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Retire/Retirement : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Retire/Retirement : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Retire/Retirement : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Retire/Retirement : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Security : Screen : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Secure : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Secure : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Secure : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Secure : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Seize : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Seize : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Seize : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Seize : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw Under Pressure : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw Under Pressure : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw Under Pressure : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Mission Tasks : Withdraw Under Pressure : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Penetration Box : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Penetration Box : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Penetration Box : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Penetration Box : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Phase Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Phase Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Phase Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Phase Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Pick-Up Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Pick-Up Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Pick-Up Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Pick-Up Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Principle Direction of Fire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Principle Direction of Fire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Principle Direction of Fire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Principle Direction of Fire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Probable Line of Deployment : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Probable Line of Deployment : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Probable Line of Deployment : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Probable Line of Deployment : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Release Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Release Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Release Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Release Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Restricted Operations Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Restricted Operations Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Restricted Operations Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Restricted Operations Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fire Lines : Restricted Fire Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Restricted Fire Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Restricted Fire Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Restricted Fire Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Search Area/Reconnaissance Area : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Sensor Zone : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Short Range Air Defense Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Short Range Air Defense Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Short Range Air Defense Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Short Range Air Defense Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Standard Use Army Aircraft Flight Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Standard Use Army Aircraft Flight Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Standard Use Army Aircraft Flight Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Standard Use Army Aircraft Flight Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Battle Position : Strong Point : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Strong Point : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Strong Point : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Battle Position : Strong Point : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Brigade Support Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Brigade Support Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Brigade Support Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Brigade Support Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Division Support Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Division Support Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Division Support Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Division Support Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Regimental Support Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Regimental Support Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Regimental Support Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Regimental Support Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Support by Fire : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Support by Fire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Support by Fire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Support by Fire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Target Build-up Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Targeted Area of Interest : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Targeted Area of Interest : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Targeted Area of Interest : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Command and Control Areas : Targeted Area of Interest : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Terminally Guided Munition Footprint (TGMF) : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Terminally Guided Munition Footprint (TGMF) : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Terminally Guided Munition Footprint (TGMF) : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Terminally Guided Munition Footprint (TGMF) : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Enemy Prisoner of War Holding Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Enemy Prisoner of War Holding Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Enemy Prisoner of War Holding Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Enemy Prisoner of War Holding Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Refugee Holding Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Refugee Holding Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Refugee Holding Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Sustainment Areas : Refugee Holding Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Unmanned Aircraft (UA) Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Unmanned Aircraft (UA) Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Unmanned Aircraft (UA) Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Unmanned Aircraft (UA) Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Weapons Free Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapons Free Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapons Free Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapons Free Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Series of Targets : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Series of Targets : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Series of Targets : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Series of Targets : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Air Corridor : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Air Corridor : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Air Corridor : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Air Corridor : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Artillery Target Intelligence Zone : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Airspace Coordination Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Circular Target : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Circular Target : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Circular Target : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Circular Target : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Dead Space Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Free Fire Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Blue : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Blue : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Blue : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Blue : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Purple : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Purple : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Purple : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Circular-Purple : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Blue : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Blue : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Blue : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Blue : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Purple : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Purple : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Purple : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Kill Box : Rectangular-Purple : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : No Fire Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Position Area For Artillery (PAA) : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Restricted Fire Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Sensor Zone : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Build-up Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Target Value Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Rectangular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Rectangular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Rectangular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Rectangular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Zone of Responsibility : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Irregular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Irregular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Irregular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Irregular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Bridge : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Abatis : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Abatis : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Abatis : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Completed : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Completed : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Completed : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Unspecified Wire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Unspecified Wire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Unspecified Wire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Under Construction : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Under Construction : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Under Construction : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Antitank Wall : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Antitank Wall : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Antitank Obstacles : Antitank Wall : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Belt : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Belt : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Belt : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Obstacle Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Obstacle Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Obstacle Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dynamic Depiction : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dynamic Depiction : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dynamic Depiction : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Bridge or Gap : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge or Gap : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge or Gap : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Mined Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Mined Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Mined Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Effects : Block : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Block : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Block : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Disrupt : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Disrupt : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Disrupt : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Fix : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Fix : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Fix : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Turn : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Turn : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Effects : Turn : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Obstacle Free Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Free Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Free Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Restricted Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Restricted Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Obstacle Restricted Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Points : Vertical Obstructions : Overhead Wire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Vertical Obstructions : Overhead Wire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Points : Vertical Obstructions : Overhead Wire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Wire Obstacles : Double Apron Fence : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Fence Wire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Strand Concertina : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : High Wire Fence : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Low Wire Fence : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Fence Wire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Triple Strand Concertina : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Wire Obstacles : Double Apron Fence : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Fence Wire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Strand Concertina : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : High Wire Fence : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Low Wire Fence : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Fence Wire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Triple Strand Concertina : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Lines : Wire Obstacles : Double Apron Fence : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Fence Wire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Double Strand Concertina : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : High Wire Fence : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Low Wire Fence : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Fence Wire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Triple Strand Concertina : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Trip Wire : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Trip Wire : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Trip Wire : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Hydrography : Ports and Harbors : Anchorage - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Pressure Systems : High Pressure Center : Anticyclone Center (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Aids to Navigation : Beacon (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Belts and Strips (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Bergy Bit (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Ice Concentration : Bergy Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Berths (Anchor) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Berths (Onshore) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Dust or Sand : Blowing Dust or Sand (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Blowing Snow - Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Blowing Snow - Light/Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Cloud Cover : Cloud Coverage : Broken Coverage (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Aids to Navigation : Buoy Default (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Cable Ferry Crossing (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Call in Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Winds : Calm Winds (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Clay (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Icing : Clear Icing : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Clear Icing : Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Clear Icing : Severe (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Cloud Cover : Cloud Coverage : Clear Sky (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Qualifying Terms - Coarse (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Cobbles (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Compact or Wet Snow (with or without Ice) Covering  at Least One-Half of Ground-but Ground not Completely Covered (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Compact or Wet Snow (with or without Ice) Covering Less Than One-Half of Ground (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Dynamic Processes : Convergence (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Coral (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Pressure Systems : Low Pressure Center : Cyclone Center (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Dynamic Processes : Divergence (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Dolphin (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Heavy/Continuous Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Light/Continuous Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Moderate/Continuous Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Drizzle : Intermittent Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Dust or Sand : Dust Devil (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Dust or Sand : Light to Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Dust or Sand : Severe (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Dangers/Hazards : Eddies/Overfalls/Tide Rips (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Even Layer of Compact or Wet Snow Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Even Layer of Loose Dry Snow Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Extremely Dry with Cracks (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Ports and Harbors : Ferry Crossing (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Cloud Cover : Cloud Coverage : Few Coverage (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Qualifying Terms - Fine (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Fishing Harbor - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Floeberg (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Fog : Freezing-Sky Obscured (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Freezing-Sky Visible (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Patchy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Shallow Continuous (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Shallow Patches (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Sky Obscured (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Fog : Sky Visible (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Man-Made Structures : Ford (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Dangers/Hazards : Foul Ground - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Freezing Drizzle : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Drizzle : Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Level (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Rain : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Rain : Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Funnel Cloud (Tornado/Waterspout) (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Glaze (Thin Ice) on Ground (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Gravel (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Growler (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Hail : Light not Associated with Thunder (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Hail : Moderate/Heavy not Associated with Thunder (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Haze (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Pressure Systems : High Pressure Center (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Tropical Storm Systems : Hurricane/Typhoon (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Ice Crystals (Diamond Dust) (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Ice Concentration : Ice Free (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Ice Island (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Ice Pellets (Sleet) : Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Ice Pellets (Sleet) : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Ice Pellets (Sleet) : Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Sea Ice : Ice Thickness (Estimated) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Sea Ice : Ice Thickness (Observed) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : General (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Icebergs (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Topographical Features : Jammed Brash Barrier (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Landing Place (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Landing Ring (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Aids to Navigation : Light (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Aids to Navigation : Light Vessel/Light Ship (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Aids to Navigation : Lighthouse (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Storms : Lightning (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Man-Made Structures : Lock (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Loose Dry Dust or Sand not Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Loose Dry Snow Covering at Least One-Half of Ground-but Ground not Completely Covered (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Loose Dry Snow Covering Less Than One-Half of Ground (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Pressure Systems : Low Pressure Center (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Icebergs : Many Bergy Bits (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Many Growlers (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Many Icebergs (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Icebergs : Many Icebergs - General (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Aids to Navigation : Marker (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Sea Ice : Melt Puddles or Flooded Ice (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Mine-naval (definite): Unsupported .stylx category: Oceanic - Hydrography
+- stylx/Mine-naval (doubtful): Unsupported .stylx category: Oceanic - Hydrography
+- stylx/Weather Symbols : Mist (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Mixed Icing : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Rime Icing : Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Rime Icing : Severe (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Moderate/Thick Loose Dry Dust or Sand Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Turbulence : Mountain Waves (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Mud (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Ports and Harbors : Offshore Loading Facility - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Man-Made Structures : Oil/Gas Rig (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Cloud Cover : Cloud Coverage : Overcast Coverage (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Pebbles (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Aids to Navigation : Perches/Stakes - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Man-Made Structures : Pile/Piling/Post (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Precipitation of Unknown Type and Intensity (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Predominately Ice Covered (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Qualifying Terms - Medium (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Topographical Features : Rafting (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Rain and Snow Mixed : Rain and Snow Showers - Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain and Snow Mixed : Rain and Snow Showers - Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain and Snow Mixed : Rain or Drizzle and Snow - Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Drizzle : Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain Showers : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain Showers : Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain Showers : Torrential (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Intermittent Heavy/Continuous Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Continuous Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Intermittent Moderate/Continuous Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Intermittent Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Intermittent Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Rain : Intermittent Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Dangers/Hazards : Reef (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Topographical Features : Ridges or Hummocks (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Icing : Rime Icing : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Mixed Icing : Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Icing : Mixed Icing : Severe (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Rock (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Dangers/Hazards : Rock Awashed (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Dangers/Hazards : Rock Submerged (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Snow Cover : Sastrugi (with Orientation) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Cloud Cover : Cloud Coverage : Scattered Coverage (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Ice Systems : Sea Ice (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Dynamic Processes : Shearing or Shear Zone (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Shell (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Silt (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Cloud Cover : Cloud Coverage : Sky Totally or Partially Obscured (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Smoke (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Dangers/Hazards : Snags/Stumps (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Snow Cover (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Snow Covering Ground Completely-Deep Drifts (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow Grains (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow Showers : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow Showers : Moderate/Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Heavy/Continuous Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Light/Continuous Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Moderate/Continuous Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Heavy (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Snow : Intermittent Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Squall (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Bottom Features : Bottom Characteristics - Stones (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Surface Dry Without Cracks or Appreciable Dust or Loose Sand (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Surface Flooded (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Surface Frozen (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Surface Moist (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Surface Wet-Standing Water in Small or Large Pools (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : Without Snow or Measurable Ice Cover : Thin Loose Dry Dust or Sand Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Thunderstorm Heavy with Rain/Snow - No Hail (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Thunderstorm Heavy - With Hail (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Thunderstorm Light to Moderate with Rain/Snow - No Hail (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Thunderstorm Light to Moderate - With Hail (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Storms : Thunderstorm - No Precipitation (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Tide and Current : Tide Data Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Tide and Current : Tide Gauge (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Depression (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Freezing Level (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Pressure Systems : High Pressure Center : Tropopause High (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Tropopause Level (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Pressure Systems : Low Pressure Center : Tropopause Low (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Turbulence : Extreme (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Turbulence : Light (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Turbulence : Moderate (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Turbulence : Severe (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Uneven Layer of Compact or Wet Snow Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/State of the Ground : With Snow or Measurable Ice Cover : Uneven Layer of Loose Dry Snow Covering Ground Completely (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Volcanic Eruption : Volcanic Ash (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Weather Symbols : Volcanic Eruption (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Point
+- stylx/Hydrography : Tide and Current : Water Turbulence (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Ice Systems : Ice Concentration : Water with Radar Targets (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Dangers/Hazards : Wreck (Submerged) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Hydrography : Dangers/Hazards : Wreck (Uncovers) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Point
+- stylx/Isopleths : Contour - Upper Air (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Isopleths : Isobar - Surface (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Bounded Areas : Dust or Sand (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas : Fog (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas : Freezing /Frozen Precipitation (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas : Liquid Precipitation - Non-Convective Continuous or Intermittent : Liquid Precipitation - Convective (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas : Turbulence (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas : Instrument Flight Rule (IFR) (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Isopleths : Isodrosotherm (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Isopleths : Isotach (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Isopleths : Isotherm (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Winds : Jet Stream (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Bounded Areas : Liquid Precipitation - Non-Convective Continuous or Intermittent (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Bounded Areas - Operator Defined Dash: Unsupported .stylx category: Atmospheric - Bounded Areas Of Weather
+- stylx/Isopleths - Operator Defined Freeform Dash: Unsupported .stylx category: Atmospheric - Isopleths
+- stylx/Winds : Stream Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Isopleths : Thickness (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Bounded Areas : Thunderstorm (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Man-Made Structures : Canal (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Limits : Maritime Limit Boundary (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Limits : Maritime Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Pressure Systems : Frontal Systems : Cold Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Cold Frontogenesis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Cold Frontolysis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Convergence Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Instability Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Inter-Tropical Discontinuity (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Occluded Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Occluded Frontolysis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Ridge Axis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Severe Squall Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Shear Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Stationary Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Stationary Frontogenesis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Stationary Frontolysis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Lines : Upper Trough Axis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Upper Stationary Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Upper Warm Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Warm Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Warm Frontolysis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Ice Systems : Dynamic Processes : Ice Drift (Direction) (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Man-Made Structures : Submarine Cable (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Limits : Restricted Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Dangers/Hazards : Breakers (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Tide and Current : Current Flow - Ebb (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Tide and Current : Current Flow - Flood (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Breakwater/Groin/Jetty - Above Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Breakwater/Groin/Jetty - Below Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Aids to Navigation : Leading Line (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Seawall (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Ramp - Above Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Ramp - Below Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Pier/Wharf/Quay (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Coastal Hydrography : Coastline (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Depth : Depth Contour (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Depth : Depth Curve (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Openings in the Ice : Cracks  (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Openings in the Ice : Cracks at a Specific Location (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Estimated Ice Edge or Boundary (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Openings in the Ice : Frozen Lead (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Ice Edge or Boundary From Radar (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Openings in the Ice : Lead (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Limits of Radar Observation (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Observed Ice Edge or Boundary: Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Limits of Under Cast (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Ice Systems : Limits : Limits of Visual Observation (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Coastal Hydrography : Island (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Coastal Hydrography : Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Coastal Hydrography : Foreshore - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Ports and Harbors : Offshore Loading Facility - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Dangers/Hazards : Discolored Water (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Dangers/Hazards : Underwater Danger/Hazard (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Dangers/Hazards : Foul Ground - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Limits : Swept Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Man-Made Structures : Submerged Crib (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Limits : Training Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Bounded Areas : Icing (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Area
+- stylx/Hydrography : Depth : Depth Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Storm Positions - Forecast: Unsupported .stylx category: Atmospheric - Weather Symbols
+- stylx/Storm Positions - Past: Unsupported .stylx category: Atmospheric - Weather Symbols
+- stylx/Pressure Systems : Lines : Inter-Tropical Convergence Zone (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Man-Made Structures : Pipelines/Pipe (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Man-Made Structures : Oil/Gas Rig Field (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Limits : Operator-Defined (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Ports and Harbors : Anchorage - Line (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Fish Traps - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Ports and Harbors : Offshore Loading Facility - Line (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Drydock (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Coastal Hydrography : Foreshore - Line (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Aids to Navigation : Perches/Stakes - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Cobbles-Oyster Shells (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Bottom Roughness - Smooth (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Bottom Roughness - Rough (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Bottom Roughness - Moderate (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : Visual Detection Ratio (VDR) Level 1-2 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 2-3 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 3-4 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 4-5 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 5-6 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 6-7 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 7-8 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 8-9 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Bioluminescence : VDR Level 9-10 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Beach Slope : Flat (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Beach Slope : Gentle (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Beach Slope : Moderate (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Oceanography : Beach Slope : Steep (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Clutter (Bottom) - High (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Clutter (Bottom) - Low (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Clutter (Bottom) - Medium (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Impact Burial - 0% (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Impact Burial - 0-10% (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Impact Burial - 10-20% (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Impact Burial - 20-75% (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : Impact Burial - >75% (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Category A (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Category B (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Category C (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type A1 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type A2 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type A3 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type B1 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type B2 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type B3 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type C1 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type C2 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Type C3 (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Boulders (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Clay (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Coarse Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Coarse Silt (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Fine Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Fine Silt (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediment - Land (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Medium Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Medium Silt (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediment - No Data (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Pebbles-Shells (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Sand and Shells (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Solid Rock (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Coarse Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Fine Sand (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Fine Silt (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Ports and Harbors : Anchorage - Area (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Hydrography : Coastal Hydrography : Beach (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Pressure Systems : Frontal Systems : Upper Cold Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Upper Occluded Front (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Pressure Systems : Frontal Systems : Warm Frontogenesis (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Hydrography : Ports and Harbors : Ferry Crossing (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Cable Ferry Crossing (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie): Unsupported .stylx category: Meteorological-Oceanographic : Line
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Unnamed symbol: Unsupported .stylx category: unknown
+- stylx/Maneuver Areas : Action Area : Submarine Action Area (SAA) : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/SUBMARINE ACTION AREA TEXT: Unsupported .stylx category: Text Symbol
+- stylx/SUBMARINE ACTION AREA PLACE: Unsupported .stylx category: Text Placement
+- stylx/Maneuver Areas : Action Area : Submarine Action Area (SAA) : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Submarine Action Area (SAA) : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Submarine Action Area (SAA) : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Points : Biological Event : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Air Corridors : Weapon Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapon Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapon Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Weapon Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/WEAPON ENGAGEMENT ZONE TEXT: Unsupported .stylx category: Text Symbol
+- stylx/WEAPON ENGAGEMENT ZONE PLACE: Unsupported .stylx category: Text Placement
+- stylx/Fires Areas : Area Targets : Smoke Target : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Target : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Target : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Target : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Ellipse/Circle : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Ellipse/Circle : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Ellipse/Circle : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Ellipse/Circle : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/OUTSIDE AREA: Unsupported .stylx category: Text Placement
+- stylx/Maritime Areas : Launch Area : Ellipse/Circle : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Launch Area : Ellipse/Circle : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Launch Area : Ellipse/Circle : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Launch Area : Ellipse/Circle : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Censor Zone : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Base Defense Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Base Defense Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Base Defense Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Base Defense Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Air-to-Air Restricted Operating Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Air-to-Air Restricted Operating Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Air-to-Air Restricted Operating Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Air-to-Air Restricted Operating Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : No Attack (NOTACK) Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : No Attack (NOTACK) Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : No Attack (NOTACK) Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : No Attack (NOTACK) Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Circular : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Call for Fire Zone : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/CENTERED CONTROL MEASURE TEXT: Unsupported .stylx category: Text Symbol
+- stylx/LEFT CONTROL MEASURE TEXT: Unsupported .stylx category: Text Symbol
+- stylx/Protection Points : Chemical Event : Toxic Industrial Material : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Joint Engagement Zone : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Joint Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Joint Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Joint Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Area : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Area : Friendly Planned or On Order: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Area : Enemy Known or Confirmed: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Area : Enemy Suspected: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Occupied Assembly Area : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Proposed or On Order Assembly Area : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Encirclement : Enemy: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Unmanned Aircraft Restricted Operating Zone : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Fighter Engagement Zone : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Occupied Assembly Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Occupied Assembly Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Occupied Assembly Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Proposed or On Order Assembly Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Proposed or On Order Assembly Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Proposed or On Order Assembly Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Unmanned Aircraft Restricted Operating Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Unmanned Aircraft Restricted Operating Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Unmanned Aircraft Restricted Operating Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Fighter Engagement Zone : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Fighter Engagement Zone : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Air Corridors : Fighter Engagement Zone : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Rectangle : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Rectangle : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Rectangle : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Defended Area : Rectangle : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Ellipse/Circle : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Ellipse/Circle : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Ellipse/Circle : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Ellipse/Circle : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Rectangle : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Rectangle : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Rectangle : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Ship Area of Interest : Rectangle : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Active Maneuver Area: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Cued Acquisition Doctrine: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Fire Support Area : Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Critical Friendly Zone : Circular: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Planned : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Planned : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Planned : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Known Enemy: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Suspected or Templated Enemy: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Forward Line of Troops : Enemy Known: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Enemy Confirmed: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Direction of Attack : Enemy Templated or Suspected: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Enemy Confirmed: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Axis of Advance : Enemy Templated or Suspected: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Safe Lane : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Safe Lane : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Safe Lane : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Safe Lane : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Transit Corridor : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Transit Corridor : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Transit Corridor : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Air Corridors : Transit Corridor : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy/Feint : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy/Feint : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy/Feint : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Wire Obstacles : Single Concertina : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Intelligence Lines : Intelligence Coordination Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Intelligence Lines : Intelligence Coordination Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Intelligence Lines : Intelligence Coordination Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : One Way Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radiological Contaminated Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Nuclear Contaminated Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Nuclear Contaminated Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Nuclear Contaminated Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Nuclear Contaminated Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemical Contaminated Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemical Contaminated Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemical Contaminated Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemical Contaminated Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Biological Contaminated Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Dummy Minefield : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Planned : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Point R Route : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Point R Route : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Point R Route : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Point R Route : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Arial 8.25 Bold: Unsupported .stylx category: Text Symbol
+- stylx/Center of Polygon: Unsupported .stylx category: Text Placement
+- stylx/AIR CORRIDOR NEW: Unsupported .stylx category: Text Symbol
+- stylx/Maritime Areas : Radar Search Doctrine: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Radar Search Doctrine: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Radar Search Doctrine: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas : Radar Search Doctrine: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Smoke Planned or On Order : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Completed : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Completed : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Completed : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Minefield : Completed : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Airspace Control Lines: Identification Friend or Foe Off Line: Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe Off Line: Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe Off Line: Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe Off Line: Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe On Line: Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe On Line: Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe On Line: Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Airspace Control Lines: Identification Friend or Foe On Line: Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Battlefield Coordination Line : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Battlefield Coordination Line : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Battlefield Coordination Line : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Fire Lines : Battlefield Coordination Line : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Bridge : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Areas : Limited Access Area : Friend: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Limited Access Area : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Areas : Limited Access Area : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/ Maneuver Areas : Limited Access Area : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maritime Areas: Ship Area of Interest: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target - Single Target : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target - Single Target : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target - Single Target : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Area Targets : Rectangular Target - Single Target : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Circular : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Circular : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Circular : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Circular : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Sector : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Sector : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Sector : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Fires Areas : Weapon/Sensor Range fan-Sector : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas: Minimum Safe Distance Zone: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Friendly: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Area
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic Warfare: Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic Warfare: Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic Warfare: Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Electronic Warfare: Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Deception : Decoy/Dummy/Feint : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Jammer : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Jammer : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Jammer : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Jammer : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Radio Detention Finder : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Radio Detention Finder : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Radio Detention Finder : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Maritime Lines : Bearing Line : Radio Detention Finder : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Mine Cluster : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Mine Cluster : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Mine Cluster : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Lines : Mine Cluster : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : One Way Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : One Way Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : One Way Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Two Way Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Two Way Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Two Way Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Two Way Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Alternating Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Alternating Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Alternating Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Alternating Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : One Way Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : One Way Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : One Way Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : One Way Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Two Way Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Two Way Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Two Way Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Two Way Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Alternating Traffic : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Alternating Traffic : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Alternating Traffic : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Alternating Traffic : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Points : Distress Call : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Distress Call : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Distress Call : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Distress Call : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Entry Control Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Entry Control Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Entry Control Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Entry Control Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Barra : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Barra : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Barra : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Barra : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Chemical Event : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Biological Event : Toxic Industrial Material : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Event : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Fallout Producing Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Fallout Producing Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Fallout Producing Event : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Nuclear Fallout Producing Event : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Toxic Industrial Material : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Toxic Industrial Material : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Toxic Industrial Material : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points : Radiological : Toxic Industrial Material : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Forward Troop : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Forward Troop : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Forward Troop : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Forward Troop : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Main Equipment : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Main Equipment : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Main Equipment : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Main Equipment : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Wounded Personell : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Wounded Personell : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Wounded Personell : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Protection Points: Decontamination/Site : Wounded Personell : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class I Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class I Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class I Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class I Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class II Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class II Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class II Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class II Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class III Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class III Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class III Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class III Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class IV Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class IV Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class IV Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class IV Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class V Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class V Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class V Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Class V Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Multiple Class Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Multiple Class Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Multiple Class Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: General Supply: NATO Multiple Class Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Supply Point : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Supply Point : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Supply Point : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Sustainment Points: Medical Supply Point : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Maneuver Lines : Forward Line of Troops : Enemy Suspected or Templated: Unsupported .stylx category: Control Measure : Line
+- stylx/Maneuver Lines : Forward Line of Troops : Friendly Planned or on Order : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Main Supply Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Sustainment Lines : Alternate Supply Route : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Command and Control Points : Point of Interest : Launch Event : Friend: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Launch Event : Hostile: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Launch Event : Neutral: Unsupported .stylx category: Control Measure : Point
+- stylx/Command and Control Points : Point of Interest : Launch Event : Unknown: Unsupported .stylx category: Control Measure : Point
+- stylx/Intelligence Lines : Intelligence Coordination Line : Friendly: Unsupported .stylx category: Control Measure : Line
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Symbol
+- stylx/UNIQUE DESIGNATION, SPEED: Unsupported .stylx category: Text Placement
+- stylx/EQUIPMENT TYPE
+: Unsupported .stylx category: Text Symbol
+- stylx/EQUIPMENT TYPE: Unsupported .stylx category: Text Placement
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Symbol
+- stylx/DTG, ALTITUDE/DEPTH, LOCATION: Unsupported .stylx category: Text Placement
+- stylx/QUANTITY: Unsupported .stylx category: Text Symbol
+- stylx/QUANTITY: Unsupported .stylx category: Text Placement
+- stylx/STAFF COMMENTS
+: Unsupported .stylx category: Text Symbol
+- stylx/STAFF COMMENTS
+: Unsupported .stylx category: Text Placement
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Symbol
+- stylx/ADDITIONAL INFORMATION: Unsupported .stylx category: Text Placement
+- stylx/North Label w large Offset: Unsupported .stylx category: Text Placement
+- stylx/North Label w small Offset: Unsupported .stylx category: Text Placement
+- stylx/Northeast Label: Unsupported .stylx category: Text Placement
+- stylx/NuclearBioRadio Bottom Left: Unsupported .stylx category: Text Placement
+- stylx/Y bottom: Unsupported .stylx category: Text Placement
+- stylx/additional info bottom right: Unsupported .stylx category: Text Placement
+- stylx/Right Side of Area: Unsupported .stylx category: Text Placement
+- stylx/PHASE LINE RIGHT: Unsupported .stylx category: Text Placement
+- stylx/Protection Areas : Biologically Contaminated Area (2525C): Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Chemically Contaminated Area (2525C): Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Radioactive Area (2525C): Unsupported .stylx category: Control Measure : Area
+- stylx/Protection Areas : Assault Crossing : Friend: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Assault Crossing : Hostile: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Assault Crossing : Unknown: Unsupported .stylx category: Control Measure : Line
+- stylx/Protection Areas : Assault Crossing : Neutral: Unsupported .stylx category: Control Measure : Line
+- stylx/Pressure Systems : Lines : Trough Axis: Unsupported .stylx category: Meteorological - Atmospheric : Line
+- stylx/Pressure Systems : Lines : Convergance Line (Charlie): Unsupported .stylx category: Meteorological-Atmospheric : Line
+- stylx/Isopleths - Operator Defined Freeform Solid: Unsupported .stylx category: Atmospheric - Isopleths
+- stylx/Isopleths - Operator Defined Freeform Dash: Unsupported .stylx category: Atmospheric - Isopleths
+- stylx/Hydrography : Dangers/Hazards : Reef: Unsupported .stylx category: Meteorological - Oceanographic : Line
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Outermost: Unsupported .stylx category: Meteorological - Atmospheric : Area
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Second: Unsupported .stylx category: Meteorological - Atmospheric : Area
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Innermost - Black: Unsupported .stylx category: Meteorological - Atmospheric : Area
+- stylx/Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Innermost - Red: Unsupported .stylx category: Meteorological - Atmospheric : Area
+- stylx/Hydrography : Dangers/Hazards : Kelp/Seaweed - Area: Unsupported .stylx category: Meteorological-Oceanographic : Area
+- stylx/Bounded Areas : Marginal Visual Flight Rule (MVFR): Unsupported .stylx category: Meteorological-Atmospheric : Area
+
+## statistics
+- Elements: 0; colors: 0; skipped: 2916
+
+## scaleHints
+- 无
+
+## notes
+- Extracted 0 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics.
+
+## datasources
+- 无
+
+## bindings
+- 无
+
+## unresolved
+- target tile source url/type: 桌面样式不含瓦片源定义,转换需另行供给
+- crs/tiling: 坐标参考与切片方案未定
+- glyphs: 字体供给未定
+- sprites: 符号精灵图供给未定
+
+## 下一步：Agent 补写清单
+- 补写未决项：target tile source url/type
+- 补写未决项：crs/tiling
+- 补写未决项：glyphs
+- 补写未决项：sprites
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EQUIPMENT TYPE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EQUIPMENT TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EVALUATION RATING (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：REINFORCED, STAFF COMMENTS (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：REINFORCED, STAFF COMMENTS (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HIGHER FORMATION, COMBAT EFFECTIVENESS, IFF/SIF (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HIGHER FORMATION, COMBAT EFFECTIVENESS, IFF/SIF (Unsupported .stylx category: Text Placement)
+- 确认跳过项：IFF/SIF (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：IFF/SIF (Unsupported .stylx category: Text Placement)
+- 确认跳过项：STAFF COMMENTS (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：STAFF COMMENTS (Unsupported .stylx category: Text Placement)
+- 确认跳过项：COMBAT EFFECTIVENESS, IFF/SIF (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：COMBAT EFFECTIVENESS, IFF/SIF (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EQUIPMENT TYPE, PLATFORM TYPE, COMMON IDENTIFIER (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EQUIPMENT TYPE, PLATFORM TYPE, COMMON IDENTIFIER (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ADDITIONAL INFORMATION, EQUIPMENT TEARDOWN TIME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ADDITIONAL INFORMATION, EQUIPMENT TEARDOWN TIME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SIGINT MOBILITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SIGINT MOBILITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：WAYPOINT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：WAYPOINT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CONTACT POINT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CONTACT POINT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DECISION POINT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DECISION POINT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ACTION POINTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ACTION POINTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ACTION POINTS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ACTION POINTS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ACTION POINTS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ACTION POINTS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：POINT OF INTEREST (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：POINT OF INTEREST (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGET (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGET (Unsupported .stylx category: Text Placement)
+- 确认跳过项：POINT OF DEPARTURE - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：POINT OF DEPARTURE - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：POINT OF DEPARTURE - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENGINEER REGULATING POINT - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENGINEER REGULATING POINT - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ENGINEER REGULATING POINT - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENGINEER REGULATING POINT - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ENGINEER REGULATING POINT - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENGINEER REGULATING POINT - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RELEASE EVENTS - LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RELEASE EVENTS - LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DECON SITE - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DECON SITE - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DECON SITE - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DECON SITE - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DECON SITE - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DECON SITE - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CSS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CSS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CSS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CSS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CSS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CSS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPLY POINTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPLY POINTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPLY POINTS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPLY POINTS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPLY POINTS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPLY POINTS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINE OF DEPARTURE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINE OF DEPARTURE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PHASE LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：PHASE LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PHASE LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：PHASE LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT LINES PL LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT LINES PL LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT LINES PL RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT LINES PL RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：COORDINATED FIRE LINE DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：COORDINATED FIRE LINE DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：COORDINATED FIRE LINE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：COORDINATED FIRE LINE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT LINES DTG RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT LINES DTG RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT LINES DTG LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT LINES DTG LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT COORDINATION LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT COORDINATION LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT COORDINATION LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT COORDINATION LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RESTRICTIVE FIRE LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RESTRICTIVE FIRE LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RESTRICTIVE FIRE LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RESTRICTIVE FIRE LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FORWARD LINE OF OWN TROOPS RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FORWARD LINE OF OWN TROOPS RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FORWARD LINE OF OWN TROOPS LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FORWARD LINE OF OWN TROOPS LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MAIN SUPPLY ROUTE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MAIN SUPPLY ROUTE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AIR CORRIDOR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AIR CORRIDOR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LOW LEVEL TRANSIT ROUTE (LLTR) (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LOW LEVEL TRANSIT ROUTE (LLTR) (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINIMUM RISK ROUTE (MRR) (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINIMUM RISK ROUTE (MRR) (Unsupported .stylx category: Text Placement)
+- 确认跳过项：STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR) (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR) (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AVIATION LINES INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AVIATION LINES INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CONVOY ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CONVOY ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CONVOY DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CONVOY DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FOLLOW AND ASSUME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FOLLOW AND ASSUME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FOLLOW AND SUPPORT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FOLLOW AND SUPPORT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：COUNTERATTACK (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：COUNTERATTACK (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：UNMANNED AIRCRAFT ROUTE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNMANNED AIRCRAFT ROUTE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DELAY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DELAY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BOUNDARIES - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BOUNDARIES - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BOUNDARIES - UNIQUE DESIGNATION 2 (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BOUNDARIES - UNIQUE DESIGNATION 2 (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AXIS OF ADVANCE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AXIS OF ADVANCE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：INFILTRATION LINE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：INFILTRATION LINE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PROBABLE LINE OF DEPLOYMENT LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：PROBABLE LINE OF DEPLOYMENT LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PROBABLE LINE OF DEPLOYMENT RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：PROBABLE LINE OF DEPLOYMENT RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HOLDING LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HOLDING LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HOLDING LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HOLDING LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RELEASE LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RELEASE LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RELEASE LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RELEASE LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BRIDGEHEAD LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BRIDGEHEAD LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BRIDGEHEAD RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BRIDGEHEAD RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELDS GAP (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELDS GAP (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MUNITION FLIGHT PATH (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MUNITION FLIGHT PATH (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ASSAULT POSITION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ASSAULT POSITION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ATTACK POSITION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ATTACK POSITION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：OBJECTIVE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：OBJECTIVE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ASSEMBLY AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ASSEMBLY AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DROP ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DROP ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ENGAGEMENT AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENGAGEMENT AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HIGH DENSITY AIRSPACE CONTROL ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HIGH DENSITY AIRSPACE CONTROL ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MISSILE ENGAGEMENT ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MISSILE ENGAGEMENT ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HIGH ALTITUDE MEZ (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HIGH ALTITUDE MEZ (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LOW ALTITUDE MEZ (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LOW ALTITUDE MEZ (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RESTRICTED OPERATIONS ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RESTRICTED OPERATIONS ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：WEAPONS FREE ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：WEAPONS FREE ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PICKUP ZONE (PZ) (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：PICKUP ZONE (PZ) (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LANDING ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LANDING ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NAMED AREA OF INTEREST (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NAMED AREA OF INTEREST (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGETED AREA OF INTEREST (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGETED AREA OF INTEREST (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FREE FIRE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FREE FIRE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NO-FIRE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NO-FIRE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AREA TARGET (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AREA TARGET (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SERIES OR GROUP OF TARGETS (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SERIES OR GROUP OF TARGETS (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RESTRICTIVE FIRE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RESTRICTIVE FIRE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FORWARD ARMING AND REFUELING AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FORWARD ARMING AND REFUELING AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPORT AREA BRIGADE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPORT AREA BRIGADE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPORT AREA DIVISION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPORT AREA DIVISION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SUPPORT AREA REGIMENTAL (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUPPORT AREA REGIMENTAL (Unsupported .stylx category: Text Placement)
+- 确认跳过项：GENERAL OBSTACLE BELT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：GENERAL OBSTACLE BELT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EXTRACTION ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EXTRACTION ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AREA OF OPERATIONS (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AREA OF OPERATIONS (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AIRHEAD (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AIRHEAD (Unsupported .stylx category: Text Placement)
+- 确认跳过项：OBSTACLE FREE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：OBSTACLE FREE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：OBSTACLE RESTRICTED AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：OBSTACLE RESTRICTED AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DOSE RATE CONTOUR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DOSE RATE CONTOUR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AREA TARGET SMOKE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AREA TARGET SMOKE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AREA TARGET BOMB (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AREA TARGET BOMB (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SENSOR ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SENSOR ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DEAD SPACE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DEAD SPACE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ZONE OF RESPONSIBILITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ZONE OF RESPONSIBILITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGET BUILD-UP AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGET BUILD-UP AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGET VALUE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGET VALUE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TERMINALLY GUIDED MUNITION FOOTPRINT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TERMINALLY GUIDED MUNITION FOOTPRINT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ARTILLERY TARGET INTELLIGENCE ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ARTILLERY TARGET INTELLIGENCE ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CALL FOR FIRE ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CALL FOR FIRE ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CENSOR ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CENSOR ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CRITICAL FRIENDLY ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CRITICAL FRIENDLY ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：KILL BOX BLUE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：KILL BOX BLUE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DETAINEE HOLDING AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DETAINEE HOLDING AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ENEMY PRISONER OF WAR HOLDING AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ENEMY PRISONER OF WAR HOLDING AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：REFUGEE HOLDING AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：REFUGEE HOLDING AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FINAL COORDINATION LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FINAL COORDINATION LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIMIT OF ADVANCE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIMIT OF ADVANCE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINE OF DEPARTURE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINE OF DEPARTURE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINE OF DEPARTURE IS LINE OF CONTACT LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINE OF DEPARTURE IS LINE OF CONTACT LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FORWARD EDGE OF BATTLE AREA (FEBA) LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FORWARD EDGE OF BATTLE AREA (FEBA) LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINEAR TARGET (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINEAR TARGET (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NO-FIRE LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NO-FIRE LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR) (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：STANDARD USE ARMY AIRCRAFT FLIGHT ROUTE (SAAFR) (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AVIATION LINES INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AVIATION LINES INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CONVOY ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CONVOY ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CONVOY DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CONVOY DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FINAL COORDINATION LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FINAL COORDINATION LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIMIT OF ADVANCE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIMIT OF ADVANCE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINE OF DEPARTURE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINE OF DEPARTURE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINE OF DEPARTURE IS LINE OF CONTACT RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINE OF DEPARTURE IS LINE OF CONTACT RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FORWARD EDGE OF BATTLE AREA (FEBA) RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FORWARD EDGE OF BATTLE AREA (FEBA) RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NO-FIRE LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NO-FIRE LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：INFILTRATION LINE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：INFILTRATION LINE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LINEAR SMOKE TARGET (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LINEAR SMOKE TARGET (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FINAL PROTECTIVE FIRE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FINAL PROTECTIVE FIRE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：KILL BOX PURPLE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：KILL BOX PURPLE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TROPOPAUSE LEVEL (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TROPOPAUSE LEVEL (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TROPOPAUSE LOW (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TROPOPAUSE LOW (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TROPOPAUSE HIGH (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TROPOPAUSE HIGH (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DEFAULT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DEFAULT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DEFAULT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DEFAULT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - DTG (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：HARBOR (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：NUCLEAR DETONATIONS - ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：RELEASE EVENTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：RELEASE EVENTS - UNIQUE DESIGNATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：FIRE SUPPORT STATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE LEFT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LIGHT LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BATTLE POSITION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BATTLE POSITION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AIRSPACE COORDINATION AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AIRSPACE COORDINATION AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - SELF DESTRUCT TIME (Unsupported .stylx category: Text Placement)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：MINEFIELD - AFFILIATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：SENSOR ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SENSOR ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ZONE OF RESPONSIBILITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ZONE OF RESPONSIBILITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGET BUILD-UP AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGET BUILD-UP AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：TARGET VALUE AREA (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：TARGET VALUE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CALL FOR FIRE ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CALL FOR FIRE ZONE - TEST (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CENSOR ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CENSOR ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：CRITICAL FRIENDLY ZONE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：CRITICAL FRIENDLY ZONE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：KILL BOX BLUE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：KILL BOX BLUE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：KILL BOX PURPLE (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：KILL BOX PURPLE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：BATTLE POSITION PREPARED (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：BATTLE POSITION PREPARED (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AREA OF INTEREST (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：AREA OF INTEREST (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Maritime Points : Acoustic Fix : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Acoustic Fix : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Acoustic Fix : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Acoustic Fix : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Action Point (General) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Action Point (General) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Action Point (General) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Action Point (General) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Aim Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Aim Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Aim Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Aim Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Air Control Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : AEW Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : AEW Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : AEW Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : AEW Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Alternate : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Alternate : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Alternate : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Alternate : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ambulance Exchange Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ambulance Exchange Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ambulance Exchange Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ambulance Exchange Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Transfer Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Transfer Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Transfer Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Ammunition Transfer Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Amnesty Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Amnesty Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Amnesty Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Amnesty Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Ambient Noise : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Ambient Noise : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Ambient Noise : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Ambient Noise : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : ASW (Helo and F/W) Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : ASW (Helo and F/W) Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : ASW (Helo and F/W) Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : ASW (Helo and F/W) Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Antisubmarine Warfare- Rotary Wing : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : With Directional Effects : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine with Anti-handling Device : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Antisubmarine Warfare Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Air Transportable Communication : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Air Transportable Communication : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Air Transportable Communication : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Air Transportable Communication : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-High : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-Low : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Bathythermograph Transmitting : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Bathythermograph Transmitting : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Bathythermograph Transmitting : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Bathythermograph Transmitting : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Booby Trap : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO)/Installation Manmade : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-Mine Like Bottom Object (NOMBO) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Brief Contact : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Brief Contact : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Brief Contact : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Brief Contact : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Cannibalization Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Cannibalization Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Cannibalization Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Cannibalization Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Casualty Collection Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Casualty Collection Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Casualty Collection Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Casualty Collection Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : CBRN Observation Outpost : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Checkpoint : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Checkpoint : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Checkpoint : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Checkpoint : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Civilian Collection Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Civilian Collection Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Civilian Collection Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Civilian Collection Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : CAP Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : CAP Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : CAP Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : CAP Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Sonobuoy Directional Command Active Sonobuoy System (CASS) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Communications Checkpoint : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Communications Checkpoint : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Communications Checkpoint : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Communications Checkpoint : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Contact Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Contact Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Contact Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Contact Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Coordinating Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Coordinating Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Coordinating Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Coordinating Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Datum Lost Contact : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Datum Lost Contact : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Datum Lost Contact : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Datum Lost Contact : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Decision Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Decision Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Decision Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Decision Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment/Troop : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment/Troop : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment/Troop : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment/Troop : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Equipment : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Troop : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Troop : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Troop : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Troop : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Operational : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Operational : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Operational : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Operational : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Thorough : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Thorough : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Thorough : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Decontamination/Site : Thorough : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Destroy : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Detainee Collection Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Detainee Collection Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Detainee Collection Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Detainee Collection Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Directional Command Active Sonobuoy System (DICASS) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Digital Frequency Analysis and Recording (DIFAR) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Distressed Vessel : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Distressed Vessel : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Distressed Vessel : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Distressed Vessel : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ditched Aircraft/Downed Aircraft : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ditched Aircraft/Downed Aircraft : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ditched Aircraft/Downed Aircraft : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ditched Aircraft/Downed Aircraft : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Data Link Reference Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Data Link Reference Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Data Link Reference Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Data Link Reference Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Downed Aircraft Pick-up Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Downed Aircraft Pick-up Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Downed Aircraft Pick-up Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Downed Aircraft Pick-up Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Drop Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Drop Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Drop Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Drop Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Electromagnetic Fix : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Electromagnetic Fix : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Electromagnetic Fix : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Electromagnetic Fix : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Optical Fix : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Optical Fix : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Optical Fix : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Optical Fix : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Enemy Prisoner of War Collection Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Enemy Prisoner of War Collection Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Enemy Prisoner of War Collection Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Enemy Prisoner of War Collection Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Engineer Regulating Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Engineer Regulating Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Engineer Regulating Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Engineer Regulating Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Entry Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Entry Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Entry Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Entry Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Fire Support Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Fire Support Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Fire Support Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Fire Support Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Firing Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Firing Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Firing Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Firing Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Formation : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Formation : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Formation : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Formation : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Fort : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Fort : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Fort : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Fort : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Forward Observer Outpost : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ground Zero : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ground Zero : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ground Zero : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Ground Zero : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : A : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : A : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : A : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : A : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Q : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Q : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Q : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Q : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : X : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : X : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : X : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : X : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Y : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Y : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Y : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor Entrance Point : Y : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Harbor : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Hide Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Hide Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Hide Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Hide Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Iceberg : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Iceberg : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Iceberg : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Iceberg : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Impact Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Impact Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Impact Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Impact Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Interdict : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Launch Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Launch Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Launch Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Launch Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Linkup Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Linkup Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Linkup Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Linkup Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Logistics Release Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Logistics Release Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Logistics Release Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Logistics Release Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Lost Contact : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Lost Contact : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Lost Contact : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Lost Contact : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Low Frequency Analysis and Recording (LOFAR) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Maintenance Collection Point (MCP) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Maintenance Collection Point (MCP) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Maintenance Collection Point (MCP) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Maintenance Collection Point (MCP) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Marine Life : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Marine Life : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Marine Life : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Marine Life : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Enemy Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Enemy Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Enemy Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Enemy Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Lines : Mine Cluster : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Fixed Wing : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Fixed Wing : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Fixed Wing : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Fixed Wing : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Rotary Wing : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Rotary Wing : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Rotary Wing : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : MIW - Rotary Wing : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Missile Detection Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Missile Detection Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Missile Detection Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Missile Detection Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Navigational Reference Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Navigational Reference Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Navigational Reference Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Navigational Reference Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Neutralize : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Non-Combatant Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Non-Combatant Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Non-Combatant Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Non-Combatant Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Nuclear Target : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Nuclear Target : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Nuclear Target : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Nuclear Target : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Combat Outpost : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Reconnaissance Outpost : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Unspecified) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Unspecified) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Unspecified) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Unspecified) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Oil Rig : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Oil Rig : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Oil Rig : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Oil Rig : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Figure Eight : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Figure Eight : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Figure Eight : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Figure Eight : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Race Track : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Race Track : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Race Track : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Race Track : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Random Closed : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Random Closed : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Random Closed : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit - Random Closed : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Orbit : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Passage Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Passage Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Passage Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Passage Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Pattern Center : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Pattern Center : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Pattern Center : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Pattern Center : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Person in Water/Bailout : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Person in Water/Bailout : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Person in Water/Bailout : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Person in Water/Bailout : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Picket Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Picket Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Picket Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Picket Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Point of Departure : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Point of Departure : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Point of Departure : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Point of Departure : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Point or Single Target : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Point or Single Target : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Point or Single Target : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Areas : Point Targets : Point or Single Target : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Predicted Impact Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Predicted Impact Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Predicted Impact Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Predicted Impact Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Pop-up Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Pop-up Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Pop-up Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Pop-up Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Rally Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Rally Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Rally Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Rally Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Range Only : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Range Only : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Range Only : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Range Only : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Rearm-Refuel and Resupply Point (R3P) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Corridor Tab Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Corridor Tab Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Corridor Tab Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Corridor Tab Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Reference Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Reference Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Reference Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Reference Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Refuel on the Move (ROM) Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Refuel on the Move (ROM) Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Refuel on the Move (ROM) Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Refuel on the Move (ROM) Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Release Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Release Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Release Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Release Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Reload Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Reload Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Reload Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Reload Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Replemenshment Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Replemenshment Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Replemenshment Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Replemenshment Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Replenishment at Sea Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Replenishment at Sea Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Replenishment at Sea Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Replenishment at Sea Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rescue Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rescue Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rescue Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rescue Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Rescue : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Rescue : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Rescue : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Rescue : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Diversion Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Diversion Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Diversion Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Diversion Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Position and Intended Movement (PIM) Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Rendezvous Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Waypoint Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Anomaly (Wake-Current-Knuckle) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Mine-Like : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Mine-Like : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Mine-Like : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sea Mine-Like : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Area : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Area : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Area : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Area : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Center : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Center : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Center : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search Center : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Dip Position : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Dip Position : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Dip Position : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Dip Position : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sinker : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sinker : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sinker : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sinker : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expired : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expired : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expired : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expired : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Kingpin : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Kingpin : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Kingpin : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Kingpin : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Special Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Special Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Special Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Special Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Start Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Start Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Start Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Start Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Strike Initial Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Strike Initial Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Strike Initial Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Strike Initial Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Submarine Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : General Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Fixed Wing : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Fixed Wing : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Fixed Wing : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Fixed Wing : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Rotary Wing : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Rotary Wing : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Rotary Wing : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : SUCAP - Rotary Wing : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class I Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class I Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class I Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class I Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class II Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class II Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class II Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class II Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class III Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class III Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class III Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class III Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IV Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IV Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IV Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IV Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IX Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IX Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IX Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class IX Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class V Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class V Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class V Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class V Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VI Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VI Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VI Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VI Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VII Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VII Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VII Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VII Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VIII Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VIII Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VIII Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class VIII Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class X Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class X Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class X Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : US Class X Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : General Supply : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter Above Ground : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter Above Ground : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter Above Ground : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Shelter Above Ground : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Survey Control Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Survey Control Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Survey Control Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Fires Points : Survey Control Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : TACAN : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : TACAN : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : TACAN : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : TACAN : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tanking : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tanking : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tanking : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tanking : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Target Reference Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Target Reference Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Target Reference Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Target Reference Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tomcat : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tomcat : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tomcat : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Tomcat : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Traffic Control Post (TCP) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Traffic Control Post (TCP) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Traffic Control Post (TCP) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Traffic Control Post (TCP) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Trailer Transfer Point (TTP) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Trailer Transfer Point (TTP) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Trailer Transfer Point (TTP) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Trailer Transfer Point (TTP) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Search : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Below Ground Shelter : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Below Ground Shelter : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Below Ground Shelter : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Below Ground Shelter : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Unit Maintenance Collection Point (UMCP) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Unit Maintenance Collection Point (UMCP) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Unit Maintenance Collection Point (UMCP) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points : Unit Maintenance Collection Point (UMCP) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Unmanned Aerial System (UAS/UA) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Unmanned Aerial System (UAS/UA) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Unmanned Aerial System (UAS/UA) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : Unmanned Aerial System (UAS/UA) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Unmanned Underwater Vehicle Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Unspecified Mine : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Surface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Remote Multi-Mission Vehicle Mine Warfare Unmanned Underwater : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Mine Warfare Unmanned Underwater Vehicle : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Antisubmarine Warfare (ASW) Unmanned Underwater Vehicle Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Mine Warfare Unmanned Underwater Vehicle Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Surface Warfare Unmanned Underwater Vehicle Subsurface Station : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Vertical Line Array Directional Frequency Analysis and Recording (DIFAR) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : VTUA : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : VTUA : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : VTUA : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Airspace Control Points : VTUA : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Waypoint : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Waypoint : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Waypoint : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Waypoint : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Wide Area Antitank Mine : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Dangerous : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Bottom Return/Non-MILCO-Wreck-Non Dangerous : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Destroy : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Interdict : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Neutralize : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Destroy : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Interdict : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Neutralize : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Destroy : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Interdict : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Mission Tasks : Neutralize : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : With Directional Effects : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine with Anti-handling Device : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-High : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-Low : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Booby Trap : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Unspecified Mine : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Wide Area Antitank Mine : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : With Directional Effects : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine with Anti-handling Device : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-High : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-Low : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Booby Trap : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Unspecified Mine : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Wide Area Antitank Mine : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antipersonnel Mine : With Directional Effects : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Antitank Mine with Anti-handling Device : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-High : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Vertical Obstructions : Tower-Low : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Booby Trap : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Fixed and Prefabricated : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Tetrahedrons- Dragons Teeth- and Other Similar Obstacles : Movable and Prefabricated : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Unspecified Mine : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Wide Area Antitank Mine : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Areas : Attack Position : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assault Position : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Wire Obstacles : Unspecified Wire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Triple Strand Concertina : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Assembly Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Obstacle Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Belt : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Area Target : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Completed : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Block : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Effects : Turn : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Disrupt : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Areas : Airfield Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Under Construction : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Ambush : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Vertical Obstructions : Overhead Wire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Apron Fence : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Strand Concertina : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Fence Wire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : High Wire Fence : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Low Wire Fence : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Fence Wire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Abatis : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge or Gap : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Trip Wire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Bomb Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Airhead Line : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Area of Operations : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Free Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Attack by Fire Position : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Restricted Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dynamic Depiction : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Mined Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Minefield - Antipersonnel Mines (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Minefield - Antitank Mines (Directional) (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Minefield - Antitank with Antihandling Device (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Minefield - Antitank Mines (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Minefield - Unspecified (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Minefield - Wide Area Mines (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Protection Areas : Obstacle Effects : Fix : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Antitank Wall : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Overhead Wire 2 (Unsupported .stylx category: Obstacles)
+- 确认跳过项：Command and Control Areas : Airfield Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Airfield Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Airfield Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Airhead Line : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Airhead Line : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Airhead Line : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Ambush : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Ambush : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Ambush : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Areas : Area of Operations : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Area of Operations : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Area of Operations : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Area Target : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Area Target : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Area Target : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Bomb Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Bomb Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Bomb Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assault Position : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assault Position : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assault Position : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assembly Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assembly Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Assembly Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Attack by Fire Position : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Attack by Fire Position : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Attack by Fire Position : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Attack Position : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Attack Position : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Attack Position : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Friendly Airborne/Aviation : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Attack Helicopter : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Attack Helicopter : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Attack Helicopter : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Attack Helicopter : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Feint : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Feint : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Feint : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Feint : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Main Attack : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Main Attack : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Main Attack : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Main Attack : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Planned : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Planned : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Planned : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Planned : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Battle Position - Prepared (P) but not Occupied : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Lines : Bearing Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electro-Optical Intercept : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electro-Optical Intercept : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electro-Optical Intercept : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electro-Optical Intercept : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Torpedo : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Torpedo : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Torpedo : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Torpedo : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Boundary : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Boundary : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Boundary : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Boundary : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Bridgehead Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Bridgehead Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Bridgehead Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Bridgehead Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Difficult : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Difficult : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Difficult : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Difficult : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Easy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Easy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Easy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Easy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Impossible : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Impossible : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Impossible : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Bypass : Impossible : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fire Lines : Coordinated Fire Line (CFL) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Coordinated Fire Line (CFL) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Coordinated Fire Line (CFL) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Coordinated Fire Line (CFL) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Ferry : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Ferry : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Ferry : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Ferry : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Difficult : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Difficult : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Difficult : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Difficult : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Easy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Easy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Easy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Ford Easy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Lane : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Lane : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Lane : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Lane : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Raft Site : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Raft Site : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Raft Site : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Raft Site : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Dead Space Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Fenced : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Fenced : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Fenced : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Decoy Mined Area : Fenced : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Aviation : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Aviation : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Aviation : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Aviation : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Feint : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Feint : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Feint : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Feint : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Main Attack : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Direction of Supporting Attack : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Radiation Dose Rate Contour Lines : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiation Dose Rate Contour Lines : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiation Dose Rate Contour Lines : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiation Dose Rate Contour Lines : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Drop Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Drop Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Drop Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Drop Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Deception : Decoy/Dummy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Minefield : Dummy Minefield- Dynamic : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy Minefield- Dynamic : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy Minefield- Dynamic : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy Minefield- Dynamic : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Encirclement : Friendly : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Encirclement : Friendly : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Encirclement : Friendly : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Encirclement : Enemy : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Engagement Area (EA) : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Engagement Area (EA) : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Engagement Area (EA) : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Engagement Area (EA) : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Extraction Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Extraction Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Extraction Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Extraction Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Final Coordination Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Final Coordination Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Final Coordination Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Final Coordination Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Fire Support Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fire Lines : Fire Support Coordination Line (FSCL) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Fire Support Coordination Line (FSCL) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Fire Support Coordination Line (FSCL) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Fire Support Coordination Line (FSCL) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Fortified Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Fortified Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Fortified Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Fortified Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Fortified Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Areas : Forward Arming and Refueling Point : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Forward Arming and Refueling Point : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Forward Arming and Refueling Point : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Forward Arming and Refueling Point : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Enemy Known : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Friendly Present : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Friendly Present : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Friendly Present : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Position : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Position : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Position : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Fortified Position : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Free Fire Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Holding Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Holding Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Holding Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Holding Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Infiltration Lane : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Infiltration Lane : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Infiltration Lane : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Infiltration Lane : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Blue : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Blue : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Blue : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Blue : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Purple : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Purple : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Purple : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Irregular-Purple : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Landing Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Landing Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Landing Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Landing Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Lines : Light Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Light Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Light Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Lines : Light Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Limit of Advance : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Limit of Advance : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Limit of Advance : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Limit of Advance : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Contact : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Contact : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Contact : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Contact : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure/Line of Contact : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure/Line of Contact : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure/Line of Contact : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Line of Departure/Line of Contact : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Target : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Target : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Target : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Target : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Final Protective Fire (FPF) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Final Protective Fire (FPF) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Final Protective Fire (FPF) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Final Protective Fire (FPF) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Smoke Target : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Smoke Target : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Smoke Target : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Linear Targets : Linear Smoke Target : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Low Level Transit Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Low Level Transit Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Low Level Transit Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Low Level Transit Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Halted Convoy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Halted Convoy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Halted Convoy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Halted Convoy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : High-Density Airspace Control Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High-Density Airspace Control Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High-Density Airspace Control Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High-Density Airspace Control Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Detainee Holding Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Detainee Holding Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Detainee Holding Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Detainee Holding Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Minimum-Risk Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Minimum-Risk Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Minimum-Risk Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Minimum-Risk Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Missile Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Missile Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Missile Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Missile Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High Altitude Missile Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High Altitude Missile Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High Altitude Missile Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : High Altitude Missile Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Low Altitude Missile Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Low Altitude Missile Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Low Altitude Missile Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Low Altitude Missile Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Lines : Moving Convoy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Moving Convoy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Moving Convoy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Moving Convoy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Munition Flight Path : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Munition Flight Path : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Munition Flight Path : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Munition Flight Path : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Areas : Named Area of Interest : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Named Area of Interest : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Named Area of Interest : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Named Area of Interest : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Points : Navigational : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Points : Navigational : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Points : Navigational : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Points : Navigational : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : No Fire Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fire Lines : No Fire Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : No Fire Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : No Fire Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : No Fire Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Objective : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Objective : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Objective : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Objective : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Mission Tasks : Block : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Block : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Block : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Block : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Breach : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Breach : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Breach : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Breach : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Bypass : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Bypass : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Bypass : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Bypass : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Canalize : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Canalize : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Canalize : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Canalize : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Clear : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Clear : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Clear : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Clear : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Contain : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Contain : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Contain : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Contain : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack by Fire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack by Fire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack by Fire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack by Fire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Counterattack : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Cover : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Delay : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Delay : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Delay : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Delay : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Disrupt : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Disrupt : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Disrupt : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Disrupt : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Fix : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Fix : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Fix : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Fix : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Assume : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Assume : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Assume : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Assume : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Support : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Support : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Support : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Follow and Support : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Guard : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Isolate : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Isolate : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Isolate : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Isolate : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Occupy : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Occupy : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Occupy : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Occupy : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Penetrate : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Penetrate : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Penetrate : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Penetrate : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Relief in Place (RIP) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Relief in Place (RIP) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Relief in Place (RIP) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Relief in Place (RIP) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Retain : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Retain : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Retain : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Retain : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Retire/Retirement : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Retire/Retirement : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Retire/Retirement : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Retire/Retirement : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Security : Screen : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Secure : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Secure : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Secure : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Secure : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Seize : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Seize : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Seize : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Seize : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw Under Pressure : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw Under Pressure : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw Under Pressure : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Mission Tasks : Withdraw Under Pressure : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Penetration Box : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Penetration Box : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Penetration Box : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Penetration Box : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Phase Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Phase Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Phase Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Phase Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Pick-Up Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Pick-Up Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Pick-Up Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Pick-Up Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Principle Direction of Fire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Principle Direction of Fire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Principle Direction of Fire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Principle Direction of Fire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Probable Line of Deployment : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Probable Line of Deployment : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Probable Line of Deployment : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Probable Line of Deployment : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Release Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Release Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Release Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Release Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Restricted Operations Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Restricted Operations Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Restricted Operations Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Restricted Operations Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fire Lines : Restricted Fire Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Restricted Fire Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Restricted Fire Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Restricted Fire Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Search Area/Reconnaissance Area : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Sensor Zone : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Short Range Air Defense Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Short Range Air Defense Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Short Range Air Defense Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Short Range Air Defense Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Standard Use Army Aircraft Flight Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Standard Use Army Aircraft Flight Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Standard Use Army Aircraft Flight Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Standard Use Army Aircraft Flight Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Battle Position : Strong Point : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Strong Point : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Strong Point : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Battle Position : Strong Point : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Brigade Support Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Brigade Support Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Brigade Support Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Brigade Support Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Division Support Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Division Support Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Division Support Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Division Support Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Regimental Support Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Regimental Support Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Regimental Support Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Regimental Support Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Support by Fire : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Support by Fire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Support by Fire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Support by Fire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Target Build-up Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Targeted Area of Interest : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Targeted Area of Interest : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Targeted Area of Interest : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Command and Control Areas : Targeted Area of Interest : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Terminally Guided Munition Footprint (TGMF) : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Terminally Guided Munition Footprint (TGMF) : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Terminally Guided Munition Footprint (TGMF) : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Terminally Guided Munition Footprint (TGMF) : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Enemy Prisoner of War Holding Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Enemy Prisoner of War Holding Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Enemy Prisoner of War Holding Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Enemy Prisoner of War Holding Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Refugee Holding Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Refugee Holding Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Refugee Holding Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Sustainment Areas : Refugee Holding Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Unmanned Aircraft (UA) Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Unmanned Aircraft (UA) Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Unmanned Aircraft (UA) Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Unmanned Aircraft (UA) Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Weapons Free Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapons Free Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapons Free Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapons Free Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Series of Targets : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Series of Targets : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Series of Targets : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Series of Targets : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Air Corridor : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Air Corridor : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Air Corridor : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Air Corridor : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Artillery Target Intelligence Zone : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Airspace Coordination Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Circular Target : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Circular Target : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Circular Target : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Circular Target : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Dead Space Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Free Fire Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Blue : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Blue : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Blue : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Blue : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Purple : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Purple : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Purple : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Circular-Purple : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Blue : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Blue : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Blue : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Blue : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Purple : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Purple : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Purple : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Kill Box : Rectangular-Purple : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : No Fire Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Position Area For Artillery (PAA) : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Restricted Fire Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Sensor Zone : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Build-up Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Target Value Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Rectangular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Rectangular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Rectangular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Rectangular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Zone of Responsibility : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Irregular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Irregular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Irregular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Irregular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Bridge : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Abatis : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Abatis : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Abatis : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Completed : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Completed : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Completed : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Unspecified Wire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Unspecified Wire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Unspecified Wire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Reinforced-with Antitank Mines : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Under Construction : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Under Construction : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Under Construction : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Antitank Wall : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Antitank Wall : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Antitank Obstacles : Antitank Wall : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Belt : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Belt : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Belt : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Obstacle Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Obstacle Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Obstacle Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dynamic Depiction : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dynamic Depiction : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dynamic Depiction : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Bridge or Gap : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge or Gap : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge or Gap : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Mined Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Mined Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Mined Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Effects : Block : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Block : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Block : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Disrupt : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Disrupt : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Disrupt : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Fix : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Fix : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Fix : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Turn : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Turn : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Effects : Turn : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Obstacle Free Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Free Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Free Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Restricted Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Restricted Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Obstacle Restricted Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Points : Vertical Obstructions : Overhead Wire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Vertical Obstructions : Overhead Wire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Points : Vertical Obstructions : Overhead Wire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Roadblock Complete (Executed) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 1 (Safe) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Explosives-State of Readiness 2 (armed but passable) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Roadblocks- Craters and Blown Bridges : Planned : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Apron Fence : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Fence Wire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Strand Concertina : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : High Wire Fence : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Low Wire Fence : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Fence Wire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Triple Strand Concertina : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Apron Fence : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Fence Wire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Strand Concertina : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : High Wire Fence : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Low Wire Fence : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Fence Wire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Triple Strand Concertina : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Unexploded Explosive Ordnance (UXO) Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Apron Fence : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Fence Wire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Double Strand Concertina : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : High Wire Fence : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Low Wire Fence : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Fence Wire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Triple Strand Concertina : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Trip Wire : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Trip Wire : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Trip Wire : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Anchorage - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Pressure Systems : High Pressure Center : Anticyclone Center (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Beacon (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Belts and Strips (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Bergy Bit (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Ice Concentration : Bergy Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Berths (Anchor) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Berths (Onshore) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Dust or Sand : Blowing Dust or Sand (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Blowing Snow - Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Blowing Snow - Light/Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Broken Coverage (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Buoy Default (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Cable Ferry Crossing (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Call in Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Winds : Calm Winds (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Clay (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Icing : Clear Icing : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Clear Icing : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Clear Icing : Severe (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Clear Sky (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Qualifying Terms - Coarse (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Cobbles (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Compact or Wet Snow (with or without Ice) Covering  at Least One-Half of Ground-but Ground not Completely Covered (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Compact or Wet Snow (with or without Ice) Covering Less Than One-Half of Ground (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Dynamic Processes : Convergence (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Coral (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Pressure Systems : Low Pressure Center : Cyclone Center (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Dynamic Processes : Divergence (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Dolphin (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Heavy/Continuous Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Light/Continuous Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Moderate/Continuous Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Drizzle : Intermittent Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Dust or Sand : Dust Devil (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Dust or Sand : Light to Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Dust or Sand : Severe (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Eddies/Overfalls/Tide Rips (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Even Layer of Compact or Wet Snow Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Even Layer of Loose Dry Snow Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Extremely Dry with Cracks (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Ferry Crossing (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Few Coverage (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Qualifying Terms - Fine (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Fishing Harbor - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Floeberg (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Fog : Freezing-Sky Obscured (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Freezing-Sky Visible (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Patchy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Shallow Continuous (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Shallow Patches (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Sky Obscured (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Fog : Sky Visible (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Man-Made Structures : Ford (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Foul Ground - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Freezing Drizzle : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Drizzle : Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Level (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Rain : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Rain : Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Funnel Cloud (Tornado/Waterspout) (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Glaze (Thin Ice) on Ground (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Gravel (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Growler (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Hail : Light not Associated with Thunder (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Hail : Moderate/Heavy not Associated with Thunder (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Haze (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Pressure Systems : High Pressure Center (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Hurricane/Typhoon (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Ice Crystals (Diamond Dust) (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Ice Concentration : Ice Free (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Ice Island (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Ice Pellets (Sleet) : Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Ice Pellets (Sleet) : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Ice Pellets (Sleet) : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Sea Ice : Ice Thickness (Estimated) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Sea Ice : Ice Thickness (Observed) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : General (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Icebergs (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Topographical Features : Jammed Brash Barrier (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Landing Place (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Landing Ring (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Light (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Light Vessel/Light Ship (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Lighthouse (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Storms : Lightning (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Man-Made Structures : Lock (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Loose Dry Dust or Sand not Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Loose Dry Snow Covering at Least One-Half of Ground-but Ground not Completely Covered (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Loose Dry Snow Covering Less Than One-Half of Ground (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Pressure Systems : Low Pressure Center (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Icebergs : Many Bergy Bits (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Many Growlers (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Many Icebergs (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Icebergs : Many Icebergs - General (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Marker (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Sea Ice : Melt Puddles or Flooded Ice (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Mine-naval (definite) (Unsupported .stylx category: Oceanic - Hydrography)
+- 确认跳过项：Mine-naval (doubtful) (Unsupported .stylx category: Oceanic - Hydrography)
+- 确认跳过项：Weather Symbols : Mist (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Mixed Icing : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Rime Icing : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Rime Icing : Severe (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Moderate/Thick Loose Dry Dust or Sand Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Turbulence : Mountain Waves (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Mud (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Ports and Harbors : Offshore Loading Facility - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Man-Made Structures : Oil/Gas Rig (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Overcast Coverage (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Pebbles (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Aids to Navigation : Perches/Stakes - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Man-Made Structures : Pile/Piling/Post (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Precipitation of Unknown Type and Intensity (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Predominately Ice Covered (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Qualifying Terms - Medium (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Topographical Features : Rafting (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Rain and Snow Mixed : Rain and Snow Showers - Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain and Snow Mixed : Rain and Snow Showers - Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain and Snow Mixed : Rain or Drizzle and Snow - Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Drizzle : Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain Showers : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain Showers : Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain Showers : Torrential (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Intermittent Heavy/Continuous Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Continuous Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Intermittent Moderate/Continuous Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Intermittent Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Intermittent Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Rain : Intermittent Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Reef (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Topographical Features : Ridges or Hummocks (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Icing : Rime Icing : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Mixed Icing : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Icing : Mixed Icing : Severe (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Rock (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Rock Awashed (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Rock Submerged (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Snow Cover : Sastrugi (with Orientation) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Scattered Coverage (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Ice Systems : Sea Ice (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Dynamic Processes : Shearing or Shear Zone (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Shell (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Silt (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Cloud Cover : Cloud Coverage : Sky Totally or Partially Obscured (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Smoke (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Snags/Stumps (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Snow Cover (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Snow Covering Ground Completely-Deep Drifts (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow Grains (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow Showers : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow Showers : Moderate/Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Heavy/Continuous Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Light/Continuous Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Moderate/Continuous Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Heavy (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Snow : Intermittent Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Squall (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Bottom Features : Bottom Characteristics - Stones (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Surface Dry Without Cracks or Appreciable Dust or Loose Sand (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Surface Flooded (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Surface Frozen (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Surface Moist (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Surface Wet-Standing Water in Small or Large Pools (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : Without Snow or Measurable Ice Cover : Thin Loose Dry Dust or Sand Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Thunderstorm Heavy with Rain/Snow - No Hail (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Thunderstorm Heavy - With Hail (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Thunderstorm Light to Moderate with Rain/Snow - No Hail (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Thunderstorm Light to Moderate - With Hail (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Storms : Thunderstorm - No Precipitation (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Tide and Current : Tide Data Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Tide and Current : Tide Gauge (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Depression (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Freezing Level (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Pressure Systems : High Pressure Center : Tropopause High (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Tropopause Level (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Pressure Systems : Low Pressure Center : Tropopause Low (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Turbulence : Extreme (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Turbulence : Light (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Turbulence : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Turbulence : Severe (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Uneven Layer of Compact or Wet Snow Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：State of the Ground : With Snow or Measurable Ice Cover : Uneven Layer of Loose Dry Snow Covering Ground Completely (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Volcanic Eruption : Volcanic Ash (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Weather Symbols : Volcanic Eruption (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Point)
+- 确认跳过项：Hydrography : Tide and Current : Water Turbulence (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Ice Systems : Ice Concentration : Water with Radar Targets (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Wreck (Submerged) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Hydrography : Dangers/Hazards : Wreck (Uncovers) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Point)
+- 确认跳过项：Isopleths : Contour - Upper Air (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Isopleths : Isobar - Surface (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Bounded Areas : Dust or Sand (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas : Fog (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas : Freezing /Frozen Precipitation (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas : Liquid Precipitation - Non-Convective Continuous or Intermittent : Liquid Precipitation - Convective (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas : Turbulence (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas : Instrument Flight Rule (IFR) (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Isopleths : Isodrosotherm (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Isopleths : Isotach (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Isopleths : Isotherm (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Winds : Jet Stream (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Bounded Areas : Liquid Precipitation - Non-Convective Continuous or Intermittent (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Bounded Areas - Operator Defined Dash (Unsupported .stylx category: Atmospheric - Bounded Areas Of Weather)
+- 确认跳过项：Isopleths - Operator Defined Freeform Dash (Unsupported .stylx category: Atmospheric - Isopleths)
+- 确认跳过项：Winds : Stream Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Isopleths : Thickness (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Bounded Areas : Thunderstorm (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Man-Made Structures : Canal (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Limits : Maritime Limit Boundary (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Limits : Maritime Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Pressure Systems : Frontal Systems : Cold Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Cold Frontogenesis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Cold Frontolysis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Convergence Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Instability Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Inter-Tropical Discontinuity (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Occluded Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Occluded Frontolysis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Ridge Axis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Severe Squall Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Shear Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Stationary Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Stationary Frontogenesis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Stationary Frontolysis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Upper Trough Axis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Upper Stationary Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Upper Warm Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Warm Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Warm Frontolysis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Ice Systems : Dynamic Processes : Ice Drift (Direction) (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Man-Made Structures : Submarine Cable (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Limits : Restricted Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Dangers/Hazards : Breakers (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Tide and Current : Current Flow - Ebb (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Tide and Current : Current Flow - Flood (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Breakwater/Groin/Jetty - Above Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Breakwater/Groin/Jetty - Below Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Aids to Navigation : Leading Line (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Seawall (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Ramp - Above Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Ramp - Below Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Pier/Wharf/Quay (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Coastal Hydrography : Coastline (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Depth : Depth Contour (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Depth : Depth Curve (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Openings in the Ice : Cracks  (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Openings in the Ice : Cracks at a Specific Location (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Estimated Ice Edge or Boundary (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Openings in the Ice : Frozen Lead (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Ice Edge or Boundary From Radar (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Openings in the Ice : Lead (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Limits of Radar Observation (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Observed Ice Edge or Boundary (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Limits of Under Cast (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Ice Systems : Limits : Limits of Visual Observation (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Coastal Hydrography : Island (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Coastal Hydrography : Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Coastal Hydrography : Foreshore - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Ports and Harbors : Offshore Loading Facility - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Dangers/Hazards : Discolored Water (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Dangers/Hazards : Underwater Danger/Hazard (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Dangers/Hazards : Foul Ground - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Limits : Swept Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Man-Made Structures : Submerged Crib (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Limits : Training Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Bounded Areas : Icing (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Area)
+- 确认跳过项：Hydrography : Depth : Depth Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Storm Positions - Forecast (Unsupported .stylx category: Atmospheric - Weather Symbols)
+- 确认跳过项：Storm Positions - Past (Unsupported .stylx category: Atmospheric - Weather Symbols)
+- 确认跳过项：Pressure Systems : Lines : Inter-Tropical Convergence Zone (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Man-Made Structures : Pipelines/Pipe (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Man-Made Structures : Oil/Gas Rig Field (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Limits : Operator-Defined (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Ports and Harbors : Anchorage - Line (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Fish Traps - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Ports and Harbors : Offshore Loading Facility - Line (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Drydock (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Coastal Hydrography : Foreshore - Line (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Aids to Navigation : Perches/Stakes - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Cobbles-Oyster Shells (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Bottom Roughness - Smooth (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Bottom Roughness - Rough (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Bottom Roughness - Moderate (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : Visual Detection Ratio (VDR) Level 1-2 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 2-3 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 3-4 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 4-5 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 5-6 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 6-7 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 7-8 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 8-9 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Bioluminescence : VDR Level 9-10 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Beach Slope : Flat (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Beach Slope : Gentle (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Beach Slope : Moderate (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Oceanography : Beach Slope : Steep (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Clutter (Bottom) - High (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Clutter (Bottom) - Low (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Clutter (Bottom) - Medium (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Impact Burial - 0% (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Impact Burial - 0-10% (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Impact Burial - 10-20% (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Impact Burial - 20-75% (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : Impact Burial - >75% (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Category A (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Category B (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Category C (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type A1 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type A2 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type A3 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type B1 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type B2 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type B3 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type C1 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type C2 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Type C3 (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Boulders (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Clay (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Coarse Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Coarse Silt (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Fine Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Fine Silt (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediment - Land (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Medium Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Medium Silt (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediment - No Data (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Pebbles-Shells (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Sand and Shells (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Solid Rock (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Coarse Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Fine Sand (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Geophysics/Acoustics : MIW : MIW Bottom Sediments - Very Fine Silt (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Ports and Harbors : Anchorage - Area (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Hydrography : Coastal Hydrography : Beach (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Pressure Systems : Frontal Systems : Upper Cold Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Upper Occluded Front (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Frontal Systems : Warm Frontogenesis (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Ferry Crossing (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Cable Ferry Crossing (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Hydrography : Ports and Harbors : Fish Weirs - Point (Charlie) (Unsupported .stylx category: Meteorological-Oceanographic : Line)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Unnamed symbol (Unsupported .stylx category: unknown)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine Action Area (SAA) : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：SUBMARINE ACTION AREA TEXT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：SUBMARINE ACTION AREA PLACE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine Action Area (SAA) : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine Action Area (SAA) : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine Action Area (SAA) : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Points : Biological Event : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Air Corridors : Weapon Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapon Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapon Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Weapon Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：WEAPON ENGAGEMENT ZONE TEXT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：WEAPON ENGAGEMENT ZONE PLACE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Target : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Target : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Target : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Target : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Ellipse/Circle : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Ellipse/Circle : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Ellipse/Circle : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Ellipse/Circle : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：OUTSIDE AREA (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Maritime Areas : Launch Area : Ellipse/Circle : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Launch Area : Ellipse/Circle : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Launch Area : Ellipse/Circle : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Launch Area : Ellipse/Circle : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Censor Zone : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Base Defense Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Base Defense Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Base Defense Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Base Defense Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Air-to-Air Restricted Operating Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Air-to-Air Restricted Operating Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Air-to-Air Restricted Operating Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Air-to-Air Restricted Operating Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : No Attack (NOTACK) Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : No Attack (NOTACK) Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : No Attack (NOTACK) Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : No Attack (NOTACK) Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Circular : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Call for Fire Zone : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：CENTERED CONTROL MEASURE TEXT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：LEFT CONTROL MEASURE TEXT (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：Protection Points : Chemical Event : Toxic Industrial Material : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Submarine-Generated Action Area (SGAA) : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Joint Engagement Zone : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Joint Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Joint Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Joint Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Area : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Area : Friendly Planned or On Order (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Area : Enemy Known or Confirmed (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Area : Enemy Suspected (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Occupied Assembly Area : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Proposed or On Order Assembly Area : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Encirclement : Enemy (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Unmanned Aircraft Restricted Operating Zone : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Fighter Engagement Zone : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Occupied Assembly Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Occupied Assembly Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Occupied Assembly Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Proposed or On Order Assembly Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Proposed or On Order Assembly Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Proposed or On Order Assembly Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Action Area : Joint Tactical Action Area (JTAA) : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Unmanned Aircraft Restricted Operating Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Unmanned Aircraft Restricted Operating Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Unmanned Aircraft Restricted Operating Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Fighter Engagement Zone : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Fighter Engagement Zone : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Air Corridors : Fighter Engagement Zone : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Rectangle : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Rectangle : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Rectangle : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Defended Area : Rectangle : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Ellipse/Circle : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Ellipse/Circle : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Ellipse/Circle : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Ellipse/Circle : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Rectangle : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Rectangle : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Rectangle : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Ship Area of Interest : Rectangle : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Active Maneuver Area (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Cued Acquisition Doctrine (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Fire Support Area : Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Critical Friendly Zone : Circular (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Planned : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Planned : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Planned : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Known Enemy (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Suspected or Templated Enemy (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Enemy Known (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Friendly Planned or On Order : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Enemy Confirmed (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Direction of Attack : Enemy Templated or Suspected (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Supporting Attack Planned or On Order : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Enemy Confirmed (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Axis of Advance : Enemy Templated or Suspected (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Safe Lane : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Safe Lane : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Safe Lane : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Safe Lane : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Transit Corridor : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Transit Corridor : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Transit Corridor : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Air Corridors : Transit Corridor : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy/Feint : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy/Feint : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy/Feint : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Wire Obstacles : Single Concertina : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Intelligence Lines : Intelligence Coordination Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Intelligence Lines : Intelligence Coordination Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Intelligence Lines : Intelligence Coordination Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : One Way Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radiological Contaminated Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Nuclear Contaminated Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Nuclear Contaminated Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Nuclear Contaminated Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Nuclear Contaminated Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemical Contaminated Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemical Contaminated Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemical Contaminated Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemical Contaminated Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Biological Contaminated Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Dummy Minefield : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Planned : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Points : Observation Post/Outpost (Specified) : Sensor Outpost/Listening Post : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Point R Route : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Point R Route : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Point R Route : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Point R Route : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Arial 8.25 Bold (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：Center of Polygon (Unsupported .stylx category: Text Placement)
+- 确认跳过项：AIR CORRIDOR NEW (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：Maritime Areas : Radar Search Doctrine (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Radar Search Doctrine (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Radar Search Doctrine (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas : Radar Search Doctrine (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Smoke Planned or On Order : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Completed : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Completed : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Completed : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Minefield : Completed : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe Off Line: Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe Off Line: Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe Off Line: Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe Off Line: Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe On Line: Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe On Line: Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe On Line: Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Airspace Control Lines: Identification Friend or Foe On Line: Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Battlefield Coordination Line : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Battlefield Coordination Line : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Battlefield Coordination Line : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Fire Lines : Battlefield Coordination Line : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Bridge : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Friend (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Areas : Limited Access Area : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项： Maneuver Areas : Limited Access Area : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maritime Areas: Ship Area of Interest (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target - Single Target : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target - Single Target : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target - Single Target : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Area Targets : Rectangular Target - Single Target : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Circular : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Circular : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Circular : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Circular : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Sector : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Sector : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Sector : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Fires Areas : Weapon/Sensor Range fan-Sector : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas: Minimum Safe Distance Zone (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Friendly (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemically Contaminated Area : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Edge of the Battle Area : Proposed or On Order : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic Warfare: Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic Warfare: Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic Warfare: Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Electronic Warfare: Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Acoustic (Ambiguous) : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Deception : Decoy/Dummy/Feint : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Jammer : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Jammer : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Jammer : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Jammer : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Radio Detention Finder : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Radio Detention Finder : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Radio Detention Finder : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maritime Lines : Bearing Line : Radio Detention Finder : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Mine Cluster : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Mine Cluster : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Mine Cluster : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Lines : Mine Cluster : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : One Way Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : One Way Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : One Way Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Two Way Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Two Way Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Two Way Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Two Way Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Alternating Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Alternating Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Alternating Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Alternating Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : One Way Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : One Way Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : One Way Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : One Way Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Two Way Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Two Way Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Two Way Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Two Way Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Alternating Traffic : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Alternating Traffic : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Alternating Traffic : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Alternating Traffic : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Points : Distress Call : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Distress Call : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Distress Call : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Distress Call : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Entry Control Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Entry Control Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Entry Control Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Entry Control Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Sonobouy) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Weapon) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Fly-To-Point : Fly-To-Point (Normal) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Barra : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Barra : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Barra : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Barra : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Command Active Multi-Beam (CAMBS) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maritime Points : Sonobuoy : Expendable Reliable Acoustic Path Sonobouy (ERAPS) : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Chemical Event : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Biological Event : Toxic Industrial Material : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Event : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Fallout Producing Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Fallout Producing Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Fallout Producing Event : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Nuclear Fallout Producing Event : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Toxic Industrial Material : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Toxic Industrial Material : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Toxic Industrial Material : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points : Radiological : Toxic Industrial Material : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Forward Troop : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Forward Troop : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Forward Troop : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Forward Troop : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Main Equipment : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Main Equipment : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Main Equipment : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Main Equipment : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Wounded Personell : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Wounded Personell : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Wounded Personell : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Protection Points: Decontamination/Site : Wounded Personell : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Evacuation (MEDEVAC) Pick-up Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class I Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class I Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class I Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class I Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class II Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class II Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class II Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class II Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class III Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class III Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class III Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class III Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class IV Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class IV Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class IV Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class IV Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class V Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class V Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class V Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Class V Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Multiple Class Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Multiple Class Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Multiple Class Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: General Supply: NATO Multiple Class Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Supply Point : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Supply Point : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Supply Point : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Sustainment Points: Medical Supply Point : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Enemy Suspected or Templated (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Maneuver Lines : Forward Line of Troops : Friendly Planned or on Order : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Main Supply Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Sustainment Lines : Alternate Supply Route : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Command and Control Points : Point of Interest : Launch Event : Friend (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Launch Event : Hostile (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Launch Event : Neutral (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Command and Control Points : Point of Interest : Launch Event : Unknown (Unsupported .stylx category: Control Measure : Point)
+- 确认跳过项：Intelligence Lines : Intelligence Coordination Line : Friendly (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：UNIQUE DESIGNATION, SPEED (Unsupported .stylx category: Text Placement)
+- 确认跳过项：EQUIPMENT TYPE
+ (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：EQUIPMENT TYPE (Unsupported .stylx category: Text Placement)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：DTG, ALTITUDE/DEPTH, LOCATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：QUANTITY (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：QUANTITY (Unsupported .stylx category: Text Placement)
+- 确认跳过项：STAFF COMMENTS
+ (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：STAFF COMMENTS
+ (Unsupported .stylx category: Text Placement)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Symbol)
+- 确认跳过项：ADDITIONAL INFORMATION (Unsupported .stylx category: Text Placement)
+- 确认跳过项：North Label w large Offset (Unsupported .stylx category: Text Placement)
+- 确认跳过项：North Label w small Offset (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Northeast Label (Unsupported .stylx category: Text Placement)
+- 确认跳过项：NuclearBioRadio Bottom Left (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Y bottom (Unsupported .stylx category: Text Placement)
+- 确认跳过项：additional info bottom right (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Right Side of Area (Unsupported .stylx category: Text Placement)
+- 确认跳过项：PHASE LINE RIGHT (Unsupported .stylx category: Text Placement)
+- 确认跳过项：Protection Areas : Biologically Contaminated Area (2525C) (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Chemically Contaminated Area (2525C) (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Radioactive Area (2525C) (Unsupported .stylx category: Control Measure : Area)
+- 确认跳过项：Protection Areas : Assault Crossing : Friend (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Assault Crossing : Hostile (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Assault Crossing : Unknown (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Protection Areas : Assault Crossing : Neutral (Unsupported .stylx category: Control Measure : Line)
+- 确认跳过项：Pressure Systems : Lines : Trough Axis (Unsupported .stylx category: Meteorological - Atmospheric : Line)
+- 确认跳过项：Pressure Systems : Lines : Convergance Line (Charlie) (Unsupported .stylx category: Meteorological-Atmospheric : Line)
+- 确认跳过项：Isopleths - Operator Defined Freeform Solid (Unsupported .stylx category: Atmospheric - Isopleths)
+- 确认跳过项：Isopleths - Operator Defined Freeform Dash (Unsupported .stylx category: Atmospheric - Isopleths)
+- 确认跳过项：Hydrography : Dangers/Hazards : Reef (Unsupported .stylx category: Meteorological - Oceanographic : Line)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Outermost (Unsupported .stylx category: Meteorological - Atmospheric : Area)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Second (Unsupported .stylx category: Meteorological - Atmospheric : Area)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Innermost - Black (Unsupported .stylx category: Meteorological - Atmospheric : Area)
+- 确认跳过项：Weather Symbols : Tropical Storm Systems : Tropical Storm Wind Areas and Date/Time Labels - Innermost - Red (Unsupported .stylx category: Meteorological - Atmospheric : Area)
+- 确认跳过项：Hydrography : Dangers/Hazards : Kelp/Seaweed - Area (Unsupported .stylx category: Meteorological-Oceanographic : Area)
+- 确认跳过项：Bounded Areas : Marginal Visual Flight Rule (MVFR) (Unsupported .stylx category: Meteorological-Atmospheric : Area)

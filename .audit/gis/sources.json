@@ -1,0 +1,80 @@
+{
+  "Fire_Stations.lyrx": [
+    "Esri/arcgis-pro-sdk-community-samples",
+    "abd56c5b842318bf3da879c553d9283209cd27e7",
+    "Content/QuakeItem/Data/Fire_Stations.lyrx",
+    "0ef84e39977f0cc8b140019623019322c79cc511"
+  ],
+  "FlowLines.lyrx": [
+    "Esri/arcgis-pro-sdk-community-samples",
+    "abd56c5b842318bf3da879c553d9283209cd27e7",
+    "UtilityNetwork/Calculate Flow Arrows/FlowLines.lyrx",
+    "0847bd5224b2b11fe43604474c33baa98066fe19"
+  ],
+  "Flow_and_Propagation_-_Lines.lyrx": [
+    "Esri/arcgis-pro-sdk-community-samples",
+    "abd56c5b842318bf3da879c553d9283209cd27e7",
+    "UtilityNetwork/Show Flow Arrows/Flow and Propagation - Lines.lyrx",
+    "04c52c5ec9516838ea9c058d8f5a49af3671b830"
+  ],
+  "Flow_and_Propagation_-_Points.lyrx": [
+    "Esri/arcgis-pro-sdk-community-samples",
+    "abd56c5b842318bf3da879c553d9283209cd27e7",
+    "UtilityNetwork/Show Flow Arrows/Flow and Propagation - Points.lyrx",
+    "c000bf7a119a5c93ce5f99d72c28307351ebcea6"
+  ],
+  "FlowArrows.lyrx": [
+    "Esri/arcgis-pro-sdk-community-samples",
+    "abd56c5b842318bf3da879c553d9283209cd27e7",
+    "UtilityNetwork/Show Flow Arrows/FlowArrows.lyrx",
+    "7b5e8bac7415661f01ae6941b69f445e299ec039"
+  ],
+  "test_project_values.qgz": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/qgis_server/test_project_values.qgz",
+    "a14ac8f7acd44d07e30b315d1a53b8f3e42c56bf"
+  ],
+  "test_project_annotation_item.qgz": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/qgis_server/test_project_annotation_item.qgz",
+    "d6ed56ea5307939a140bad7b892028db45649f7a"
+  ],
+  "selective_masking_fill_symbollayer.qgz": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/selective_masking_fill_symbollayer.qgz",
+    "55a21be3cd03524d4a2dea32178b125c8ffe8f66"
+  ],
+  "test_project_legend_rule.qgs": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/qgis_server/test_project_legend_rule.qgs",
+    "0c3ecb0902fe7ddae071d0c0534db6ab3098a439"
+  ],
+  "test_opacity_project.qgs": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/qgis_server/test_opacity_project.qgs",
+    "b9c840a32ac96e09e036f0e3709ebf2fe097d166"
+  ],
+  "simple_line_dashed.qml": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/adjacent_tiles/simple_line_dashed.qml",
+    "a7c9646b6412fc445f2ad32528e6f0519266bd50"
+  ],
+  "categorized.qml": [
+    "qgis/QGIS",
+    "8518d238300e556e6184c23e0e4b8ae1f5686d8a",
+    "tests/testdata/symbol_layer/categorized.qml",
+    "4a92181ef41bfb1a2b62af98ecb3e7aa33700eda"
+  ],
+  "template.stylx": [
+    "Esri/military-features-data",
+    "05f2278ff074d2713a1f797c6206b4536ada1712",
+    "military-symbology-styles/utils-and-source-data/style-source-files/mil2525d-lines-areas-labels-base-template.stylx",
+    "917368a6b97ae73918912c1c1eb7e1b9384ba38d"
+  ]
+}

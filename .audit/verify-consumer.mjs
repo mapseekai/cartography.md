@@ -1,0 +1,30 @@
+import {strict as assert} from 'node:assert';
+import {readFileSync, readdirSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {join} from 'node:path';
+import * as api from '@mapseekai/cartography.md';
+import * as parser from '@mapseekai/cartography.md/parser';
+import * as linter from '@mapseekai/cartography.md/linter';
+import * as schema from '@mapseekai/cartography.md/schema';
+import * as spec from '@mapseekai/cartography.md/spec';
+const root = process.argv[2];
+const run = (bin, args, input) => execFileSync('./node_modules/.bin/'+bin, args, {encoding:'utf8', input});
+const cli = (args, input) => run('cartographymd',args,input);
+for (const bin of ['cartography.md','cartographymd']) assert.equal(run(bin,['--version']).trim(),'0.4.1');
+assert.equal(spec.getSpecification(),readFileSync(join(root,'docs/spec.md'),'utf8'));
+assert.equal(cli(['spec']),spec.getSpecification());
+assert.deepEqual(JSON.parse(cli(['rules'])),api.getRuleCatalog());
+const dirs = readdirSync(join(root,'examples'), {withFileTypes:true}).filter(d => d.isDirectory());
+assert.ok(dirs.length>=3);
+for(const dir of dirs){
+ const file=join(root,'examples',dir.name,'CARTOGRAPHY.md');
+ const content=readFileSync(file,'utf8');
+ const lint=api.lint(content);
+ assert.equal(lint.valid,true);
+ assert.ok(schema.cartographySchema.safeParse(lint.cartography).success);
+ assert.equal(linter.lint,api.lint);
+ assert.deepEqual(JSON.parse(cli(['parse',file])).frontmatter,parser.parseCartography(content).rawFrontmatter);
+ assert.deepEqual(JSON.parse(cli(['lint','-'],content)),lint);
+ assert.deepEqual(JSON.parse(cli(['diff',file,file])),api.diffCartography(content,content));
+}
+console.log(process.version, 'OK: 2 bins, 5 exports, examples', dirs.map(d => d.name).join(', '));

@@ -1,0 +1,11 @@
+{
+  "actions/checkout": "v7.0.1",
+  "pnpm/action-setup": "v6.1.1",
+  "actions/setup-node": "v7.2.0",
+  "actions/download-artifact": "v8.0.2",
+  "actions/upload-artifact": "v7.0.2",
+  "node20": "v20.20.2",
+  "node22": "v22.24.0",
+  "node24": "v24.24.0",
+  "node26": "v26.15.1"
+}

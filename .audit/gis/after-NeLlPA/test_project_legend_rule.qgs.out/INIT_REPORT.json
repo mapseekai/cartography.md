@@ -1,0 +1,362 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "test_project_legend_rule.qgs",
+    "sha256": "f0bc54a8459ab8dbc9bf75ffc204516848a03c5e85a471eb1ccc958b26f005aa",
+    "file": "test_project_legend_rule.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/mapcanvas[0]",
+      "kind": "mapcanvas",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "units",
+          "extent",
+          "rotation",
+          "destinationsrs",
+          "rendermaptile",
+          "layer_coordinate_transform_info",
+          "@_annotationsVisible",
+          "@_name"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layerorder[0]",
+      "kind": "layerorder",
+      "status": "externalized",
+      "reason": "保留工程视图、坐标系和绘制配置",
+      "metadata": {
+        "properties": [
+          "layer"
+        ]
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]",
+      "kind": "layer-tree-group",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "visible": true
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layer-tree-group[0]/layer-tree-layer[0]",
+      "kind": "layer-tree-layer",
+      "status": "externalized",
+      "reason": "Layer tree and visibility",
+      "metadata": {
+        "id": "testlayer20150528120452665",
+        "name": "testlayer èé",
+        "checked": "Qt::Checked",
+        "visible": true
+      },
+      "symbolRefs": [
+        "rule0",
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "testlayer èé",
+        "id": "testlayer20150528120452665",
+        "type": "vector",
+        "enabled": true,
+        "minScale": "0",
+        "maxScale": "1e+8",
+        "scaleBased": "0"
+      },
+      "symbolRefs": [
+        "rule0",
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "type": "RuleRenderer",
+        "forceraster": "0",
+        "symbollevels": "0",
+        "enableorderby": "0"
+      },
+      "symbolRefs": [
+        "rule0",
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "rule0"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "1",
+        "type": "marker"
+      },
+      "symbolRefs": [
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[0]",
+      "kind": "rule",
+      "status": "externalized",
+      "reason": "Rule condition, siblings and scales",
+      "metadata": {
+        "symbol": "0",
+        "label": "rule0",
+        "key": "{42912a46-cc74-4e39-a409-3a5ad6b9f59e}",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "symbolRefs": [
+        "rule0"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "rule0"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ]
+      },
+      "symbolRefs": [
+        "rule0"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]/effect",
+      "kind": "effect",
+      "status": "externalized",
+      "reason": "Native paint effect",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/rules/rule[1]",
+      "kind": "rule",
+      "status": "externalized",
+      "reason": "Rule condition, siblings and scales",
+      "metadata": {
+        "symbol": "1",
+        "label": "rule1",
+        "key": "{c4d8fca3-46ba-4eeb-92e1-4efd5a19da74}",
+        "ancestors": [],
+        "else": false,
+        "enabled": true
+      },
+      "symbolRefs": [
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "marker",
+        "name": "1"
+      },
+      "symbolRefs": [
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[1]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleMarker — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleMarker",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "angle",
+          "color",
+          "horizontal_anchor_point",
+          "joinstyle",
+          "name",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_map_unit_scale",
+          "outline_width_unit",
+          "scale_method",
+          "size",
+          "size_map_unit_scale",
+          "size_unit",
+          "vertical_anchor_point"
+        ]
+      },
+      "symbolRefs": [
+        "rule1"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/effect[0]",
+      "kind": "effect",
+      "status": "externalized",
+      "reason": "Native renderer options and source templates",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/map-layer-style-manager[0]",
+      "kind": "map-layer-style-manager",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "symbolRefs": []
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "errors": []
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "testlayer èé",
+      "identity": "ogr:testlayer20150528120452665",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.rule0-outlinecolor and colors.rule1-outlinecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.rule0-outlinewidth and widths.rule1-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.rule0-opacity and opacities.rule1-opacity; confirm design semantics before merging.",
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 22,
+    "bindings": 0,
+    "elements": 2,
+    "colors": 4,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "test_opacity_project.qgs",
+    "file": "test_opacity_project.qgs"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "landsat",
+      "identity": "gdal:../landsat.tif",
+      "providerType": "gdal"
+    },
+    {
+      "source": "qgis",
+      "layer": "testlayer èé",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "testlayer3",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "testlayer2",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "testlayer",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "exclude_attribute",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "fields_alias",
+      "identity": "ogr:./testlayer.shp",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: sizes.testlayer-size and sizes.testlayer3-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer3-strokecolor and colors.testlayer2-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.testlayer-size and sizes.testlayer2-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer3-strokecolor and colors.testlayer-2-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.testlayer-size and sizes.testlayer-2-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer-fillcolor and colors.exclude_attribute-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer-strokecolor and colors.exclude_attribute-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.testlayer-size and sizes.exclude_attribute-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer-fillcolor and colors.fields_alias-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.testlayer-strokecolor and colors.fields_alias-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.testlayer-size and sizes.fields_alias-size; confirm design semantics before merging.",
+    "Extracted 6 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 6,
+    "colors": 12,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "Fire_Stations.lyrx",
+    "sha256": "ce265fad2a15244f60079ea9625eb6fba0a0131d9e472145b5b422381244e0bc",
+    "file": "Fire_Stations.lyrx"
+  },
+  "inventory": [
+    {
+      "path": "layerDefinitions[0]",
+      "kind": "layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMFeatureLayer",
+        "name": "Fire_Stations",
+        "visibility": true,
+        "scaleSymbols": true,
+        "serviceLayerID": -1
+      },
+      "symbolRefs": [
+        "fire_stations",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer",
+      "kind": "renderer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSimpleRenderer"
+      },
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMPointSymbol",
+        "haloSize": 1,
+        "scaleX": 1,
+        "angleAlignment": "Display"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMVectorMarker",
+        "enable": true,
+        "size": 4,
+        "anchorPointUnits": "Relative",
+        "frame": {
+          "xmin": -2,
+          "ymin": -2,
+          "xmax": 2,
+          "ymax": 2
+        }
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0].markerGraphics[0].geometry",
+      "kind": "marker-geometry",
+      "status": "externalized",
+      "reason": "Disabled or unsupported marker geometry",
+      "metadata": {
+        "parts": [
+          "curveRings"
+        ]
+      },
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0].markerGraphics[0].symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0].markerGraphics[0].symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMSolidStroke",
+        "enable": true,
+        "width": 0.7,
+        "capStyle": "Round",
+        "joinStyle": "Round",
+        "miterLimit": 10,
+        "color": "#000000"
+      },
+      "reason": "Native geometry, drawing order or additional layer properties require the source symbol",
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].renderer.symbol.symbol.symbolLayers[0].markerGraphics[0].symbol.symbolLayers[1]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#1f528c"
+      },
+      "symbolRefs": [
+        "fire_stations"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0]",
+      "kind": "label-class",
+      "status": "externalized",
+      "metadata": {
+        "name": "Class 1",
+        "visibility": true,
+        "expressionEngine": "Arcade",
+        "featuresToLabel": "AllVisibleFeatures",
+        "priority": -1,
+        "useCodedValue": true,
+        "expression": "$feature.STATION"
+      },
+      "reason": "Native label placement, priority and expression",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "metadata": {
+        "type": "CIMTextSymbol",
+        "fontFamilyName": "Tahoma",
+        "fontStyleName": "Regular",
+        "height": 10,
+        "haloSize": 1,
+        "horizontalAlignment": "Left",
+        "verticalAlignment": "Bottom",
+        "textCase": "Normal"
+      },
+      "reason": "Native symbol details and composition retained in source",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Native sub-symbol is retained in its parent coordinate space",
+      "metadata": {
+        "type": "CIMPolygonSymbol"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.symbol.symbolLayers[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "metadata": {
+        "type": "CIMSolidFill",
+        "enable": true,
+        "color": "#000000"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].textSymbol.symbol.billboardMode3D",
+      "kind": "billboardMode3D",
+      "status": "externalized",
+      "reason": "Native CIM billboardMode3D",
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].maplexLabelPlacementProperties",
+      "kind": "maplexLabelPlacementProperties",
+      "status": "externalized",
+      "reason": "Native CIM maplexLabelPlacementProperties",
+      "metadata": {
+        "type": "CIMMaplexLabelPlacementProperties",
+        "labelPriority": -1,
+        "linePlacementMethod": "OffsetCurvedFromLine",
+        "pointPlacementMethod": "AroundPoint",
+        "polygonPlacementMethod": "CurvedInPolygon",
+        "primaryOffset": 1,
+        "primaryOffsetUnit": "Point",
+        "featureWeight": 0
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].standardLabelPlacementProperties",
+      "kind": "standardLabelPlacementProperties",
+      "status": "externalized",
+      "reason": "Native CIM standardLabelPlacementProperties",
+      "metadata": {
+        "type": "CIMStandardLabelPlacementProperties",
+        "pointPlacementMethod": "AroundPoint",
+        "polygonPlacementMethod": "AlwaysHorizontal",
+        "featureWeight": "Low"
+      },
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].labelClasses[0].priority",
+      "kind": "priority",
+      "status": "externalized",
+      "reason": "Native CIM priority",
+      "metadata": {},
+      "symbolRefs": [
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].layerElevation",
+      "kind": "layerElevation",
+      "status": "externalized",
+      "reason": "Native CIM layerElevation",
+      "metadata": {
+        "type": "CIMLayerElevationSurface"
+      },
+      "symbolRefs": [
+        "fire_stations",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layerDefinitions[0].visibility",
+      "kind": "visibility",
+      "status": "externalized",
+      "reason": "Native CIM visibility",
+      "metadata": {},
+      "symbolRefs": [
+        "fire_stations",
+        "class-1"
+      ]
+    },
+    {
+      "path": "layers",
+      "kind": "document-property",
+      "status": "externalized",
+      "reason": "Native document references and order"
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "Fire_Stations",
+      "identity": "layerDefinitions[0].featureTable.dataConnection",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "Class 1",
+      "kind": "field-ref",
+      "expression": "$feature.STATION",
+      "condition": {
+        "path": "layerDefinitions[0].labelClasses[0]",
+        "active": true,
+        "name": "Class 1",
+        "visibility": true,
+        "expressionEngine": "Arcade",
+        "featuresToLabel": "AllVisibleFeatures",
+        "priority": -1,
+        "useCodedValue": true,
+        "expression": "$feature.STATION"
+      },
+      "family": "Fire_Stations",
+      "symbolRef": "class-1"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.fire_stations-outlinecolor and colors.class-1-color; confirm design semantics before merging.",
+    "Extracted 2 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 19,
+    "bindings": 1,
+    "elements": 2,
+    "colors": 3,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

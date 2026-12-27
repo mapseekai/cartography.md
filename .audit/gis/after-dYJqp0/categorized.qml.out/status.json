@@ -1,0 +1,50 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "preserved": 1,
+    "approximated": 76,
+    "externalized": 37
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 114,
+  "bindings": [
+    "subregion IN [\"Antarctica\"]",
+    "subregion IN [\"Australia and New Zealand\"]",
+    "subregion IN [\"Caribbean\"]",
+    "subregion IN [\"Central America\"]",
+    "subregion IN [\"Central Asia\"]",
+    "subregion IN [\"Eastern Africa\"]",
+    "subregion IN [\"Eastern Asia\"]",
+    "subregion IN [\"Eastern Europe\"]",
+    "subregion IN [\"Melanesia\"]",
+    "subregion IN [\"Micronesia\"]",
+    "subregion IN [\"Middle Africa\"]",
+    "subregion IN [\"Northern Africa\"]",
+    "subregion IN [\"Northern America\"]",
+    "subregion IN [\"Northern Europe\"]",
+    "subregion IN [\"Polynesia\"]",
+    "subregion IN [\"Seven seas (open ocean)\"]",
+    "subregion IN [\"South America\"]",
+    "subregion IN [\"South-Eastern Asia\"]",
+    "subregion IN [\"Southern Africa\"]",
+    "subregion IN [\"Southern Asia\"]",
+    "subregion IN [\"Southern Europe\"]",
+    "subregion IN [\"Western Africa\"]",
+    "subregion IN [\"Western Asia\"]",
+    "subregion IN [\"Western Europe\"]",
+    "subregion IN [\"\"]"
+  ],
+  "elements": 25,
+  "colors": 50,
+  "skipped": 0,
+  "scales": 1,
+  "missing": 4,
+  "errors": []
+}

@@ -1,0 +1,19 @@
+{
+  "code": 0,
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "elements": 1,
+  "colors": 1,
+  "skipped": 0,
+  "bindings": [
+    "park"
+  ],
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

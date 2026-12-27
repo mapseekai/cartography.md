@@ -1,0 +1,47 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "preserved": 44,
+    "approximated": 104,
+    "externalized": 12
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 160,
+  "bindings": [
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"Indeterminate\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"<Null>\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"Indeterminate\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"1\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"Indeterminate\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"2\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"Indeterminate\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"3\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"Indeterminate\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"4\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"5\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"5\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"6\",\"With Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"7\",\"Against Digitized Direcction\"]",
+    "[\"PropagatedValue\",\"SubnetworkFlow\"] = [\"7\",\"With Digitized Direcction\"]",
+    "All other values",
+    "$feature.PropagatedValue"
+  ],
+  "elements": 22,
+  "colors": 42,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

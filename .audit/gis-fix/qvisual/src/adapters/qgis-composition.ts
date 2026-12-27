@@ -1,0 +1,144 @@
+import type { CoreStyleProps, VisualPart } from '../ir.js';
+import { color, units } from './qgis-symbol.js';
+import { attr, enabled, first, nodes, numeric, off, on, type XmlNode } from './qgis-xml.js';
+
+function options(node: XmlNode): Map<string, string> {
+  const result = new Map<string, string>();
+  for (const prop of nodes(node.prop)) result.set(attr(prop, 'k') ?? '', attr(prop, 'v') ?? '');
+  for (const option of nodes(first(node.Option)?.Option)) result.set(attr(option, 'name') ?? '', attr(option, 'value') ?? '');
+  return result;
+}
+
+function dimension(part: VisualPart, name: string, raw: string | undefined, unitName = 'MM') {
+  const value = numeric(raw);
+  const unit = units.get(unitName);
+  if (value !== undefined && unit) part[name] = value + unit;
+}
+
+function shadowEffects(node: XmlNode): VisualPart[] {
+  const effects: VisualPart[] = [];
+  for (const child of nodes(node.effect)) {
+    if (!enabled(child)) continue;
+    const type = attr(child, 'type');
+    if (type === 'effectStack') {
+      effects.push(...shadowEffects(child));
+      continue;
+    }
+    if (type !== 'dropShadow' && type !== 'innerShadow') continue;
+    const props = options(child);
+    const shadow: VisualPart = { kind: type === 'dropShadow' ? 'shadow' : 'inner shadow' };
+    const ink = color(props.get('color'));
+    if (ink) shadow.color = ink;
+    const angle = numeric(props.get('offset_angle'));
+    const opacity = numeric(props.get('opacity'));
+    if (angle !== undefined) shadow.angle = angle;
+    if (opacity !== undefined && opacity >= 0 && opacity <= 1) shadow.opacity = opacity;
+    dimension(shadow, 'distance', props.get('offset_distance'), props.get('offset_unit'));
+    dimension(shadow, 'blur', props.get('blur_level'), props.get('blur_unit'));
+    effects.push(shadow);
+  }
+  return effects;
+}
+
+function gradient(part: VisualPart, props: Map<string, string>, layer: XmlNode) {
+  const kind = ['linear', 'radial', 'conical'][numeric(props.get('gradient_type') ?? props.get('type')) ?? -1];
+  if (kind) part.gradientType = kind;
+  const ramp = first(layer.colorramp);
+  const useRamp = on(props.get('gradient_color_type') ?? props.get('color_type')) || !!ramp && !props.has('color2');
+  const colors = useRamp && ramp ? options(ramp) : props;
+  const start = color(colors.get(useRamp ? 'color1' : 'color'));
+  const end = color(colors.get('color2'));
+  const stops = [];
+  if (start) stops.push({ position: 0, color: start });
+  for (const entry of colors.get('stops')?.split(':') ?? []) {
+    const [positionText, rawColor] = entry.split(';');
+    const position = numeric(positionText);
+    const ink = color(rawColor);
+    if (ink && position !== undefined && position >= 0 && position <= 1) stops.push({ position, color: ink });
+  }
+  if (end) stops.push({ position: 1, color: end });
+  if (stops.length) part.stops = stops.sort((a, b) => a.position - b.position);
+}
+
+const patterns = new Set(['LinePatternFill', 'PointPatternFill', 'RandomMarkerFill', 'CentroidFill', 'MarkerLine', 'HashedLine']);
+const gradients = new Set(['GradientFill', 'ShapeburstFill', 'Lineburst']);
+const caps = new Map([['flat', 'butt'], ['square', 'square'], ['round', 'round']]);
+const joins = new Map([['miter', 'miter'], ['bevel', 'bevel'], ['round', 'round']]);
+
+function kind(type: string): string {
+  if (patterns.has(type)) return 'pattern';
+  if (gradients.has(type)) return 'gradient';
+  if (type.endsWith('Marker')) return 'marker';
+  if (type.endsWith('Line')) return 'stroke';
+  if (type.endsWith('Fill')) return 'fill';
+  return 'group';
+}
+
+export function visualPart(type: string, props: Map<string, string>, style: CoreStyleProps, layer: XmlNode): VisualPart {
+  const part: VisualPart = { kind: kind(type) };
+  for (const key of ['fillColor', 'strokeColor', 'outlineColor', 'opacity', 'fillOpacity', 'strokeOpacity', 'pattern'] as const) {
+    if (style[key] !== undefined) part[key] = style[key];
+  }
+  if (style.symbol && (type !== 'SimpleMarker' && type !== 'EllipseMarker' ||
+      /^(?:circle|square|triangle|diamond|cross|cross2|star|pentagon|hexagon|rectangle|line|arrow|ellipse|half_square|semi_circle)$/i.test(style.symbol))) {
+    part.symbol = style.symbol;
+  }
+  for (const key of ['strokeWidth', 'outlineWidth', 'size', 'spacing', 'offset'] as const) {
+    const value = style[key];
+    if (value) part[key] = value.value + value.unit;
+  }
+  if (style.dash) part.dash = style.dash.map(item => item.value + item.unit);
+  if (style.composition) part.composition = style.composition;
+
+  const rotation = numeric(props.get('angle') ?? props.get('rotation'));
+  if (rotation !== undefined) part.rotation = rotation;
+  const join = joins.get(props.get('joinstyle') ?? props.get('join_style') ?? '');
+  const cap = caps.get(props.get('capstyle') ?? props.get('cap_style') ?? '');
+  if (join) part.join = join;
+  if (cap) part.cap = cap;
+  const offset = props.get('offset')?.split(',') ?? [];
+  if (offset.length === 2) {
+    dimension(part, 'offsetX', offset[0], props.get('offset_unit'));
+    dimension(part, 'offsetY', offset[1], props.get('offset_unit'));
+  } else if (offset.length === 1) {
+    dimension(part, 'offset', offset[0], props.get('offset_unit'));
+  }
+  const measure = (name: string, key: string) => dimension(part, name, props.get(key), props.get(key + '_unit'));
+  if (type === 'PointPatternFill') {
+    for (const axis of ['x', 'y']) {
+      const suffix = axis.toUpperCase();
+      measure('spacing' + suffix, 'distance_' + axis);
+      measure('offset' + suffix, 'offset_' + axis);
+      measure('displacement' + suffix, 'displacement_' + axis);
+      measure('jitter' + suffix, 'random_deviation_' + axis);
+    }
+  } else if (type === 'RandomMarkerFill') {
+    const count = numeric(props.get('point_count'));
+    if (Number.isSafeInteger(count) && count !== undefined && count >= 0) part.count = count;
+    if (on(props.get('count_method'))) measure('densityArea', 'density_area');
+  } else if (type === 'CentroidFill') {
+    if (on(props.get('point_on_surface'))) part.placement = 'interior';
+    else if (off(props.get('point_on_surface'))) part.placement = 'centroid';
+    if (on(props.get('point_on_all_parts'))) part.perPart = true;
+  } else if (type === 'MarkerLine' || type === 'HashedLine') {
+    measure('spacing', 'interval');
+    measure('startOffset', 'offset_along_line');
+    measure('hatchLength', 'hash_length');
+    const angle = numeric(props.get('hash_angle'));
+    if (angle !== undefined) part.hatchAngle = angle;
+    if (on(props.get('rotate'))) part.followLine = true;
+    if (off(props.get('rotate'))) part.followLine = false;
+  } else if (type === 'SimpleLine') {
+    if (style.dash || style.pattern) measure('dashOffset', 'dash_pattern_offset');
+    measure('trimStart', 'trim_distance_start');
+    measure('trimEnd', 'trim_distance_end');
+    if (on(props.get('draw_inside_polygon'))) part.inside = true;
+  } else if (type === 'EllipseMarker') {
+    measure('width', 'symbol_width');
+    measure('height', 'symbol_height');
+  } else if (gradients.has(type)) gradient(part, props, layer);
+
+  const effects = shadowEffects(layer);
+  if (effects.length) part.effects = effects;
+  return part;
+}

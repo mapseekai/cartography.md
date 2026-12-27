@@ -1,0 +1,2723 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "categorized.qml",
+    "sha256": "3e759f5da67629a84bc91429bab708fef1d77e442ae4a84de58300c65b21ec97",
+    "file": "categorized.qml"
+  },
+  "inventory": [
+    {
+      "path": "qgis",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "Standalone style",
+        "type": "style",
+        "enabled": true,
+        "scaleBased": "1"
+      },
+      "symbolRefs": [
+        "antarctica",
+        "australia-and-new-zealand",
+        "caribbean",
+        "central-america",
+        "central-asia",
+        "eastern-africa",
+        "eastern-asia",
+        "eastern-europe",
+        "melanesia",
+        "micronesia",
+        "middle-africa",
+        "northern-africa",
+        "northern-america",
+        "northern-europe",
+        "polynesia",
+        "seven-seas-open-ocean",
+        "south-america",
+        "south-eastern-asia",
+        "southern-africa",
+        "southern-asia",
+        "southern-europe",
+        "western-africa",
+        "western-asia",
+        "western-europe",
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "attr": "subregion",
+        "forceraster": "0",
+        "symbollevels": "0",
+        "type": "categorizedSymbol",
+        "enableorderby": "0"
+      },
+      "symbolRefs": [
+        "antarctica",
+        "australia-and-new-zealand",
+        "caribbean",
+        "central-america",
+        "central-asia",
+        "eastern-africa",
+        "eastern-asia",
+        "eastern-europe",
+        "melanesia",
+        "micronesia",
+        "middle-africa",
+        "northern-africa",
+        "northern-america",
+        "northern-europe",
+        "polynesia",
+        "seven-seas-open-ocean",
+        "south-america",
+        "south-eastern-asia",
+        "southern-africa",
+        "southern-asia",
+        "southern-europe",
+        "western-africa",
+        "western-asia",
+        "western-europe",
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "antarctica"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[1]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "1",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "australia-and-new-zealand"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[2]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "10",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "middle-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[3]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "11",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "northern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[4]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "12",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "northern-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[5]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "13",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "northern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[6]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "14",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "polynesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[7]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "15",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "seven-seas-open-ocean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[8]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "16",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "south-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[9]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "17",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "south-eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[10]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "18",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "southern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[11]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "19",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "southern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[12]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "2",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "caribbean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[13]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "20",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "southern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[14]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "21",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "western-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[15]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "22",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "western-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[16]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "23",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "western-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[17]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "24",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[18]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "3",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "central-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[19]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "4",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "central-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[20]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "5",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "eastern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[21]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "6",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[22]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "7",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "eastern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[23]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "8",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "melanesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[24]",
+      "kind": "symbol-definition",
+      "status": "approximated",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "9",
+        "type": "fill"
+      },
+      "symbolRefs": [
+        "micronesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[0]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "0",
+        "value": "Antarctica",
+        "label": "Antarctica",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Antarctica"
+        ]
+      },
+      "symbolRefs": [
+        "antarctica"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "antarctica"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "antarctica"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[1]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "1",
+        "value": "Australia and New Zealand",
+        "label": "Australia and New Zealand",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Australia and New Zealand"
+        ]
+      },
+      "symbolRefs": [
+        "australia-and-new-zealand"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[1]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "1"
+      },
+      "symbolRefs": [
+        "australia-and-new-zealand"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[1]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "australia-and-new-zealand"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[2]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "2",
+        "value": "Caribbean",
+        "label": "Caribbean",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Caribbean"
+        ]
+      },
+      "symbolRefs": [
+        "caribbean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[12]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "2"
+      },
+      "symbolRefs": [
+        "caribbean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[12]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "caribbean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[3]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "3",
+        "value": "Central America",
+        "label": "Central America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Central America"
+        ]
+      },
+      "symbolRefs": [
+        "central-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[18]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "3"
+      },
+      "symbolRefs": [
+        "central-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[18]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "central-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[4]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "4",
+        "value": "Central Asia",
+        "label": "Central Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Central Asia"
+        ]
+      },
+      "symbolRefs": [
+        "central-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[19]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "4"
+      },
+      "symbolRefs": [
+        "central-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[19]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "central-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[5]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "5",
+        "value": "Eastern Africa",
+        "label": "Eastern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Africa"
+        ]
+      },
+      "symbolRefs": [
+        "eastern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[20]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "5"
+      },
+      "symbolRefs": [
+        "eastern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[20]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "eastern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[6]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "6",
+        "value": "Eastern Asia",
+        "label": "Eastern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Asia"
+        ]
+      },
+      "symbolRefs": [
+        "eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[21]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "6"
+      },
+      "symbolRefs": [
+        "eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[21]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[7]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "7",
+        "value": "Eastern Europe",
+        "label": "Eastern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Europe"
+        ]
+      },
+      "symbolRefs": [
+        "eastern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[22]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "7"
+      },
+      "symbolRefs": [
+        "eastern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[22]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "eastern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[8]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "8",
+        "value": "Melanesia",
+        "label": "Melanesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Melanesia"
+        ]
+      },
+      "symbolRefs": [
+        "melanesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[23]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "8"
+      },
+      "symbolRefs": [
+        "melanesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[23]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "melanesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[9]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "9",
+        "value": "Micronesia",
+        "label": "Micronesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Micronesia"
+        ]
+      },
+      "symbolRefs": [
+        "micronesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[24]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "9"
+      },
+      "symbolRefs": [
+        "micronesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[24]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "micronesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[10]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "10",
+        "value": "Middle Africa",
+        "label": "Middle Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Middle Africa"
+        ]
+      },
+      "symbolRefs": [
+        "middle-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[2]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "10"
+      },
+      "symbolRefs": [
+        "middle-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[2]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "middle-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[11]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "11",
+        "value": "Northern Africa",
+        "label": "Northern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern Africa"
+        ]
+      },
+      "symbolRefs": [
+        "northern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[3]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "11"
+      },
+      "symbolRefs": [
+        "northern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[3]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "northern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[12]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "12",
+        "value": "Northern America",
+        "label": "Northern America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern America"
+        ]
+      },
+      "symbolRefs": [
+        "northern-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[4]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "12"
+      },
+      "symbolRefs": [
+        "northern-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[4]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "northern-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[13]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "13",
+        "value": "Northern Europe",
+        "label": "Northern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern Europe"
+        ]
+      },
+      "symbolRefs": [
+        "northern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[5]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "13"
+      },
+      "symbolRefs": [
+        "northern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[5]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "northern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[14]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "14",
+        "value": "Polynesia",
+        "label": "Polynesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Polynesia"
+        ]
+      },
+      "symbolRefs": [
+        "polynesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[6]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "14"
+      },
+      "symbolRefs": [
+        "polynesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[6]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "polynesia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[15]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "15",
+        "value": "Seven seas (open ocean)",
+        "label": "Seven seas (open ocean)",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Seven seas (open ocean)"
+        ]
+      },
+      "symbolRefs": [
+        "seven-seas-open-ocean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[7]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "15"
+      },
+      "symbolRefs": [
+        "seven-seas-open-ocean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[7]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "seven-seas-open-ocean"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[16]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "16",
+        "value": "South America",
+        "label": "South America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "South America"
+        ]
+      },
+      "symbolRefs": [
+        "south-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[8]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "16"
+      },
+      "symbolRefs": [
+        "south-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[8]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "south-america"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[17]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "17",
+        "value": "South-Eastern Asia",
+        "label": "South-Eastern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "South-Eastern Asia"
+        ]
+      },
+      "symbolRefs": [
+        "south-eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[9]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "17"
+      },
+      "symbolRefs": [
+        "south-eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[9]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "south-eastern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[18]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "18",
+        "value": "Southern Africa",
+        "label": "Southern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Africa"
+        ]
+      },
+      "symbolRefs": [
+        "southern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[10]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "18"
+      },
+      "symbolRefs": [
+        "southern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[10]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "southern-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[19]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "19",
+        "value": "Southern Asia",
+        "label": "Southern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Asia"
+        ]
+      },
+      "symbolRefs": [
+        "southern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[11]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "19"
+      },
+      "symbolRefs": [
+        "southern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[11]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "southern-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[20]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "20",
+        "value": "Southern Europe",
+        "label": "Southern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Europe"
+        ]
+      },
+      "symbolRefs": [
+        "southern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[13]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "20"
+      },
+      "symbolRefs": [
+        "southern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[13]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "southern-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[21]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "21",
+        "value": "Western Africa",
+        "label": "Western Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Africa"
+        ]
+      },
+      "symbolRefs": [
+        "western-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[14]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "21"
+      },
+      "symbolRefs": [
+        "western-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[14]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "western-africa"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[22]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "22",
+        "value": "Western Asia",
+        "label": "Western Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Asia"
+        ]
+      },
+      "symbolRefs": [
+        "western-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[15]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "22"
+      },
+      "symbolRefs": [
+        "western-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[15]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "western-asia"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[23]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "23",
+        "value": "Western Europe",
+        "label": "Western Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Europe"
+        ]
+      },
+      "symbolRefs": [
+        "western-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[16]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "23"
+      },
+      "symbolRefs": [
+        "western-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[16]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "western-europe"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/categories/category[24]",
+      "kind": "category",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "render": "true",
+        "symbol": "24",
+        "value": "",
+        "label": "",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          ""
+        ]
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[17]/use[0]",
+      "kind": "symbol",
+      "status": "approximated",
+      "reason": "Ordered QGIS symbol layers reduced to visual properties",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "24"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/symbols/symbol[17]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "approximated",
+      "reason": "QGIS SimpleFill — native placement, joins, effects and drawing order require source review",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": true,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": [
+        "standalone-style"
+      ]
+    },
+    {
+      "path": "qgis/renderer-v2[0]/source-symbol/symbol[0]",
+      "kind": "symbol",
+      "status": "externalized",
+      "reason": "Inactive or unreferenced symbol",
+      "metadata": {
+        "alpha": "1",
+        "clip_to_extent": "1",
+        "type": "fill",
+        "name": "0"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/renderer-v2[0]/source-symbol/symbol[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "externalized",
+      "reason": "Disabled symbol layer",
+      "metadata": {
+        "class": "SimpleFill",
+        "pass": "0",
+        "enabled": false,
+        "properties": [
+          "border_width_map_unit_scale",
+          "color",
+          "joinstyle",
+          "offset",
+          "offset_map_unit_scale",
+          "offset_unit",
+          "outline_color",
+          "outline_style",
+          "outline_width",
+          "outline_width_unit",
+          "style"
+        ],
+        "join": "bevel"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/renderer-v2[0]/sizescale[0]",
+      "kind": "sizescale",
+      "status": "externalized",
+      "reason": "Native renderer options and source templates",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/renderer-v2[0]/colorramp[0]",
+      "kind": "colorramp",
+      "status": "externalized",
+      "reason": "Native renderer options and source templates",
+      "metadata": {
+        "type": "gradient"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/labeling[0]",
+      "kind": "labeling",
+      "status": "unresolved",
+      "reason": "Labeling without convertible text settings",
+      "metadata": {
+        "type": "simple"
+      },
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/blendMode[0]",
+      "kind": "blendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/featureBlendMode[0]",
+      "kind": "featureBlendMode",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/layerGeometryType[0]",
+      "kind": "layerGeometryType",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/customproperties[0]",
+      "kind": "customproperties",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/SingleCategoryDiagramRenderer[0]",
+      "kind": "SingleCategoryDiagramRenderer",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {},
+      "symbolRefs": []
+    },
+    {
+      "path": "qgis/DiagramLayerSettings[0]",
+      "kind": "DiagramLayerSettings",
+      "status": "externalized",
+      "reason": "Native layer settings, drawing options or alternate styles",
+      "metadata": {
+        "placement": "0",
+        "dist": "0",
+        "priority": "0",
+        "obstacle": "0",
+        "zIndex": "0"
+      },
+      "symbolRefs": []
+    }
+  ],
+  "skipped": [],
+  "datasources": [],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "Antarctica",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Antarctica\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[0]",
+        "render": "true",
+        "symbol": "0",
+        "value": "Antarctica",
+        "label": "Antarctica",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Antarctica"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "antarctica"
+    },
+    {
+      "source": "qgis",
+      "layer": "Australia and New Zealand",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Australia and New Zealand\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[1]",
+        "render": "true",
+        "symbol": "1",
+        "value": "Australia and New Zealand",
+        "label": "Australia and New Zealand",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Australia and New Zealand"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "australia-and-new-zealand"
+    },
+    {
+      "source": "qgis",
+      "layer": "Caribbean",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Caribbean\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[2]",
+        "render": "true",
+        "symbol": "2",
+        "value": "Caribbean",
+        "label": "Caribbean",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Caribbean"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "caribbean"
+    },
+    {
+      "source": "qgis",
+      "layer": "Central America",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Central America\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[3]",
+        "render": "true",
+        "symbol": "3",
+        "value": "Central America",
+        "label": "Central America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Central America"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "central-america"
+    },
+    {
+      "source": "qgis",
+      "layer": "Central Asia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Central Asia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[4]",
+        "render": "true",
+        "symbol": "4",
+        "value": "Central Asia",
+        "label": "Central Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Central Asia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "central-asia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Eastern Africa",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Eastern Africa\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[5]",
+        "render": "true",
+        "symbol": "5",
+        "value": "Eastern Africa",
+        "label": "Eastern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Africa"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "eastern-africa"
+    },
+    {
+      "source": "qgis",
+      "layer": "Eastern Asia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Eastern Asia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[6]",
+        "render": "true",
+        "symbol": "6",
+        "value": "Eastern Asia",
+        "label": "Eastern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Asia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "eastern-asia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Eastern Europe",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Eastern Europe\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[7]",
+        "render": "true",
+        "symbol": "7",
+        "value": "Eastern Europe",
+        "label": "Eastern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Eastern Europe"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "eastern-europe"
+    },
+    {
+      "source": "qgis",
+      "layer": "Melanesia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Melanesia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[8]",
+        "render": "true",
+        "symbol": "8",
+        "value": "Melanesia",
+        "label": "Melanesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Melanesia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "melanesia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Micronesia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Micronesia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[9]",
+        "render": "true",
+        "symbol": "9",
+        "value": "Micronesia",
+        "label": "Micronesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Micronesia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "micronesia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Middle Africa",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Middle Africa\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[10]",
+        "render": "true",
+        "symbol": "10",
+        "value": "Middle Africa",
+        "label": "Middle Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Middle Africa"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "middle-africa"
+    },
+    {
+      "source": "qgis",
+      "layer": "Northern Africa",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Northern Africa\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[11]",
+        "render": "true",
+        "symbol": "11",
+        "value": "Northern Africa",
+        "label": "Northern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern Africa"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "northern-africa"
+    },
+    {
+      "source": "qgis",
+      "layer": "Northern America",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Northern America\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[12]",
+        "render": "true",
+        "symbol": "12",
+        "value": "Northern America",
+        "label": "Northern America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern America"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "northern-america"
+    },
+    {
+      "source": "qgis",
+      "layer": "Northern Europe",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Northern Europe\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[13]",
+        "render": "true",
+        "symbol": "13",
+        "value": "Northern Europe",
+        "label": "Northern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Northern Europe"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "northern-europe"
+    },
+    {
+      "source": "qgis",
+      "layer": "Polynesia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Polynesia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[14]",
+        "render": "true",
+        "symbol": "14",
+        "value": "Polynesia",
+        "label": "Polynesia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Polynesia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "polynesia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Seven seas (open ocean)",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Seven seas (open ocean)\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[15]",
+        "render": "true",
+        "symbol": "15",
+        "value": "Seven seas (open ocean)",
+        "label": "Seven seas (open ocean)",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Seven seas (open ocean)"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "seven-seas-open-ocean"
+    },
+    {
+      "source": "qgis",
+      "layer": "South America",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"South America\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[16]",
+        "render": "true",
+        "symbol": "16",
+        "value": "South America",
+        "label": "South America",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "South America"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "south-america"
+    },
+    {
+      "source": "qgis",
+      "layer": "South-Eastern Asia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"South-Eastern Asia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[17]",
+        "render": "true",
+        "symbol": "17",
+        "value": "South-Eastern Asia",
+        "label": "South-Eastern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "South-Eastern Asia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "south-eastern-asia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Southern Africa",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Southern Africa\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[18]",
+        "render": "true",
+        "symbol": "18",
+        "value": "Southern Africa",
+        "label": "Southern Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Africa"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "southern-africa"
+    },
+    {
+      "source": "qgis",
+      "layer": "Southern Asia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Southern Asia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[19]",
+        "render": "true",
+        "symbol": "19",
+        "value": "Southern Asia",
+        "label": "Southern Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Asia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "southern-asia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Southern Europe",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Southern Europe\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[20]",
+        "render": "true",
+        "symbol": "20",
+        "value": "Southern Europe",
+        "label": "Southern Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Southern Europe"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "southern-europe"
+    },
+    {
+      "source": "qgis",
+      "layer": "Western Africa",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Western Africa\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[21]",
+        "render": "true",
+        "symbol": "21",
+        "value": "Western Africa",
+        "label": "Western Africa",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Africa"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "western-africa"
+    },
+    {
+      "source": "qgis",
+      "layer": "Western Asia",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Western Asia\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[22]",
+        "render": "true",
+        "symbol": "22",
+        "value": "Western Asia",
+        "label": "Western Asia",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Asia"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "western-asia"
+    },
+    {
+      "source": "qgis",
+      "layer": "Western Europe",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"Western Europe\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[23]",
+        "render": "true",
+        "symbol": "23",
+        "value": "Western Europe",
+        "label": "Western Europe",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          "Western Europe"
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "western-europe"
+    },
+    {
+      "source": "qgis",
+      "layer": "Standalone style",
+      "kind": "field-ref",
+      "expression": "subregion IN [\"\"]",
+      "condition": {
+        "path": "qgis/renderer-v2[0]/categories/category[24]",
+        "render": "true",
+        "symbol": "24",
+        "value": "",
+        "label": "",
+        "attr": "subregion",
+        "enabled": true,
+        "values": [
+          ""
+        ]
+      },
+      "family": "Standalone style",
+      "symbolRef": "standalone-style"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.australia-and-new-zealand-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.australia-and-new-zealand-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.australia-and-new-zealand-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.caribbean-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.caribbean-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.caribbean-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.central-america-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.central-america-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.central-america-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.central-asia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.central-asia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.central-asia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-africa-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-africa-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-africa-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-asia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-asia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-asia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.eastern-europe-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.eastern-europe-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.eastern-europe-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.melanesia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.melanesia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.melanesia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.micronesia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.micronesia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.micronesia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.middle-africa-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.middle-africa-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.middle-africa-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.northern-africa-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-africa-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.northern-africa-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.northern-america-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-america-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.northern-america-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.northern-europe-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.northern-europe-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.northern-europe-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.polynesia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.polynesia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.polynesia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.seven-seas-open-ocean-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.seven-seas-open-ocean-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.seven-seas-open-ocean-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.south-america-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.south-america-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.south-america-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.south-eastern-asia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.south-eastern-asia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.south-eastern-asia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.southern-africa-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-africa-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.southern-africa-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.southern-asia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-asia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.southern-asia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.southern-europe-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.southern-europe-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.southern-europe-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.western-africa-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.western-africa-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.western-africa-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.western-asia-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.western-asia-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.western-asia-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.western-europe-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.western-europe-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.western-europe-opacity; confirm design semantics before merging.",
+    "Shared-value candidate: colors.antarctica-strokecolor and colors.standalone-style-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: widths.antarctica-outlinewidth and widths.standalone-style-outlinewidth; confirm design semantics before merging.",
+    "Shared-value candidate: opacities.antarctica-opacity and opacities.standalone-style-opacity; confirm design semantics before merging.",
+    "Extracted 25 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [
+    {
+      "fact": "QGIS minScale=?, maxScale=?"
+    }
+  ],
+  "statistics": {
+    "records": 113,
+    "bindings": 25,
+    "elements": 25,
+    "colors": 50,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

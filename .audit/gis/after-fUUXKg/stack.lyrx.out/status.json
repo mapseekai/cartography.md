@@ -1,0 +1,28 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "preserved": 3,
+    "approximated": 2,
+    "externalized": 2,
+    "unsupported": 1
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 8,
+  "bindings": [
+    "$feature.name",
+    "speed > 20"
+  ],
+  "elements": 1,
+  "colors": 1,
+  "skipped": 1,
+  "scales": 1,
+  "missing": 4,
+  "errors": []
+}

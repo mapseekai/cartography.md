@@ -1,0 +1,79 @@
+{
+  "source": {
+    "kind": "lyrx",
+    "name": "FlowLines.lyrx",
+    "file": "FlowLines.lyrx"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "lyrx",
+      "layer": "FlowLines",
+      "identity": "DATABASE=D:\\Projects\\Naperville Archive\\v5\\ElectricUtilityNetworkFoundationV1\\Electric Utility Network Foundation.gdb",
+      "providerType": "CIMStandardDataConnection"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "lyrx",
+      "layer": "Against Digitized Direcction",
+      "family": "FlowLines",
+      "kind": "field-ref",
+      "expression": "CalculatedFlow = [object Object]",
+      "symbolRef": "against-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "With Digitized Direcction",
+      "family": "FlowLines",
+      "kind": "field-ref",
+      "expression": "CalculatedFlow = [object Object]",
+      "symbolRef": "with-digitized-direcction"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Indeterminate",
+      "family": "FlowLines",
+      "kind": "field-ref",
+      "expression": "CalculatedFlow = [object Object]",
+      "symbolRef": "indeterminate"
+    },
+    {
+      "source": "lyrx",
+      "layer": "Bi-Directional",
+      "family": "FlowLines",
+      "kind": "field-ref",
+      "expression": "CalculatedFlow = [object Object]",
+      "symbolRef": "bi-directional"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: sizes.against-digitized-direcction-size and sizes.with-digitized-direcction-size; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.indeterminate-size and sizes.bi-directional-size; confirm design semantics before merging.",
+    "Extracted 4 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 4,
+    "colors": 0,
+    "skipped": 0
+  }
+}

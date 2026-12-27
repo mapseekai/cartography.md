@@ -1,0 +1,163 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "graduated.qgs",
+    "sha256": "6b6d64049efc38ab93f0599d8c2f3dd267bb1eea18d8bdf32b568931f13aa62b",
+    "file": "graduated.qgs"
+  },
+  "inventory": [
+    {
+      "path": "qgis/projectlayers/maplayer[0]",
+      "kind": "maplayer",
+      "status": "preserved",
+      "reason": "Current map layer style",
+      "metadata": {
+        "name": "roads",
+        "id": "l1",
+        "type": "vector",
+        "enabled": true,
+        "visible": true
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]",
+      "kind": "renderer",
+      "status": "approximated",
+      "reason": "Renderer dispatch and native settings retained outside design",
+      "metadata": {
+        "type": "graduatedSymbol",
+        "attr": "speed"
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]",
+      "kind": "symbol-definition",
+      "status": "preserved",
+      "reason": "Reference mapped to ordered symbol layers",
+      "metadata": {
+        "name": "0",
+        "type": "line"
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/ranges/range[0]",
+      "kind": "range",
+      "status": "externalized",
+      "reason": "Classification retained with source renderer",
+      "metadata": {
+        "lower": "10",
+        "upper": "100",
+        "label": "Low",
+        "symbol": "0",
+        "render": "true",
+        "attr": "speed",
+        "enabled": true
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]",
+      "kind": "symbol",
+      "status": "preserved",
+      "reason": "Single active visual layer",
+      "metadata": {
+        "type": "line",
+        "name": "0"
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    },
+    {
+      "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/symbols/symbol[0]/use[0]/layer[0]",
+      "kind": "symbol-layer",
+      "status": "preserved",
+      "reason": "Solid stroke color and width",
+      "metadata": {
+        "class": "SimpleLine",
+        "enabled": true,
+        "properties": [
+          "line_color",
+          "line_width",
+          "line_width_unit"
+        ]
+      },
+      "symbolRefs": [
+        "low"
+      ]
+    }
+  ],
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "roads",
+      "identity": "ogr:l1",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [
+    {
+      "source": "qgis",
+      "layer": "Low",
+      "kind": "field-ref",
+      "expression": "speed [10, 100]",
+      "condition": {
+        "path": "qgis/projectlayers/maplayer[0]/renderer-v2[0]/ranges/range[0]",
+        "lower": "10",
+        "upper": "100",
+        "label": "Low",
+        "symbol": "0",
+        "render": "true",
+        "attr": "speed",
+        "enabled": true
+      },
+      "family": "roads",
+      "symbolRef": "low"
+    }
+  ],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "如需使用瓦片，请另行确认目标数据源"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "核对目标坐标参考与切片方案"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "核对目标字体供给"
+    },
+    {
+      "topic": "sprites",
+      "detail": "核对目标图标资源"
+    }
+  ],
+  "notes": [
+    "Extracted 1 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "records": 6,
+    "bindings": 1,
+    "elements": 1,
+    "colors": 1,
+    "skipped": 0
+  },
+  "validation": {
+    "status": "passed",
+    "errors": []
+  }
+}

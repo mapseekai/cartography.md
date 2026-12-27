@@ -1,0 +1,43 @@
+{
+  "type": "CIMLayerDocument",
+  "layerDefinitions": [
+    {
+      "type": "CIMFeatureLayer",
+      "name": "roads",
+      "renderer": {
+        "type": "CIMClassBreaksRenderer",
+        "field": "speed",
+        "minimumBreak": 0,
+        "breaks": [
+          {
+            "type": "CIMClassBreak",
+            "label": "Low",
+            "upperBound": 10,
+            "symbol": {
+              "type": "CIMSymbolReference",
+              "symbol": {
+                "type": "CIMLineSymbol",
+                "symbolLayers": [
+                  {
+                    "type": "CIMSolidStroke",
+                    "enable": true,
+                    "width": 1.5,
+                    "color": {
+                      "type": "CIMRGBColor",
+                      "values": [
+                        51,
+                        136,
+                        255,
+                        50
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

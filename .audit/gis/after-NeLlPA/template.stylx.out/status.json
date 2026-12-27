@@ -1,0 +1,25 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "externalized": 7801,
+    "preserved": 6753,
+    "approximated": 18587,
+    "unsupported": 557
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 33698,
+  "bindings": [],
+  "elements": 2664,
+  "colors": 5436,
+  "skipped": 1480,
+  "scales": 0,
+  "missing": 213,
+  "errors": []
+}

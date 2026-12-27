@@ -1,0 +1,20 @@
+{
+  "code": 0,
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "elements": 2,
+  "colors": 2,
+  "skipped": 0,
+  "bindings": [
+    "\"highway\" = 'primary'",
+    "\"highway\" = 'residential'"
+  ],
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

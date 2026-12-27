@@ -1,0 +1,14 @@
+{
+  "repoPath": "/Users/zhang/code/cartography.md",
+  "lastCommit": "73965994ae50ef89e1fb255beff407a955372f38",
+  "indexedAt": "2026-12-26T12:07:40.295Z",
+  "stats": {
+    "files": 64,
+    "nodes": 992,
+    "edges": 1710,
+    "communities": 19,
+    "processes": 58,
+    "embeddings": 520
+  },
+  "version": "1.6.10"
+}

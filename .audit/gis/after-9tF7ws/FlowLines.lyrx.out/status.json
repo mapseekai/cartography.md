@@ -1,0 +1,31 @@
+{
+  "code": 0,
+  "dup": 0,
+  "status": {
+    "preserved": 12,
+    "approximated": 25,
+    "externalized": 14
+  },
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "records": 51,
+  "bindings": [
+    "[\"CalculatedFlow\"] = [\"Against Digitized Direcction\"]",
+    "[\"CalculatedFlow\"] = [\"With Digitized Direcction\"]",
+    "CalculatedFlow = Indeterminate",
+    "CalculatedFlow = Bi-Directional",
+    "All other values",
+    "$feature.ExportName"
+  ],
+  "elements": 6,
+  "colors": 8,
+  "skipped": 0,
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

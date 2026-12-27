@@ -1,0 +1,92 @@
+{
+  "source": {
+    "kind": "qgis",
+    "name": "test_project_values.qgz",
+    "file": "test_project_values.qgz"
+  },
+  "skipped": [],
+  "datasources": [
+    {
+      "source": "qgis",
+      "layer": "layer0",
+      "identity": "ogr:./db.gpkg|layername=test_layer",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "layer1",
+      "identity": "ogr:./db.gpkg|layername=test_layer",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "layer2",
+      "identity": "ogr:./db.gpkg|layername=test_layer",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "layer3",
+      "identity": "ogr:./db.gpkg|layername=test_layer",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "layer4",
+      "identity": "ogr:./db.gpkg|layername=test_layer",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "material_values",
+      "identity": "ogr:./material_values.csv",
+      "providerType": "ogr"
+    },
+    {
+      "source": "qgis",
+      "layer": "value_dict",
+      "identity": "ogr:./value_dict.csv",
+      "providerType": "ogr"
+    }
+  ],
+  "bindings": [],
+  "unresolved": [
+    {
+      "topic": "target tile source url/type",
+      "detail": "桌面样式不含瓦片源定义,转换需另行供给"
+    },
+    {
+      "topic": "crs/tiling",
+      "detail": "坐标参考与切片方案未定"
+    },
+    {
+      "topic": "glyphs",
+      "detail": "字体供给未定"
+    },
+    {
+      "topic": "sprites",
+      "detail": "符号精灵图供给未定"
+    }
+  ],
+  "notes": [
+    "Shared-value candidate: colors.layer0-fillcolor and colors.layer1-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-strokecolor and colors.layer1-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.layer0-size and sizes.layer1-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-fillcolor and colors.layer2-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-strokecolor and colors.layer2-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.layer0-size and sizes.layer2-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-fillcolor and colors.layer3-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-strokecolor and colors.layer3-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.layer0-size and sizes.layer3-size; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-fillcolor and colors.layer4-fillcolor; confirm design semantics before merging.",
+    "Shared-value candidate: colors.layer0-strokecolor and colors.layer4-strokecolor; confirm design semantics before merging.",
+    "Shared-value candidate: sizes.layer0-size and sizes.layer4-size; confirm design semantics before merging.",
+    "Extracted 5 elements. Unconfirmed roles and states omitted; equal values do not establish shared semantics."
+  ],
+  "scaleHints": [],
+  "statistics": {
+    "elements": 5,
+    "colors": 10,
+    "skipped": 0
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "code": 0,
+  "check": 1,
+  "valid": true,
+  "files": [
+    true,
+    true,
+    true
+  ],
+  "elements": 4,
+  "colors": 0,
+  "skipped": 0,
+  "bindings": [
+    "CalculatedFlow = [object Object]",
+    "CalculatedFlow = [object Object]",
+    "CalculatedFlow = [object Object]",
+    "CalculatedFlow = [object Object]"
+  ],
+  "scales": 0,
+  "missing": 4,
+  "errors": []
+}

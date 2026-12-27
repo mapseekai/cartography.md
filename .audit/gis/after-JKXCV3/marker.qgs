@@ -1,0 +1,15 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis projectname="min" version="3.34.0">
+  <projectlayers>
+    <maplayer type="vector" id="l1">
+      <layername>roads</layername>
+      <provider>ogr</provider>
+      <datasource>/data/roads.shp</datasource>
+      <renderer-v2 type="singleSymbol">
+        <symbols><symbol type="marker" alpha="0.4" name="0">
+          <layer class="SimpleMarker"><prop k="color" v="255,0,0,255"/><prop k="outline_width_unit" v="MM"/><prop k="size_unit" v="Pixels"/><prop k="size" v="12"/></layer>
+        </symbol></symbols>
+      </renderer-v2>
+    </maplayer>
+  </projectlayers>
+</qgis>

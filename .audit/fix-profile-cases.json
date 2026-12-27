@@ -1,0 +1,81 @@
+[
+  {
+    "id": "R04",
+    "problem": false,
+    "observed": {
+      "injected": {
+        "layers": [
+          "land",
+          "poi"
+        ],
+        "requested": 10,
+        "decoded": 10,
+        "stopReason": "structure-stable",
+        "unresolved": []
+      },
+      "local": {
+        "available": 18,
+        "layers": [
+          "land",
+          "poi"
+        ],
+        "requested": 10,
+        "decoded": 10,
+        "stopReason": "structure-stable",
+        "observedZooms": [
+          4,
+          12
+        ],
+        "unresolved": []
+      }
+    }
+  },
+  {
+    "id": "R11",
+    "problem": false,
+    "observed": {}
+  },
+  {
+    "id": "R12",
+    "problem": false,
+    "observed": {
+      "sampling": {
+        "requested": 1,
+        "decoded": 1,
+        "empty": 1,
+        "failed": 0,
+        "bytes": 0,
+        "coordinates": [
+          {
+            "z": 0,
+            "x": 0,
+            "y": 0
+          }
+        ],
+        "stopReason": "candidates-exhausted"
+      },
+      "unresolved": [
+        {
+          "code": "zoom-unobserved",
+          "location": "#/tiles/0",
+          "message": "No sampled features were observed at zoom 0.",
+          "evidence": [
+            {
+              "kind": "tile-sampled",
+              "input": "./tiles/{z}/{x}/{y}.pbf",
+              "location": "#/tiles/0",
+              "observedAt": "2026-08-29T00:00:00Z"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "R14",
+    "problem": false,
+    "observed": [
+      "radius"
+    ]
+  }
+]

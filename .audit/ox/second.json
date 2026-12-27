@@ -1,0 +1,9 @@
+{ "diagnostics": [{"message": "Assignment to function parameter 'line'.","code": "eslint(no-param-reassign)","severity": "warning","url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-param-reassign.html","help": "Consider using a different variable to avoid unintended side effects on the parameter.","filename": "packages/cli/src/parser/markdown.ts","labels": [{"span": {"offset": 5311,"length": 4,"line": 134,"column": 5}}]},
+{"message": "Assignment to function parameter 'line'.","code": "eslint(no-param-reassign)","severity": "warning","url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-param-reassign.html","help": "Consider using a different variable to avoid unintended side effects on the parameter.","filename": "packages/cli/src/parser/markdown.ts","labels": [{"span": {"offset": 5686,"length": 4,"line": 145,"column": 5}}]},
+{"message": "Assignment to function parameter 'index'.","code": "eslint(no-param-reassign)","severity": "warning","url": "https://oxc.rs/docs/guide/usage/linter/rules/eslint/no-param-reassign.html","help": "Consider using a different variable to avoid unintended side effects on the parameter.","filename": "packages/cli/src/parser/markdown.ts","labels": [{"span": {"offset": 7194,"length": 5,"line": 186,"column": 5}}]}],
+              "number_of_files": 14,
+              "number_of_rules": 229,
+              "threads_count": 10,
+              "start_time": 0.556099708
+            }
+            

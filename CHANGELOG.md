@@ -6,6 +6,16 @@ All notable changes to cartography.md will be documented here.
 
 The format and npm package follow semantic versioning. `0.1` and `0.2.0` were internal drafts that were never published or archived; `0.3.0` is the first public version line.
 
+## 0.4.5 - 2026-12-27
+
+### Repository skills
+
+- Fixed ArcGIS marker sizes and pen widths in simplified styles. The full composition retains the local frame, artwork, and anchor so renderers can apply the transform once.
+- Preserved per-layer spacing, effect order, and circular marker paths. Reports distinguish retained parameters from symbols that still need a visual check.
+- Fixed QGIS boundary widths and dash presets. Reports now link selective masks to their target layers and retain classification order, grayscale transfer settings, and layout details.
+
+Use the repository's `cartography-init` skill at this tag to regenerate drafts and reports. The npm package provides the CLI and API. The document format remains `0.4.0`.
+
 ## 0.4.4 - 2026-12-27
 
 ### Repository skills

@@ -1,6 +1,6 @@
 # TypeScript API
 
-**包：** `@mapseekai/cartography.md`（`0.4.4`） · **格式版本：** `0.4.0` · **English:** [api.md](api.md)
+**包：** `@mapseekai/cartography.md`（`0.4.5`） · **格式版本：** `0.4.0` · **English:** [api.md](api.md)
 
 公共 API 用于解析、校验、解析引用并比较 `CARTOGRAPHY.md` 文档。文档校验失败以结构化 finding 返回，不抛出异常。
 
@@ -30,7 +30,7 @@ import {
 
 | 导出 | 签名 | 用途 |
 | --- | --- | --- |
-| `VERSION` | `"0.4.4"` | npm 包与 CLI 发布版本。 |
+| `VERSION` | `"0.4.5"` | npm 包与 CLI 发布版本。 |
 | `FORMAT_VERSION` | `"0.4.0"` | 受支持的 `CARTOGRAPHY.md` front matter 与 Schema 版本。 |
 | `DEFAULT_RULES` | `LintRule[]` | 内置文档规则；未提供同 ID 自定义规则时由 `lint` 执行。 |
 | `parseCartography` | `(source: string) => ParsedCartography<CartographyConfig>` | 解析 front matter 与 Markdown 章节，返回解析诊断。 |

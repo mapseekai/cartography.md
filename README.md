@@ -33,7 +33,7 @@ For a one-off invocation:
 pnpm dlx --package=@mapseekai/cartography.md cartographymd lint CARTOGRAPHY.md --format text
 ```
 
-The current package version is `0.4.4`. Documents use format version `0.4.0`:
+The current package version is `0.4.5`. Documents use format version `0.4.0`:
 
 ```yaml
 version: "0.4.0"

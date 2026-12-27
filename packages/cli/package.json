@@ -1,6 +1,6 @@
 {
   "name": "@mapseekai/cartography.md",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "Agent-first format and validator for persistent cartographic design systems.",
   "keywords": [
     "cartography.md",

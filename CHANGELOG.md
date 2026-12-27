@@ -6,6 +6,16 @@ All notable changes to cartography.md will be documented here.
 
 The format and npm package follow semantic versioning. `0.1` and `0.2.0` were internal drafts that were never published or archived; `0.3.0` is the first public version line.
 
+## 0.4.4 - 2026-12-27
+
+### Repository skills
+
+- Fixed ArcGIS imports where marker artwork could replace a line's stroke or a polygon's fill and create an extra casing. The importer now retains curved marker paths, per-layer offsets, and multipart placement.
+- Preserved QGIS pattern origins, clipping, random seeds, and label mask styling. Mask targets, raster contrast limits, and layout coordinates stay in the import report.
+- Import reports now distinguish preserved local geometry and paint from parent symbols that still need a visual check. Regenerate drafts and reports to pick up these changes.
+
+The import fixes ship with the repository's `cartography-init` skill. The npm package provides the CLI and API. The document format remains `0.4.0`.
+
 ## 0.4.3 - 2026-12-27
 
 ### CLI and npm package

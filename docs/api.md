@@ -1,6 +1,6 @@
 # TypeScript API
 
-**Package:** `@mapseekai/cartography.md` (`0.4.1`) · **Format:** `0.4.0` · **中文版:** [api.zh-CN.md](api.zh-CN.md)
+**Package:** `@mapseekai/cartography.md` (`0.4.2`) · **Format:** `0.4.0` · **中文版:** [api.zh-CN.md](api.zh-CN.md)
 
 Parses, validates, resolves references, and compares `CARTOGRAPHY.md` documents. Ordinary document invalidity is returned as structured findings rather than thrown exceptions.
 
@@ -30,7 +30,7 @@ import {
 
 | Export | Signature | Purpose |
 | --- | --- | --- |
-| `VERSION` | `"0.4.1"` | npm package and CLI release version. |
+| `VERSION` | `"0.4.2"` | npm package and CLI release version. |
 | `FORMAT_VERSION` | `"0.4.0"` | Supported `CARTOGRAPHY.md` front-matter and schema version. |
 | `DEFAULT_RULES` | `LintRule[]` | Built-in document rules used by `lint` unless overridden by a custom rule with the same ID. |
 | `parseCartography` | `(source: string) => ParsedCartography<CartographyConfig>` | Parse front matter and Markdown sections; return parser findings. |

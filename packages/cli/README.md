@@ -4,7 +4,7 @@
 
 `CARTOGRAPHY.md` combines exact YAML tokens with prose describing a map's visual identity, hierarchy, typography, symbols, scale behavior, and states. This package provides the CLI, TypeScript API, runtime schema, rule catalog, and bundled format specification for working with these documents.
 
-Package version: `0.4.1`. Document format: `0.4.0`. Runtime: **Node.js 20 or newer**.
+Package version: `0.4.2`. Document format: `0.4.0`. Runtime: **Node.js 20 or newer**.
 
 ## Installation
 

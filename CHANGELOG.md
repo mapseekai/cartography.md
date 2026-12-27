@@ -6,6 +6,20 @@ All notable changes to cartography.md will be documented here.
 
 The format and npm package follow semantic versioning. `0.1` and `0.2.0` were internal drafts that were never published or archived; `0.3.0` is the first public version line.
 
+## 0.4.2 - 2026-12-27
+
+### Fixed
+
+- Report edits to repeated sections and distinguish empty arrays from empty objects in diffs.
+- Preserve headings after code examples and ignore literal references in Markdown. Improve section alias matching and detection of references to typography fields.
+- Reject invalid UTF-8 input, unquoted YAML references and malformed RGB values. Keep trailing line breaks significant when resolving tokens.
+- Bind SLD rules to the correct symbols and report zoom hints only for zoom expressions.
+- Sample across zoom levels before stopping early, report gaps in tile coverage and reject empty TileJSON inputs.
+
+### Tooling
+
+- Updated dependencies and CI. The CLI still supports Node.js 20 and the document format remains `0.4.0`.
+
 ## 0.4.1 - 2026-09-12
 
 ### Fixed

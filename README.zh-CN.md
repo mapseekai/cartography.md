@@ -33,7 +33,7 @@ pnpm exec cartographymd lint CARTOGRAPHY.md --format text
 pnpm dlx --package=@mapseekai/cartography.md cartographymd lint CARTOGRAPHY.md --format text
 ```
 
-当前包版本为 `0.4.1`，文档采用 `0.4.0` 格式：
+当前包版本为 `0.4.2`，文档采用 `0.4.0` 格式：
 
 ```yaml
 version: "0.4.0"

@@ -6,6 +6,17 @@ All notable changes to cartography.md will be documented here.
 
 The format and npm package follow semantic versioning. `0.1` and `0.2.0` were internal drafts that were never published or archived; `0.3.0` is the first public version line.
 
+## 0.4.3 - 2026-12-27
+
+### CLI and npm package
+
+- Fixed a range error when validating documents with large symbol collections. The document format remains `0.4.0`.
+
+### Repository skills
+
+- Expanded ArcGIS and QGIS imports to preserve classification conditions, symbol layers, units, opacity and label styling. Added support for QGIS styles, layer definitions and layout templates, plus selected ArcGIS map and archive inputs.
+- Added a source inventory and validation results to the import reports. Imports with no usable desktop style now retain diagnostics and stop before writing a draft. Regenerate older reports before running `--check-report`.
+
 ## 0.4.2 - 2026-12-27
 
 ### Fixed

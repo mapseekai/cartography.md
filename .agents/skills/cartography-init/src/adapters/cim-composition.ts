@@ -231,6 +231,8 @@ export function visualPlacement(source: Input): VisualPart | undefined {
     source,
     {
       angleToLine: 'alignToLine',
+      placePerPart: 'perPart',
+      keepUpright: 'keepUpright',
       placeOnControlPoints: 'controlPoints',
       placeOnEndPoints: 'endPoints',
       placeOnRegularVertices: 'regularVertices',
@@ -266,7 +268,7 @@ export function visualPlacement(source: Input): VisualPart | undefined {
     },
     points,
   );
-  fields(part, source, { beginPosition: 'start', randomness: 'randomness' }, scalar);
+  fields(part, source, { beginPosition: 'start', randomness: 'randomness', seed: 'seed' }, scalar);
   const intervals = tuple(source.placementTemplate);
   if (intervals) part.intervals = intervals.map((value) => points(value));
   const ratios = tuple(source.positionArray);
@@ -325,21 +327,89 @@ export function visualEffect(source: Input): VisualPart | undefined {
   fields(part, source, { reverse: 'reverse' }, flag);
   if (kind === 'dash') {
     const template = source.dashTemplate ?? source.dashPattern ?? source.template;
-    if (typeof template === 'undefined') {
-      part.pattern = 'default';
+    if (typeof template === 'undefined' || (Array.isArray(template) && !template.length)) {
+      part.pattern = 'solid';
       return part;
     }
     const pattern = tuple(template);
     if (!pattern || !pattern.every((n) => n >= 0) || !pattern.some((n) => n > 0)) return;
     part.pattern = pattern.map((value) => points(value));
   }
-  if (kind === 'offset' && !part.offset) return;
+  if (kind === 'offset') {
+    if (!part.offset) return;
+    part.reference = 'geometry-normal';
+  }
   return part;
+}
+
+function xy(value: unknown): number[] | undefined {
+  const coords = tuple(value);
+  if (coords && coords.length >= 2) return coords.slice(0, 2);
+}
+
+function arcSegment(data: unknown): VisualPart | undefined {
+  if (!Array.isArray(data) || (data.length !== 4 && data.length !== 7)) return;
+  const [to, origin, minor, clockwise] = data;
+  const target = xy(to);
+  const center = xy(origin);
+  if (!target || !center || ![0, 1].includes(minor) || ![0, 1].includes(clockwise)) return;
+  const arc: VisualPart = { kind: 'circular-arc', end: target, center, minor: minor === 1, clockwise: clockwise === 1 };
+  if (data.length === 4) return arc;
+  const rotation = scalar(data[4]);
+  const radius = scalar(data[5]);
+  const ratio = scalar(data[6]);
+  if (typeof rotation !== 'number' || !radius || radius <= 0 || !ratio || ratio <= 0 || ratio > 1) return;
+  return Object.assign(arc, { kind: 'elliptic-arc', rotationRadians: rotation, semiMajor: radius, axisRatio: ratio });
+}
+
+function curveSegment(segment: unknown): VisualPart | undefined {
+  const end = xy(segment);
+  if (end) return { kind: 'line', end };
+  if (!segment || typeof segment !== 'object' || Object.keys(segment).length !== 1) return;
+  if ('a' in segment) return arcSegment(segment.a);
+  if ('c' in segment && Array.isArray(segment.c) && segment.c.length === 2) {
+    const target = xy(segment.c[0]);
+    const through = xy(segment.c[1]);
+    if (target && through) return { kind: 'circular-arc', end: target, through };
+  }
+  if ('b' in segment && Array.isArray(segment.b) && segment.b.length === 3) {
+    const [target, first, second] = segment.b.map(xy);
+    if (target && first && second) return { kind: 'cubic-bezier', end: target, first, second };
+  }
+}
+
+function curveArtwork(parts: unknown, polygon: boolean): VisualPart | undefined {
+  if (!Array.isArray(parts) || !parts.length) return;
+  const paths: VisualPart[] = [];
+  for (const path of parts) {
+    if (!Array.isArray(path) || path.length < 2) return;
+    const start = xy(path[0]);
+    if (!start) return;
+    const segments: VisualPart[] = [];
+    let previous = start;
+    for (const raw of path.slice(1)) {
+      const segment = curveSegment(raw);
+      if (!segment) return;
+      const end = xy(segment.end);
+      if (!end) return;
+      if (Array.isArray(segment.center) && !segment.minor && previous[0] === end[0] && previous[1] === end[1]) {
+        if (segment.center[0] === end[0] && segment.center[1] === end[1]) return;
+        if (segment.kind === 'circular-arc') segment.fullCircle = true;
+        else segment.fullEllipse = true;
+      }
+      segments.push(segment);
+      previous = end;
+    }
+    paths.push({ kind: polygon ? 'ring' : 'path', start, segments });
+  }
+  return { kind: polygon ? 'curve-polygon' : 'curve-polyline', paths };
 }
 
 export function localArtwork(geometry: Input): VisualPart | undefined {
   const point = tuple([geometry.x, geometry.y]);
   if (point) return { kind: 'point', coordinates: point };
+  if ('curveRings' in geometry) return curveArtwork(geometry.curveRings, true);
+  if ('curvePaths' in geometry) return curveArtwork(geometry.curvePaths, false);
   const parts = geometry.rings ?? geometry.paths;
   if (!Array.isArray(parts) || !parts.length) return;
   const coordinates: number[][][] = [];
@@ -347,9 +417,9 @@ export function localArtwork(geometry: Input): VisualPart | undefined {
     if (!Array.isArray(path) || !path.length) return;
     const line: number[][] = [];
     for (const position of path) {
-      const pair = tuple(position);
-      if (!pair || pair.length < 2) return;
-      line.push(pair.slice(0, 2));
+      const pair = xy(position);
+      if (!pair) return;
+      line.push(pair);
     }
     coordinates.push(line);
   }

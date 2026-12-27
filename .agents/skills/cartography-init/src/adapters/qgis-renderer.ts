@@ -505,6 +505,28 @@ export function raster(scope: Scope, renderer: XmlNode): void {
   if (type === 'singlebandgray' && scope.enabled) {
     const reverse = attr(renderer, 'gradient') === 'WhiteToBlack';
     const style: CoreStyleProps = { pattern: reverse ? 'white to black gradient' : 'black to white gradient' };
+    const contrast = first(renderer.contrastEnhancement);
+    if (contrast) {
+      const minimum = numeric(text(contrast.minValue));
+      const maximum = numeric(text(contrast.maxValue));
+      const algorithm = text(contrast.algorithm);
+      row.metadata = Object.assign({}, row.metadata, { contrast: { minimum, maximum, algorithm } });
+      if (
+        typeof minimum === 'number' &&
+        typeof maximum === 'number' &&
+        maximum > minimum &&
+        (algorithm === 'StretchToMinimumMaximum' || algorithm === 'StretchAndClipToMinimumMaximum')
+      ) {
+        style.composition = [
+          {
+            kind: 'gradient',
+            colors: reverse ? ['#ffffff', '#000000'] : ['#000000', '#ffffff'],
+            method: 'linear',
+            clip: algorithm === 'StretchAndClipToMinimumMaximum',
+          },
+        ];
+      }
+    }
     if (typeof alpha !== 'undefined') style.opacity = alpha;
     emit(scope, {
       name: scope.name,

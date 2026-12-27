@@ -30,6 +30,7 @@ it('keeps signed offsets, per-axis pattern units and nested marker order', () =>
   expect(part).toEqual({
     kind: 'pattern',
     pattern: 'point grid',
+    seed: 1234,
     spacingX: '3mm',
     spacingY: '5px',
     rotation: 135,

@@ -107,7 +107,12 @@ export function emitDocument(c: Consolidated, ir: ExtractedStyle, opts: { name: 
     section('Typography & Labels', ['> TODO(agent): 说明标注层级、拥挤时的保留与舍弃顺序。']),
     section('Composition & Density', ['> TODO(agent): 说明主体、上下文、留白与密度取舍。']),
     section('Layering & Depth', ['> TODO(agent): 说明概念视觉层级与遮挡原则。']),
-    section('Geometry & Symbols', ['> TODO(agent): 说明符号家族；size 为旋转前主体长边。为非零 offset 定义参照、方向和正负含义，为 spacing 定义间距类型。']),
+    section('Geometry & Symbols', [
+      ...((ir.source.kind === 'stylx' || ir.source.kind === 'lyrx') && c.elements.some(element => element.composition)
+        ? ['组合样式与基础字段择一绘制。标记的 offsetX 沿局部横轴，正值向右，负值向左。offsetY 正值向上，负值向下。点和文字的基础 offset 表示横向偏移。geometry-normal 仅作用于所属几何，按有向路径的原始符号保留法向距离，反向或改变环方向时需核对偏移侧。沿线间距和晕线间距分别以所属图层为准。']
+        : []),
+      '> TODO(agent): 说明符号家族；size 为旋转前主体长边。为非零 offset 定义参照、方向和正负含义，为 spacing 定义间距类型。',
+    ]),
     section('Scale & Generalization', ['> TODO(agent): 指定基础表达所在阶段、overview / regional / local / detail 的 Token 替换与显隐、可变化属性及不变量。']),
     section('Map Elements', [
       ...c.elements.map(element => `### ${element.name}\n\n> TODO(agent): 确认用途、使用边界、family/role、状态冲突与尺度不变量。`),

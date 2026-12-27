@@ -67,6 +67,9 @@ function extractAnnotations(scope: Scope, node: XmlNode): void {
     const row = record(target, 'annotation', 'externalized', 'Native annotation placement and content', {
       type: attr(item, 'type'),
       id: attr(item, 'id'),
+      zIndex: attr(item, 'zIndex'),
+      useReferenceScale: attr(item, 'useReferenceScale'),
+      referenceScale: attr(item, 'referenceScale'),
     });
     for (const [i, symbol] of nodes(item.symbol).entries())
       extractSymbol(Object.assign({}, target, { path: target.path + '/symbol[' + i + ']' }), symbol);

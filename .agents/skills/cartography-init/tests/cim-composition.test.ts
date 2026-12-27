@@ -143,11 +143,11 @@ it('distinguishes default dash lengths from invalid custom lengths', () => {
   );
   expect(required(result.style.composition).at(-1)).toEqual({
     kind: 'symbol-effects',
-    effects: [{ kind: 'dash', pattern: 'default', ends: 'no-constraint' }],
+    effects: [{ kind: 'dash', pattern: 'solid', ends: 'no-constraint' }],
   });
   expect(result.style.dash).toBeUndefined();
   expect(result.records.filter((record) => record.kind === 'effect').map((record) => record.status)).toEqual([
-    'approximated',
+    'preserved',
     'unsupported',
   ]);
 });

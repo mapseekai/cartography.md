@@ -17,8 +17,12 @@ function composerText(item: XmlNode): XmlNode | undefined {
   };
 }
 
+function legacyMeasure(x?: string, y?: string): string | undefined {
+  if (x && y) return [x, y, 'mm'].join(',');
+}
+
 function layoutItem(scope: Scope, item: XmlNode, kind: string): void {
-  const meta = attrs(item);
+  const meta = Object.assign({}, attrs(first(item.ComposerItem) ?? {}), attrs(item));
   const active = !off(meta.visibility) && !on(meta.excludeFromExports) && !off(meta.visible);
   const start = scope.ir.elements.length;
   const textStyle = first(item['text-style']) ?? composerText(item);
@@ -56,8 +60,14 @@ function layoutItem(scope: Scope, item: XmlNode, kind: string): void {
     '页面坐标、分组、文字内容与绘制顺序保留在原生布局中',
     {
       type: meta.type,
-      position: meta.position,
-      size: meta.size,
+      position: meta.position ?? legacyMeasure(meta.x, meta.y),
+      size: meta.size ?? legacyMeasure(meta.width, meta.height),
+      page: meta.page,
+      referencePoint: meta.referencePoint ?? meta.positionMode,
+      opacity: meta.opacity,
+      frame: meta.frame,
+      background: meta.background,
+      group: meta.groupUuid,
       rotation: meta.itemRotation,
       z: meta.zValue,
       active,

@@ -253,6 +253,39 @@ function recordAsset(target: Scope, type: string, props: Map<string, string>): v
   }
 }
 
+const flatFillKeys = new Set([
+  'style',
+  'color',
+  'outline_style',
+  'outline_color',
+  'outline_width',
+  'outline_width_unit',
+  'joinstyle',
+  'offset',
+  'offset_unit',
+  'offset_map_unit_scale',
+  'border_width_map_unit_scale',
+]);
+
+function completeFill(layer: XmlNode, props: Map<string, string>, style: CoreStyleProps): boolean {
+  if (layer.effect || layer.data_defined_properties || (attr(layer, 'pass') ?? '0') !== '0') return false;
+  for (const [key, value] of props) {
+    if (!flatFillKeys.has(key)) return false;
+    if (key.endsWith('_map_unit_scale') && !/^(?:3x:)?0,0,0,0,0,0$/.test(value)) return false;
+  }
+  return (
+    props.get('style') === 'solid' &&
+    !!style.fillColor &&
+    props.get('outline_style') === 'solid' &&
+    !!style.strokeColor &&
+    !!style.outlineWidth &&
+    style.outlineWidth.value > 0 &&
+    ['bevel', 'round', 'miter'].includes(props.get('joinstyle') ?? '') &&
+    props.get('offset') === '0,0' &&
+    units.has(props.get('offset_unit') ?? 'MM')
+  );
+}
+
 function recordLayer(
   target: Scope,
   layer: XmlNode,
@@ -263,6 +296,7 @@ function recordLayer(
 ): ReturnType<typeof record> {
   const metadata = {
     class: type,
+    id: attr(layer, 'id'),
     pass: attr(layer, 'pass'),
     enabled: target.enabled,
     properties: [...props.keys()],
@@ -289,6 +323,10 @@ function recordLayer(
   if (simpleLine && row.status === 'approximated' && style.strokeColor && style.strokeWidth) {
     row.status = 'preserved';
     row.reason = 'Solid stroke color and width';
+  }
+  if (type === 'SimpleFill' && row.status === 'approximated' && !nested.length && completeFill(layer, props, style)) {
+    row.status = 'preserved';
+    row.reason = 'Solid fill, outline, join and zero offset retained in composition';
   }
   return row;
 }
@@ -376,6 +414,10 @@ const geometries = new Map<string, Geometry>([
   ['hybrid', 'mixed'],
 ]);
 
+function basicLine(geometry: Geometry, path: string): boolean {
+  return geometry === 'line' && !path.includes('/layer[');
+}
+
 function symbolStyle(scope: Scope, symbol: XmlNode): { geometry: Geometry; style: CoreStyleProps } | undefined {
   const geometry = geometries.get(attr(symbol, 'type') ?? '');
   const active = scope.enabled && enabled(symbol);
@@ -413,7 +455,7 @@ function symbolStyle(scope: Scope, symbol: XmlNode): { geometry: Geometry; style
     row.reason = 'Single active visual layer';
   }
   const style = combine(parts, geometry);
-  if (row.status === 'preserved' && !scope.path.includes('/layer[')) delete style.composition;
+  if (row.status === 'preserved' && basicLine(geometry, scope.path)) delete style.composition;
   else style.composition = parts.flatMap((part) => part.composition ?? []);
   const alpha = opacity(Object.assign({}, scope, { path: scope.path + '/@alpha' }), attr(symbol, 'alpha'));
   if (typeof alpha !== 'undefined') style.opacity = alpha;
@@ -468,10 +510,53 @@ function labelTypography(scope: Scope, props: Map<string, string>): ExtractedTyp
       nameHint: scope.name,
       usedBy: [scope.name],
     };
-    if (on(props.get('fontItalic'))) rawTypography.fontStyle = 'italic';
+    if (on(props.get('fontItalic')) || on(props.get('forcedItalic'))) rawTypography.fontStyle = 'italic';
     if (on(props.get('forcedBold')) || props.get('namedStyle') === 'Bold') rawTypography.fontWeight = 'bold';
     return rawTypography;
   }
+}
+
+function labelEffects(
+  detail: VisualPart,
+  mask: XmlNode | undefined,
+  buffer: XmlNode | undefined,
+  props: Map<string, string>,
+): void {
+  if (on(attr(mask, 'maskEnabled'))) {
+    const width = numeric(attr(mask, 'maskSize'));
+    const unit = units.get(attr(mask, 'maskSizeUnits') ?? 'MM');
+    const alpha = numeric(attr(mask, 'maskOpacity'));
+    if (unit && typeof width === 'number' && width >= 0) {
+      const cutout: VisualPart = { kind: 'mask', width: width + unit };
+      if (typeof alpha === 'number' && alpha >= 0 && alpha <= 1) cutout.opacity = alpha;
+      detail.mask = cutout;
+    }
+  }
+  if (buffer && !off(attr(buffer, 'bufferDraw') ?? props.get('bufferDraw'))) {
+    const alpha = numeric(attr(buffer, 'bufferOpacity'));
+    if (typeof alpha === 'number' && alpha >= 0 && alpha <= 1) detail.haloOpacity = alpha;
+    const hollow = attr(buffer, 'bufferNoFill');
+    if (on(hollow) || off(hollow)) detail.haloHollow = on(hollow);
+  }
+}
+
+function labelDetails(node: XmlNode, buffer: XmlNode | undefined, props: Map<string, string>): VisualPart[] {
+  const detail: VisualPart = { kind: 'text' };
+  for (const [key, property] of [
+    ['fontKerning', 'kerning'],
+    ['fontUnderline', 'underline'],
+    ['fontStrikeout', 'strikeout'],
+  ] as const) {
+    const value = props.get(key);
+    if (on(value) || off(value)) detail[property] = on(value);
+  }
+  const orientation = props.get('textOrientation');
+  if (orientation === 'horizontal' || orientation === 'vertical') detail.orientation = orientation;
+  const height = numeric(props.get('multilineHeight'));
+  if (props.get('multilineHeightUnit') === 'Percentage' && typeof height === 'number' && height > 0)
+    detail.lineHeight = height;
+  labelEffects(detail, first(node['text-mask']), buffer, props);
+  return Object.keys(detail).length > 1 ? [detail] : [];
 }
 
 export function extractText(scope: Scope, node: XmlNode, settings: XmlNode): void {
@@ -479,6 +564,8 @@ export function extractText(scope: Scope, node: XmlNode, settings: XmlNode): voi
   const rawTypography = labelTypography(scope, props);
   const buffer = first(node['text-buffer']) ?? first(settings['text-buffer']);
   const style = textPaint(scope, props, buffer);
+  const details = labelDetails(node, buffer, props);
+  if (details.length) style.composition = details;
   const start = scope.ir.elements.length;
   if (rawTypography) emit(scope, { name: scope.name, geometry: 'label', style, rawTypography, scaleHints: [] });
   const indices = since(scope, start);

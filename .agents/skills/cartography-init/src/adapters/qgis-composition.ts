@@ -139,12 +139,38 @@ function placement(part: VisualPart, props: Map<string, string>): void {
   }
 }
 
+function flag(part: VisualPart, key: string, value: string | undefined): void {
+  if (on(value)) part[key] = true;
+  else if (off(value)) part[key] = false;
+}
+
+function patternOrigin(type: string, part: VisualPart, props: Map<string, string>): void {
+  if (type === 'LinePatternFill' || type === 'PointPatternFill') {
+    const origin = props.get('coordinate_reference');
+    if (origin === 'feature' || origin === 'viewport') part.origin = origin;
+    const clip = props.get('clip_mode');
+    if (
+      clip &&
+      ['during_render', 'before_render', 'no', 'shape', 'centroid_within', 'completely_within', 'no_clipping'].includes(
+        clip,
+      )
+    )
+      part.clipping = clip.replaceAll('_', '-');
+  }
+  if (type === 'PointPatternFill' || type === 'RandomMarkerFill') {
+    const seed = numeric(props.get('seed'));
+    if (typeof seed === 'number' && Number.isSafeInteger(seed) && seed >= 0) part.seed = seed;
+  }
+  if (type === 'CentroidFill' || type === 'RandomMarkerFill') flag(part, 'clip', props.get('clip_points'));
+}
+
 function patternPart(
   type: string,
   part: VisualPart,
   props: Map<string, string>,
   measure: (name: string, key: string) => void,
 ): void {
+  patternOrigin(type, part, props);
   if (type === 'PointPatternFill') {
     for (const axis of ['x', 'y']) {
       const suffix = axis.toUpperCase();
@@ -156,11 +182,15 @@ function patternPart(
   } else if (type === 'RandomMarkerFill') {
     const count = numeric(props.get('point_count'));
     if (Number.isSafeInteger(count) && typeof count !== 'undefined' && count >= 0) part.count = count;
-    if (on(props.get('count_method'))) measure('densityArea', 'density_area');
+    const method = props.get('count_method');
+    if (off(method)) part.countMode = 'absolute';
+    if (on(method)) part.countMode = 'density';
+    measure('densityArea', 'density_area');
   } else if (type === 'CentroidFill') {
     if (on(props.get('point_on_surface'))) part.placement = 'interior';
     else if (off(props.get('point_on_surface'))) part.placement = 'centroid';
-    if (on(props.get('point_on_all_parts'))) part.perPart = true;
+    flag(part, 'perPart', props.get('point_on_all_parts'));
+    flag(part, 'clipCurrentPart', props.get('clip_on_current_part_only'));
   }
 }
 
@@ -185,7 +215,16 @@ export function visualPart(
     if (style.dash || style.pattern) measure('dashOffset', 'dash_pattern_offset');
     measure('trimStart', 'trim_distance_start');
     measure('trimEnd', 'trim_distance_end');
-    if (on(props.get('draw_inside_polygon'))) part.inside = true;
+    flag(part, 'inside', props.get('draw_inside_polygon'));
+    flag(part, 'alignDashes', props.get('align_dash_pattern'));
+    flag(part, 'adjustCorners', props.get('tweak_dash_pattern_on_corners'));
+  } else if (type === 'SimpleMarker') {
+    const x = ['left', 'center', 'right'][numeric(props.get('horizontal_anchor_point')) ?? -1];
+    const y = ['top', 'center', 'bottom', 'baseline'][numeric(props.get('vertical_anchor_point')) ?? -1];
+    if (x) part.anchorX = x;
+    if (y) part.anchorY = y;
+    const scale = props.get('scale_method');
+    if (scale === 'area' || scale === 'diameter') part.scaleMethod = scale;
   } else if (type === 'EllipseMarker') {
     measure('width', 'symbol_width');
     measure('height', 'symbol_height');

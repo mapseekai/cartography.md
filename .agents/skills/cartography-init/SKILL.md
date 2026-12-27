@@ -51,6 +51,14 @@ pnpm --filter @cartographymd/init-skill run init -- \
 3. `preserved` 表示该项已提取，仍需检查子项。`externalized` 表示依赖报告或原件。`approximated`、`unsupported`、`unresolved` 及有清单时的 `skipped` 都需要按下表记录决定和非空理由。例如给相应条目加上 `"triage":{"decision":"runtime","note":"在目标引擎中重建标注避让"}`。`lost` 必须修复引用并重新生成。不要删条目或更改统计数来通过检查。
 4. 单独处理顶层 `unresolved` 里的字体、图标、坐标系和数据源等部署条件。用相同数据、字体、比例尺和输出尺寸对照原生渲染。报告通过不能证明视觉等价或工程可往返。
 
+### 如何复核组合样式
+
+- 基础样式和可选的 `composition` 择一绘制。先按符号层次核对主线、面边界与填色。线面中的标记只在 `artwork` 内绘制局部图形，不能用标记线宽推算外层套线。多层符号的基础字段只提供简化表达。
+- `preserved` 的局部坐标、单层描边或子符号只保证该项声明的二维属性已提取。继续核对父标记的 `frame`、`anchorUnits`、`anchor`、`fitFrame`、`scaleArtwork`、旋转和剪裁。含 Z/M、非空空间参考、真实地面单位或额外效果时需结合报告查原件。
+- 曲线路径从 `start` 开始按 `segments` 顺序连接。圆弧使用圆心及方向，或弧上点。首尾重合的整圆按 `fullCircle` 绘制。椭圆长轴旋转以弧度保存，三次贝塞尔保留两个控制点。详见 [Esri 曲线定义](https://developers.arcgis.com/rest/services-reference/enterprise/geometry-objects/)。
+- `geometry-normal` 是所属几何的有向法向偏移。按各层原始方向和符号分别处理，不能合并为一个全局位移。沿线放置需核对 `perPart` 是否在每个部件重新起算。按 [ArcGIS Pro 描边说明](https://pro.arcgis.com/en/pro-app/3.5/help/mapping/layer-properties/stroke-symbol-layers.htm)，缺省虚线模板按连续实线处理，显式周期与相位保留在对应效果中。
+- QGIS 图案要核对原点、边界裁剪、逐部件策略和种子。固定种子仍需要相同抽样算法和几何才能还原位置。核对文字遮罩时将报告的 `maskedSymbolLayers` 同源层及符号层 ID 对照。灰度影像的波段、拉伸范围和算法留在报告中，不能将数据值写成设计常量。
+
 ## 工作流
 
 1. **生成**：执行初始化命令，保留 `CARTOGRAPHY.md`、人类可读的 `INIT_REPORT.md` 和机器可读的 `INIT_REPORT.json`。先阅读报告中的 `skipped`、`datasources`、`bindings`、`unresolved` 与后续清单。

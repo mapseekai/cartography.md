@@ -106,6 +106,20 @@ export function external(scope: Scope, node: XmlNode, keys: string[], reason: st
           ),
         ),
       );
+      if (key === 'text-mask') {
+        for (const field of [
+          'maskEnabled',
+          'maskType',
+          'maskJoinStyle',
+          'maskSize',
+          'maskSizeUnits',
+          'maskOpacity',
+          'maskedSymbolLayers',
+        ]) {
+          const setting = settings[field];
+          if (typeof setting !== 'undefined') visual[field] = setting;
+        }
+      }
       record(
         Object.assign({}, scope, { path: scope.path + '/' + key + '[' + index + ']' }),
         key,
